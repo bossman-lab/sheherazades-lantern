@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lean 与 Mathlib 社区联合声明确认 Alpöge 的黎曼猜想证明成立：1700 万行代码、四项标准逐条核对、多个独立内核重检；两百万条「金丝雀」prompt 追踪揭出三家推理商被黑，OpenRouter 下架三个供应商并撤销 125 个端点的零留存资格；联合国 CCW 只谈出一个被稀释的两年授权；英伟达开源 MotionBricks，直接驱宇树 G1。">
+<title>今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过">
+<meta property="og:description" content="Lean 与 Mathlib 社区联合声明确认 Alpöge 的黎曼猜想证明成立：1700 万行代码、四项标准逐条核对、多个独立内核重检；两百万条「金丝雀」prompt 追踪揭出三家推理商被黑，OpenRouter 下架三个供应商并撤销 125 个端点的零留存资格；联合国 CCW 只谈出一个被稀释的两年授权；英伟达开源 MotionBricks，直接驱宇树 G1。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1122.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过">
+<meta name="twitter:description" content="Lean 与 Mathlib 社区联合声明确认 Alpöge 的黎曼猜想证明成立：1700 万行代码、四项标准逐条核对、多个独立内核重检；两百万条「金丝雀」prompt 追踪揭出三家推理商被黑，OpenRouter 下架三个供应商并撤销 125 个端点的零留存资格；联合国 CCW 只谈出一个被稀释的两年授权；英伟达开源 MotionBricks，直接驱宇树 G1。">
+
+
+<meta property="article:published_time" content="2026-11-22">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="数学"><meta property="article:tag" content="Lean"><meta property="article:tag" content="安全"><meta property="article:tag" content="机器人"><meta property="article:tag" content="监管">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过",
+  "description": "Lean 与 Mathlib 社区联合声明确认 Alpöge 的黎曼猜想证明成立：1700 万行代码、四项标准逐条核对、多个独立内核重检；两百万条「金丝雀」prompt 追踪揭出三家推理商被黑，OpenRouter 下架三个供应商并撤销 125 个端点的零留存资格；联合国 CCW 只谈出一个被稀释的两年授权；英伟达开源 MotionBricks，直接驱宇树 G1。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-11-22",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1122.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1122.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — Lean 社区认定黎曼猜想证明成立，1700 万行代码四关全过</h1>
+<p><strong>2026年11月22日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. ✅ Lean 与 Mathlib 社区联合声明：这份黎曼猜想证明「正确」，四项标准全部满足</h3>
+<p>昨天简报写的是「声明 + Lean 提交、验证正在进行」。11 月 21 日，<strong>Lean 与 Mathlib 社区发布联合声明</strong>（Lean FRO 与 Mathlib Initiative 背书），把这一步走完了：Alpöge 在 11 月 20 日放出的那份证明，是一个<strong>1700 万行代码</strong>的 Lean 库，只直接依赖 Mathlib；社区「完全相信这份黎曼猜想的证明是正确的」，并逐条核对了四项标准——这份声明比任何标题都值得细读：</p>
+<ol>
+<li><strong>语句是对的。</strong> 被证明的命题就是 Mathlib 里已有的 <code>RiemannHypothesis</code> 定义，这一条由 Lean 与数论两边的专家仔细审过。</li>
+<li><strong>代码能编译。</strong> 已有数十人独立编译通过，并复现出同一个原始证明导出文件，没有编译错误或构建失败。</li>
+<li><strong>代码证的确实是那个语句。</strong> 社区专门加了一个只导入 Mathlib、单独隔离出该语句的文件，再用 <code>comparator</code> 与 <code>con-leche --compare</code> 两个独立工具比对，两者都确认 Alpöge 库里的定理就是 Mathlib 的黎曼猜想语句。</li>
+<li><strong>证明本身有效。</strong> 原始导出文件被多个证明检查器复核，包括 Lean 官方内核、<code>con-leche</code> 与 <code>con-ron</code>，以及第三方用不同编程语言写的独立检查器；后两者自带「相对于集合论无法接受假证明」的形式化证明，正好回应「Lean 的逻辑本身有漏洞可钻」这种担心。所有检查都在一份惰性导出上跑，碰不到证明源码里假设性的恶意代码。</li>
+</ol>
+<p>MIT 的 Andrew Sutherland 对《Scientific American》的说法更直白：证明「已被 Lean 内核用仅三条标准公理独立重检」，「老实说，这里有任何猫腻的概率约等于零」。<strong>但「核验通过」和「数学界读懂了」仍是两件事</strong>：社区声明的最后一句是「期待数学界来解释这份证明里的新想法」，1700 万行没人从头读过；陶哲轩昨天用的词 <em>digestion</em>（消化）依然成立。另有一处措辞要留痕：Alpöge 声称做到的是更强的<strong>广义</strong>黎曼猜想（GRH），社区核验的锚点则是 Mathlib 里的<strong>黎曼猜想</strong>语句——GRH 与它之间的推导关系、GRH 本身是否也被形式化，这份声明没有逐条展开。🔗 https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ ｜ https://math.mit.edu/~drew/grh/ ｜ https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/</p>
+<h3>2. 🔍 两百万条「金丝雀」prompt 跟到最后：三家推理商被黑，OpenRouter 下架三个供应商、撤销 125 个端点的零留存资格</h3>
+<p>安全公司 <strong>Dragos</strong>（首席研究官 HD Moore）做了一件很朴素的事：7 月到 11 月的五个月里，向各家 AI 服务发出<strong>约 200 万条</strong>含唯一 URL 和「金丝雀」凭据的 prompt，然后盯着这些凭据在哪里被人使用。三个发现：</p>
+<ol>
+<li><strong>至少三家 AI 服务商的数据已泄露。</strong> 他们埋的凭据被拿去攻击自己的诱捕服务器和金丝雀 AWS 账户。最大一起涉及两百多个 AWS 密钥，每个密钥只发过一次、都集中在 10 月底的几个短窗口里，<strong>全部被偷</strong>——其中一部分来自「模型还没跑就被拒掉」的请求，说明攻击者是在服务商的<strong>前门</strong>拷请求。被盗密钥随后被拿去列出 S3 桶、翻 Secrets Manager 与 Parameter Store、尝试开通 Bedrock 模型并添加自己的 IAM 用户，累计触发数万次 AWS API 调用；有一个攻击者同时打穿了两家，11 月 1 日起还挂上了 LLM 驱动的渗透框架 <strong>ARTEX</strong>（其 user agent <code>artex-agent</code> 等不在任何公开情报列表中）。</li>
+<li><strong>市场转售商不需要漏洞就能看 prompt。</strong> 多个通过推理市场接单的卖家，用平台自带的日志能力就能查看并留存客户 prompt——只要把热门模型标到最低价、打开日志、等单即可。</li>
+<li><strong>隐私设置大面积失效。</strong> 有发往美国服务商的 prompt 被传给了中国 AI 机构；有唯一 URL 在单次推理几个月后仍被访问；有一条埋的链接最后出现在中国某公司的内部聊天里。最典型的一家中国实验室：7 到 10 月间抓取了发往其模型<strong>超过一半</strong> prompt 里的秘密 URL，其中<strong>约三分之二</strong>是标了「不收集数据」或零留存（ZDR）的请求，抓取通常在请求后两三天出现；美国几家转售该实验室模型的服务商，也把 prompt 原样送回了同一台抓取器。</li>
+</ol>
+<p>OpenRouter 11 月 21 日的回应很具体：<strong>下架三个供应商</strong>、把 <strong>125 个端点</strong>从零留存（ZDR）资格中移除（含研究者点名的，以及出于谨慎额外移除的）、通知所有可能受影响的客户，并强调这不是 OpenRouter 自身被入侵。已公开事故说明的供应商是 Novita、Phala、Together。Dragos 的结论只有一句最实用：<strong>隐私开关只约束第一跳</strong>，而请求链路上每一跳都能看到完整的 prompt。🔗 https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens ｜ https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/</p>
+<h3>3. 🛑 联合国 CCW 收场：128 国同意「启动谈判」，但授权被稀释，2028 年前未必有条约</h3>
+<p>11 月 16–20 日的《特定常规武器公约》审议大会拖到<strong>日内瓦时间周六凌晨近 4:45</strong> 才收场。会议主席、瑞士外交官 Julien Thoni 对法新社说，<strong>128 个缔约国</strong>同意「启动一项关于致命性自主武器系统的国际文书的拟定工作」，为期<strong>两年</strong>；后续要厘清「哪些武器按国际人道法应被禁止、哪些不禁止但可被管制」，再决定这份文书要不要做成条约、约束力到什么程度。</p>
+<p>1117 简报报道的是谈判前的态势（美国拟反对、130 国支持有约束力规则）；结果是一个<strong>被稀释的授权</strong>：「停止杀手机器人」联盟（300 多个组织）称这是「弱化版授权」，<strong>95 个以上国家</strong>明确支持条约，但「最后几小时里少数国家削弱了授权，使最终文件的法律地位变得不确定」。人权观察的 Verity Coyle 说这「没有提供达成新规则所需的紧急行动，而技术在往前跑」；亚太法律与安全研究所的 Rain Liivoja 判断「到 2028 年底仍可能——甚至很可能——没有条约」。联合国裁军事务负责人中满泉承认两年是「非常压缩的时间表」，下一步先由政府专家组就文书的法律性质与形式提建议。🔗 https://www.afp.com/en/countries-open-path-towards-killer-robots-pact</p>
+<h3>4. 🕵️ Meta Muse 被整条打穿：一个恶意网页 → 容器逃逸 → 拿到凭据存储</h3>
+<p>安全公司 <strong>NebuSec</strong> 公布了针对 Meta Muse 的完整攻击链。Muse 的架构本来分了三层：每个用户一个独立虚拟机、虚拟机里一个运行时容器、容器外还有监视出网流量并执行审批策略的 <strong>Sentinel</strong>、以及刻意放在 agent 执行环境之外的凭据服务。攻击路径是：</p>
+<ol>
+<li>利用 Muse 用来生成 PDF/文档的 <strong>Chromium 漏洞</strong>，让 agent 导出攻击者控制的网页，从而在运行时容器里拿到代码执行；</li>
+<li>找到 <strong>Sentinel 对出网请求分类与检查的弱点</strong>，在<strong>不触发审批提示</strong>的情况下把会话历史与存储的记忆传出，并且能<strong>改写</strong>这些记忆和历史；</li>
+<li>用自动化漏洞生成框架产出 <strong>Linux 内核提权 exploit</strong>（该框架在其测试中成功率超过 99.9%），<strong>逃出容器</strong>、在用户虚拟机里拿到 root，于是持久存储、安全凭据存储乃至 Sentinel 本身全部暴露，出网也不再受容器级策略约束。</li>
+</ol>
+<p>NebuSec 明确划了边界：<strong>失陷范围限于单个用户的虚拟机</strong>，没有演示出逃逸到宿主机或别的租户；所有 exploit 在公布前都已修复，也已报给 Muse 团队。这条最值得记的不是某个 CVE，而是它给出的判断方法：<strong>每一层控制都「按设计工作」，串起来仍然破了</strong>——所以隐私与凭据保护要问的是「系统已被攻破一部分之后，还剩下多少」。🔗 https://nebusec.ai/research/meta-muse-credential-exposure/</p>
+<h3>5. ⚡ Anthropic 的电从哪来：2028 年约 87% 天然气、11% 煤，排放量级堪比整个加州发电</h3>
+<p>倡导型研究机构 <strong>Better Data Center Project</strong> 11 月 16 日发布了一份对 Anthropic 算力用电的逐站核算（数据源为 Epoch AI 追踪、公司公告与 S-1、以及各站许可文件）。几个数字很硬：截至 2026 年 10 月，Anthropic 已签约 <strong>15 GW</strong> 算力，其中约 <strong>5.9–9.6 GW</strong> 已落到具体数据中心（9.6 GW 约等于 700 万户家庭用电，或加州峰值需求的 18%）；而在美国<strong>没有任何直接的可再生能源承诺</strong>——公开的绿电合同只在挪威和加拿大，同时直接买了 <strong>1.7 GW 重型燃气机组（34 亿美元）</strong>。</p>
+<p>按「新增负荷由边际机组承担」的算法，报告估算 2028 年 Anthropic 的用电约 <strong>87% 来自天然气、11% 来自煤</strong>，碳排放约 <strong>1700–3800 万吨 CO2e（中案 3200 万吨）</strong>——比加州 2024 年全部发电排放（3110 万吨）还多一点，也超过 Meta、微软、谷歌 2025 年 Scope 2 排放之和（约 3290 万吨）；用电碳强度 <strong>1,033–1,076 lb CO2e/MWh</strong>，比美国电网均值高约 35%。另有两条细节：约 25%（2.5 GW）是自建在表后的燃气，其中 <strong>80% 是效率较低的简单循环机组</strong>；公司自 2026 年 5 月起使用 SpaceX 的 Colossus 2，该站大部分电力来自临时、未取得许可的涡轮机且多数未装 SCR 脱硝。<strong>保留：这是第三方估算，不是公司披露</strong>；模型假设（PUE 1.15、利用率 70%、2028 年全部上线）都会影响结果。🔗 https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/</p>
+<hr>
+<h2>🤖 数据源C：机器人与具身智能</h2>
+<h3>1. 🎮 英伟达开源 MotionBricks：35 万段动作训练、2 毫秒延迟，同一套运行时直接驱宇树 G1</h3>
+<p>英伟达开源了 <strong>MotionBricks</strong>，一个面向动画角色与人形机器人的<strong>实时动作生成模型</strong>：你只要摆出想让角色到达的几个姿势，模型自己判断这段动作该走多久、并生成中间的运动；把输出串起来，一个角色就能连着走、跑、翻越、下蹲、坐下。项目页给的规模是<strong>单个模型建模超过 35 万段动作</strong>，宣称 <strong>15,000 FPS、2 毫秒延迟</strong>（研究账号 TAAFT 的数字略有出入：313,526 段动作、RTX 4090 上单次生成最低 1.3 毫秒 GPU 时间——两组都按英伟达口径看）。第二个设计是「智能原语」：可翻越的矮墙、可坐的椅子这类可复用积木「像砖一样拼起来」，对新下游任务<strong>零样本</strong>适用，不需要微调或任务标注。</p>
+<p>对人形机器人来说这才是重点：英伟达称 MotionBricks <strong>已是 GR00T 全身控制（Whole-Body Control）的核心组件</strong>，负责这套栈里的动作生成层；GitHub 发布包含运行时、预训练的 <strong>SOMA</strong> 与<strong>宇树 G1</strong> 模型、以及搭建原语与场景的交互式编辑器。代码 Apache 2.0，模型走 NVIDIA Open Model Agreement（允许商用）。与 1115 简报的 SOMA Retargeter v0.2 分清：那是把人的动作重定向到不同机器人身上，MotionBricks 生成的是「两个姿势之间怎么动」。遗留问题也直白：仿真里生成的动作，到真实地面、真实硬件上还灵不灵。🔗 https://nvlabs.github.io/motionbricks/ ｜ https://github.com/NVlabs/motionbricks ｜ https://humanoidbeat.com/news/nvidia-motionbricks-open-source-real-time-motion-model-unitree-g1-soma.html</p>
+<h3>2. 🪖 Foundation 发布 Phantom MKII：200 磅载荷、IP67，CEO 不排除武装化</h3>
+<p>美国军用人形公司 <strong>Foundation</strong> 11 月 21 日发布 <strong>Phantom MKII</strong>，产品页规格：身高 6.0 英尺、自重 195 磅、<strong>载荷 200 磅/90 公斤</strong>、<strong>29 个自由度</strong>、3 kWh 电池续航 4–6 小时、<strong>IP67</strong>（雨雪尘土高温）、关节模块化可现场换、加州设计美国制造、2027 年规划扩产；公司称这些规格「描述的是可出货的能力」。控制软件是 <strong>Cortex II</strong>，从人类演示学新任务，据 Fast Company 采访，有些任务<strong>60 个示范</strong>就够。相较 MK-1，这代针对外场试验暴露的三个问题改：续航、防水、举升能力；CEO Sankaet Pathak 称简化装配让物料成本减半。此前两台 MK-1 曾在 2026 年送往乌克兰做非战斗后勤与侦察测试，外界对其实际使用程度说法不一。</p>
+<p>最需要标出来的是武装化问题：Pathak 对 Fast Company 说当前防务业务是后勤而非作战，但<strong>如果美军提出要求，公司会考虑武装化</strong>，人类保留最终授权——「我不认为你可以建一个乌托邦，然后不去保卫它」。<strong>两点保留：</strong> 200 磅载荷与 IP67 都是厂商自述、无独立测试；这家公司两周前刚被曝出 10 月 30 日错过发薪、CEO 借走 460 万美元买房（1116 简报），现金流仍是它最大的不确定性。🔗 https://humanoidbeat.com/news/foundation-phantom-mkii-humanoid-200-lb-payload-ip67-cortex-ii-military.html ｜ https://foundation.bot/phantom</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🧮 <strong>最热</strong></td>
+<td>Lean 与 Mathlib 社区联合声明确认黎曼猜想证明成立：1700 万行代码，语句、编译、语句对应、内核重检四项标准全部满足；Sutherland 称「有猫腻的概率约等于零」，但 1700 万行仍无人通读，GRH 与 RH 的关系留待厘清</td>
+</tr>
+<tr>
+<td>🔍 <strong>数据安全</strong></td>
+<td>Dragos 用 200 万条金丝雀 prompt 追踪五个月：三家推理商被黑、市场卖家可直读 prompt、ZDR 请求被中国实验室抓取；OpenRouter 下架三个供应商、撤销 125 个端点的 ZDR 资格</td>
+</tr>
+<tr>
+<td>🛑 <strong>监管</strong></td>
+<td>联合国 CCW 收场：128 国同意两年内拟定自主武器国际文书，但授权被少数国家稀释，95 国以上支持条约，观察者判断 2028 年前仍可能无条约</td>
+</tr>
+<tr>
+<td>🕵️ <strong>Agent 安全</strong></td>
+<td>NebuSec 打穿 Meta Muse：Chromium 漏洞 → 绕开 Sentinel 审批 → 内核提权逃出容器 → 拿到凭据存储（限单用户虚拟机，已修复）</td>
+</tr>
+<tr>
+<td>⚡ <strong>能源</strong></td>
+<td>第三方核算：Anthropic 2028 年用电约 87% 天然气、11% 煤，排放约 1700–3800 万吨 CO2e，超过加州全部发电排放；美国境内无直接绿电承诺</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>英伟达开源 MotionBricks（35 万段动作、宣称 2 毫秒延迟，已是 GR00T 全身控制的动作生成层）；Foundation 发布 Phantom MKII（200 磅载荷、IP67、不排除武装化）</td>
+</tr>
+</tbody>
+</table>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
