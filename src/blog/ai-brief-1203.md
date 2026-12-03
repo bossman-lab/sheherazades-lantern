@@ -105,14 +105,6 @@ tags: ["AI", "简报", "后量子密码", "Anthropic", "英伟达", "人形机�
 
 🔗 https://www.humanoidbeat.com/news/xpeng-iron-china-legged-robot-export-controls-no-impact-global-deliveries-h2-2027
 
-### 3. 🦾 英伟达 GR00T 2 新评测：加一个推理智能体，玩具装配成功率至少 97%
-
-同一款 GR00T 2，12 月 1 日在华盛顿 GTC 上给了一组**新评测**（不是新模型）：在一个**开放世界动作模型**上加一个推理智能体后，三项玩具装配任务的**成功率至少 97%**，此前是 **71%–84%**。英伟达同时预告**早期访问即将开放**。
-
-**校准：** 这是**厂商自测的三项任务**，不是通用操作能力；97% 与 1110 简报里「5 次演示后 95%」「零样本 40%」是不同设置下的不同数字，别混着读。GR00T 2 本身的方法与权重发布已在 1110 写过，这条只记新增的评测结果。
-
-🔗 https://humanoidbeat.com/news/nvidia-gr00t-2-open-world-action-model-97-percent-toy-assembly-nexuni-foxconn-siemens
-
 ---
 
 ## 📊 今日小结
