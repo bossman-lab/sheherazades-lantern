@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="OpenAI 一次放出六篇手稿、附 Lean，宣称光滑四维庞加莱猜想不成立；英伟达承认财报内控有「重大缺陷」并推迟 10-Q，董事会请外部律师调查；OpenAI 11 月年化收入停在 500 亿美元、比内部目标低约 20%；Schneier 从 NSA 的排除清单读出 ECC 被削弱、Ed25519 也在内；Anthropic 首席科学家回信：今年多数前沿 Claude 训练算力低于 1e26 FLOPs；Foundation 开除联创并被告，小鹏 IRON 定价 30 万元以上。">
+<title>今日AI简报 — 四维球被证伪，三本账同时翻开 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 四维球被证伪，三本账同时翻开">
+<meta property="og:description" content="OpenAI 一次放出六篇手稿、附 Lean，宣称光滑四维庞加莱猜想不成立；英伟达承认财报内控有「重大缺陷」并推迟 10-Q，董事会请外部律师调查；OpenAI 11 月年化收入停在 500 亿美元、比内部目标低约 20%；Schneier 从 NSA 的排除清单读出 ECC 被削弱、Ed25519 也在内；Anthropic 首席科学家回信：今年多数前沿 Claude 训练算力低于 1e26 FLOPs；Foundation 开除联创并被告，小鹏 IRON 定价 30 万元以上。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1205.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 四维球被证伪，三本账同时翻开">
+<meta name="twitter:description" content="OpenAI 一次放出六篇手稿、附 Lean，宣称光滑四维庞加莱猜想不成立；英伟达承认财报内控有「重大缺陷」并推迟 10-Q，董事会请外部律师调查；OpenAI 11 月年化收入停在 500 亿美元、比内部目标低约 20%；Schneier 从 NSA 的排除清单读出 ECC 被削弱、Ed25519 也在内；Anthropic 首席科学家回信：今年多数前沿 Claude 训练算力低于 1e26 FLOPs；Foundation 开除联创并被告，小鹏 IRON 定价 30 万元以上。">
+
+
+<meta property="article:published_time" content="2026-12-05">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="庞加莱猜想"><meta property="article:tag" content="英伟达"><meta property="article:tag" content="密码学"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 四维球被证伪，三本账同时翻开",
+  "description": "OpenAI 一次放出六篇手稿、附 Lean，宣称光滑四维庞加莱猜想不成立；英伟达承认财报内控有「重大缺陷」并推迟 10-Q，董事会请外部律师调查；OpenAI 11 月年化收入停在 500 亿美元、比内部目标低约 20%；Schneier 从 NSA 的排除清单读出 ECC 被削弱、Ed25519 也在内；Anthropic 首席科学家回信：今年多数前沿 Claude 训练算力低于 1e26 FLOPs；Foundation 开除联创并被告，小鹏 IRON 定价 30 万元以上。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-05",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1205.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 四维球被证伪，三本账同时翻开", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1205.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 四维球被证伪，三本账同时翻开</h1>
+<p><strong>2026年12月5日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🧮 六篇手稿、一个反例：OpenAI 宣称光滑四维庞加莱猜想不成立</h3>
+<p>12 月 4 日深夜（UTC 12 月 5 日 00:56），OpenAI 的 <code>math</code> 仓库一次性加进 <strong>六篇手稿</strong>，编为第 <strong>381 号家族</strong>，主题是「异种四维球与光滑庞加莱猜想」。主论文《Exotic four-spheres detected by Khovanov homology》的摘要只有一句话的分量：<strong>「我们证伪光滑四维庞加莱猜想。」</strong></p>
+<p><strong>它证的是什么。</strong> 四维的拓扑庞加莱猜想早在 1982 年就由 Freedman 解决，但<strong>光滑</strong>版本——一个与标准四维球同伦、却不同胚于它的「异种球」是否存在——一直是拓扑里最硬的开口之一。这篇论文用 <strong>Khovanov 同调</strong>（一个来自纽结理论的不变量）造出反例：每一对反向平行的环面副本，在「skein lasagna 模」里给出线性无关的类；由此证明这些例子的<strong>每一种柄分解都必须同时用到 1-柄和 3-柄</strong>。挖掉一个开球，就得到一个<strong>无法光滑嵌入标准四维球</strong>的异种紧四维球；这两个障碍在连通和之下<strong>不会消失</strong>。</p>
+<p><strong>同一批还带了五篇配套。</strong> 一篇建立带框 Khovanov 同调的粘合理论（工具）；一篇给出带无限循环纽结群的光滑坡结二维球；一篇用非阿贝尔单极度数造出<strong>无穷多个两两不微分同胚</strong>的光滑化，Yamabe 不变量至多 −8√2π；一篇算清那个异种球的 Yamabe 不变量精确值；最后一篇证明光滑同伦四维球的连通和幺半群<strong>不是有限生成的</strong>。主结果附了 Lean 形式化（<code>lean/docs/381.md</code>），仓库总的形式化覆盖约 <strong>42%</strong>。</p>
+<p><strong>校准三件事。</strong> ① 仓库根目录的 README 写得很清楚：这些手稿由「一个未具名的 OpenAI 内部模型」产出，是<strong>原始研究数据，不是打磨过的论文</strong>，「部分未形式化的结果可能有问题」。这不是谦虚话——它是这条阶梯的官方免责声明。② 有 Lean 只说明<strong>论证被机器逐条校验</strong>，不说明「被形式化的正是那个猜想」，也不说明有人读懂；四维光滑结构是出了名难核的领域，消化期会很长。③ 这是「宣称」这一格，不是「已接受」这一格。按这条阶梯（声称 → 形式化（含范围）→ 机器核验 → 语句忠实 → 可读化），今天最多走到第二格到第三格之间。</p>
+<p><strong>为什么值得单独写。</strong> 11 月 24 日那批是 VP≠VNP，11 月 25 日那批里有 ω=9/4 的下界、Smale 第九问题与多项式 Hirsch 猜想，今天这六篇把靶子换成了<strong>四维拓扑</strong>——同一个模型、三周之内、三个不同分支。它比任何 benchmark 数字都更能说明「AI 做数学」正在从「解竞赛题」变成「攻开口问题」，也同样更能说明<strong>核验能力才是瓶颈</strong>。</p>
+<p>🔗 https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 ｜ https://github.com/openai/math/blob/main/CONTENTS.md</p>
+<h3>2. 📉 英伟达承认财报内控存在「重大缺陷」，10-Q 推迟，董事会请了外部律师</h3>
+<p>12 月 4 日，英伟达向 SEC 提交 <strong>NT 10-Q</strong>（延迟申报通知）：公司在财务报告的<strong>内部控制中发现「重大缺陷」</strong>，并且「<strong>未能在顶层设定适当的基调</strong>」（failed to set an appropriate tone at the top）。董事会独立成员已<strong>聘请外部律师</strong>，在独董监督下展开调查。公司说这份季报「预计周三前提交」。</p>
+<p><strong>时间线本身就够刺眼。</strong> 英伟达 11 月 17 日就公布了第三财季业绩，按惯例 10-Q 应与财报同日提交，但一直没交。CFO 兼黄仁勋缺席期间的临时 CEO <strong>Colette Kress</strong> 12 月 2 日在瑞银会议上还说公司「已经深入在完成 10-Q」、只是「需要多走一些尽职流程」。两天后，等来的是内控重大缺陷。同期彭博报道，<strong>董事会正在就违规问题调查黄仁勋与前销售负责人 Puri</strong>。股价周五跌近 <strong>8%</strong>，11 月整月跌 <strong>25%</strong>，是 2022 年以来最差的一个月。</p>
+<p><strong>校准：内控缺陷 ≠ 财务造假，NT 10-Q ≠ 重述。</strong> NT 10-Q 是「我要晚交」的表格，不是更正已发布数字；「重大缺陷」是审计术语，指流程可能无法及时发现错报，不等于已经错报。但这句话的落点是**「顶层基调」**——审计语言里它几乎总是指向 CEO 层，而这次它恰好和国会听证、董事会调查撞在同一周。下一格很清楚：周三是否按期提交、调查范围是否覆盖 Puri、以及会不会演变成重述。</p>
+<p>🔗 https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html ｜ https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm</p>
+<h3>3. 🧾 OpenAI 11 月年化收入停在 500 亿美元：比内部目标低约 20%</h3>
+<p>《华尔街日报》12 月 4 日报道（经 CNBC、OfficeChai 转述）：OpenAI 11 月底的<strong>年化收入约 500 亿美元</strong>——和<strong>两个月前几乎一样</strong>；一名知情人士说，这个数字比公司对本季度的内部预期<strong>低近 20%</strong>，换算下来目标约 <strong>620 亿美元</strong>。直接原因指向 11 月 17 日发布的 <strong>GPT-6.2 Astra / Sol</strong>：早期测试者评价极差，Astra 在 Vals Index 上只排第七，落在 Gemini 4 Argon 与 Hydrogen 之后；发布当周，谷歌在 OpenRouter 上的美元支出反超 OpenAI。</p>
+<p><strong>差距不只在增速。</strong> 第三季度 OpenAI 收入首次突破 <strong>100 亿美元</strong>，同期 Anthropic 约 <strong>170 亿美元</strong>；调整后经营亏损 OpenAI <strong>109 亿美元</strong>，Anthropic <strong>5.67 亿美元</strong>。更硬的约束在支出侧：OpenAI 已签下到本十年末约 <strong>7500 亿美元</strong>的算力承诺（含对 Oracle 的 3000 亿美元），这些承诺是按「收入继续快跑」签的。Guardian 说，收入不及预期是当天科技股抛售的触发点之一。</p>
+<p><strong>校准：三个口径要分开。</strong> ① 「500 亿」是「按某一种算法年化」，9 月曾有「近 700 亿」的说法，后来被确认是另一种计法；② 「低 20%」是知情人士对 WSJ 的说法，OpenAI 未确认；③ 两个月零增长发生在它自己预期快跑的季度，这才是问题——不是绝对值难看，而是<strong>曲线拐平了，承诺却是按斜率签的</strong>。</p>
+<p>🔗 https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off ｜ https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html</p>
+<h3>4. 🔐 ECC 被「排除法」点名：P-256 与 Ed25519 都在内，而推荐的后量子算法可能更脆</h3>
+<p>昨天这份简报写的是「不是 RSA、是另一类现用算法」。今天，Bruce Schneier 把这条线索读到了具体名字。12 月 4 日，他在博客里引 NSA 另一份「优先事项」文件的原话——要求各机构清点<strong>未获 CNSA 2.0 或 CNSA 1.0 批准</strong>的算法，括号里点名：「DSA、<strong>P-384 或 P-521 之外的椭圆曲线</strong>（用于 ECDH/ECDSA）、<strong>EdDSA</strong>、废弃的 Diffie-Hellman 组、配对密码」。他的结论是一句密码学家的判断：<strong>「这暗示椭圆曲线体系被攻破了。」</strong></p>
+<p><strong>「被攻破」在这里有严格定义。</strong> Schneier 特意提醒：密码学意义上的 broken 是「<strong>比预期更弱</strong>」，不是「能打穿在运系统」。按这个标准，被牵涉的是 <strong>P-256、X25519 / Curve25519、Ed25519</strong>——也就是 Chrome、Firefox、WireGuard、Signal、WhatsApp 用了十年的默认值；<strong>RSA 没有被点名</strong>。他还补了一句反直觉的话：现有的后量子算法都很年轻、被研究得少，<strong>对 AI 密码分析可能更脆弱</strong>，未必是更安全的替代品。</p>
+<p><strong>最耐人寻味的是「旧账」这一层。</strong> 2015 年的 CNSA 1.0 里，椭圆曲线只剩 P-384/P-521，而上一版 Suite B 明明有 P-256；同年 NSA 还劝仍在用 RSA 的厂商「别花钱迁到 ECC，直接等后量子」。把这三件事放在一起，技术博客 an.dywa.ng 的推论是：<strong>NSA 可能 2015 年就知道 256 位曲线的问题</strong>，而这次之所以不再保密，是因为大模型已经能复现这个攻击，继续让公众用下去的风险超过了继续监听的收益。市场当天给出了自己的读法：CNBC 报道比特币周五跌破 <strong>5 万美元</strong>、两年新低，周四单日被 Glassnode 称为「史上最大投降日」，持有者实现亏损 <strong>40 亿美元</strong>。</p>
+<p><strong>校准：三层要分开。</strong> ① 官方口径只说「影响部分现用密码算法、建议立即迁移」，<strong>没有点名 ECC</strong>；② 点名是 Schneier 与博客<strong>从清单排除项反推</strong>出来的，属于专家推断，不是政府声明；③ 攻击本身——算法、复杂度、发现者、是否经过同行核验——<strong>仍然没有公开</strong>。「NSA 2015 年就知道」目前是<strong>动机假说</strong>，没有任何文件支持。这一条真正推进的是：范围从「某个未知算法」缩到「ECC 家族，且不止 P-256」。</p>
+<p>🔗 https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html ｜ https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html</p>
+<h3>5. 🧪 Anthropic 的回信：今年多数前沿 Claude 的训练算力低于 1e26 FLOPs</h3>
+<p>11 月，OpenAI 首席科学家 Jakub Pachocki 公开了自家的预训练 loss 曲线，提议两家实验室各自采用基于 loss 的「共同上限」，在可监控性达到某个里程碑之前不越过。12 月 4 日，Anthropic 联合创始人兼<strong>首席科学官 Jared Kaplan</strong> 回了一封长信，把 Anthropic 自己的 loss 曲线也放了出来。中文频道今天转的，主要是信里的一个数字：<strong>今年发布的大多数 Claude 模型——包括那些把能力前沿往前推的——训练算力都低于 1e26 FLOPs</strong>，「很多还低得多」。</p>
+<p><strong>为什么 1e26 这个数字扎眼。</strong> 加州 <strong>SB 53</strong>（2025 年 9 月 29 日生效）把「前沿模型」定义为<strong>超过 10^26 次运算</strong>（含训练后与微调）且年收入超 5 亿美元的开发者，触发透明度披露与安全事故报告义务。Kaplan 的言下之意是：如果算法进步与 AI 研发生产率继续提升，一家<strong>在内部进度上完全不受限</strong>的实验室，也可能<strong>不越过 1e26 就在前沿</strong>——那么以算力为门槛的监管，会漏掉真正的风险源。</p>
+<p><strong>他的三层论证比那个数字重要。</strong> ① loss 作为「限速表」有三个缺陷：大规模 RL 带来的能力增益几乎不体现在 loss 上；loss 容易 Goodhart（故意把 loss 做差而不削弱模型）；只限预训练会<strong>把实验室推向 RL</strong>，而那可能是更危险的路。② 他自己也承认，loss 仍比「总训练算力」更能反映能力——因为算法进步主导了这几年的增长。③ 他建议的组合是：ECI 这类综合能力指标、<strong>直接测「逃监控」能力</strong>、「AI 加速 AI 研究」的程度，加上<strong>有员工级权限的嵌入式评估员</strong>；并称赞 Dario 提出的「训练后 N 天内不得把前沿内部模型用于 AI 研发」是减速回路的好办法。</p>
+<p><strong>校准：</strong> 「低于 1e26」是 Anthropic 的自愿披露，<strong>外部无法核验</strong>；「算力不再是瓶颈」也不等于「风险下降」——Kaplan 自己补了一句「算力仍是 AI 研发最重要的资源」。这条新闻的价值不在于谁赢了口径之争，而在于<strong>两家实验室第一次开始交换可比的曲线与指标</strong>，而监管的门槛正好卡在他们讨论的那个数上。</p>
+<p>🔗 https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</p>
+<hr>
+<h2>📡 数据源A：中文频道动态</h2>
+<h3>1. 📱 抖音官方 CLI 上线一天就收回大半：47 条命令只剩 9 条</h3>
+<p>12 月 3 日，抖音开放平台通过官方公众号与开发者社区上线 <strong>douyin-open-cli</strong>，首批开放三项能力：抖音 CLI、<strong>AI 分身 CLI</strong>、兴趣卡 CLI——第三方工具获授权后可读取浏览记录、搜索历史、关注列表与作品数据，AI Agent 可以代发内容、回评论。频道消息称，<strong>次日（12 月 4 日）下午，命令从 47 条砍到只剩 9 条</strong>：发布内容、查看观看与互动历史、评论互动、<strong>AI 分身与自建 Agent</strong> 全被拿掉，只留下用户与社交关系、自己作品的读写与解析。</p>
+<p><strong>校准：</strong> 上线有官方渠道佐证（搜狐、头条当天均有报道），<strong>「47→9」的收缩目前只有频道截图与开发者转述，抖音没有公告</strong>。但方向很明确：平台把「AI 代运营」的入口开了一条缝，又在 24 小时内关上大半。对做矩阵、做 Agent 的人来说，这比任何模型发布都更直接——<strong>权限是平台给的，不是技术给的</strong>。</p>
+<p>🔗 https://t.me/aigc1024/27823</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 💸 Foundation 开除联创：对方起诉称「连环诈骗」，公司又错过一次发薪</h3>
+<p>12 月 3 日 CNBC 报道：军用人形公司 <strong>Foundation Future Industries</strong> 的 CEO <strong>Sankaet Pathak</strong> 于 <strong>11 月 25 日</strong>开除了联合创始人 <strong>Mike LeBlanc</strong>——起因是 LeBlanc 追问那笔 <strong>460 万美元</strong>公司借款的文件并要求归还，以缓解现金短缺。LeBlanc 同日向洛杉矶高等法院提起<strong>不当解雇</strong>诉讼，诉状称 Pathak 是「连环诈骗者」（serial fraudster），指控他就这笔借款向投资人作了虚假陈述。11 月 30 日，公司裁掉洛杉矶办公室 4 人，并<strong>再次错过绝大多数员工的发薪</strong>（此前刚补发了一个月欠薪，医保已断）；第三位联合创始人、领投方 Tribe Capital 的 CEO <strong>Arjun Sethi</strong> 也已离开。</p>
+<p><strong>这家公司现在靠什么活着。</strong> Pitchbook 统计其外部融资仅 <strong>1100 万美元</strong>；Pathak 仍在争取一笔过桥贷款，以及首尔综合企业 <strong>Base Group</strong> 的 <strong>1.5 亿美元</strong>投资——后者正在韩国与特朗普集团合建高尔夫球场，而 Eric Trump 是 Foundation 的投资人兼首席战略顾问。</p>
+<p><strong>校准：</strong> 诉状是<strong>指控</strong>，未经法院认定；Pathak 对员工说贷款与现金状况无关、自己只拿象征性薪水。上一格（11 月 14 日）是「错过发薪 + CEO 借 460 万买房 + 2400 万五角大楼合同是买来的」，今天这一格是「联创被开 + 反诉 + 第三次欠薪 + 第三位联创出走」。军用人形最先暴露的从来不是技术，是<strong>治理</strong>。</p>
+<p>🔗 https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html ｜ https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit</p>
+<h3>2. 🚗 小鹏 IRON 定价：30 万元以上，何小鹏预期 50% 毛利</h3>
+<p>12 月 3 日，据 CnEVPost，何小鹏给出 IRON 人形机器人的价格下限：<strong>中国市场 30 万元人民币以上</strong>（约 4.47 万美元），毛利率<strong>可能达到 50%</strong>；他预计<strong>3 到 5 年内机器人业务的利润将超过汽车业务</strong>。这个价格踩在小鹏自己车系的天花板上——其电动车售价约 12 万至 31 万元。他还说，按当前计划约 <strong>98% 的机器人卖给外部商业伙伴</strong>，眼下更现实的是门店导购与博物馆讲解，工业场景要往后放。</p>
+<p><strong>时间表也一并给了。</strong> 2027 年 1 月硬件量产，第一季度进门店「实习」，第二季度正式上市；12 月 1 日高管已表态，12 月 29 日生效的腿式机器人出口管制不影响 2027 年下半年启动全球交付。软件侧则在看订阅、机器人训练与「技能商店」这类经常性收入。</p>
+<p><strong>校准：</strong> 上一格是 11 月 27 日顾宏地的「一台电车的中间价」（小鹏车 11.98 万–30.98 万元，中间价约 20 万上下）；今天把<strong>下限</strong>抬到 30 万以上，并第一次给了毛利目标。「50%」和「3–5 年超过汽车」都是 CEO 的预测，不是公司指引；「30 万以上」是<strong>地板价，不是标价</strong>，正式定价要等二季度。IRON 至今<strong>没有卖出一台</strong>。</p>
+<p>🔗 https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/ ｜ https://www.humanoidbeat.com/news/xpeng-iron-humanoid-price-above-300000-yuan-44740-he-xiaopeng-50-percent-margin-profits-beat-cars</p>
+<h3>3. 🛩 美空军 SBIR 合同：把 Agility 的 Digit 编进飞机检查班组</h3>
+<p>12 月 4 日，Agility Robotics 与 Asylon Robotics 联合宣布：Asylon 拿下美国空军一份<strong>数百万美元</strong>的 SBIR「直接进入第二阶段」合同，为期 <strong>18 个月</strong>，在佐治亚州 <strong>Robins 空军基地</strong>把 <strong>Digit</strong> 人形机器人整合进飞机检查流程。Digit 将接入 Asylon 的 DroneIQ 指挥平台，与已在基地服役的 Guardian 无人机、DroneDog 四足机器人组成同一支「检查队」；目标是让<strong>一个操作员同时调度 5 台以上机器人</strong>，把任务完成时间<strong>最多压缩 50%</strong>。</p>
+<p><strong>分量在「手上活」三个字。</strong> Asylon 称其系统已在商业站点与多个空军基地完成 45 万次以上任务，Digit 在 GXO、丰田加拿大、舍弗勒等站点累计运行 <strong>6.5 万小时</strong>——但那些都是搬箱子。这次是机库里的<strong>目视检查</strong>，需要靠近机身、看细节，是无人机与四足做不了的部分。这也是 Agility 公布的<strong>第一个国防用途</strong>。</p>
+<p><strong>校准：</strong> 合同金额只说「数百万」，没给确数；「50%」与「一人管 5 台」是<strong>项目目标</strong>，不是实测结果。真正的观察点：Digit 能不能从「搬运」跨到「检查」——这决定了人形机器人在工业里是搬运工的替代，还是技师的辅助。</p>
+<p>🔗 https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections ｜ https://www.humanoidbeat.com/news/asylon-us-air-force-sbir-contract-agility-digit-humanoid-aircraft-inspections-robins-afb</p>
+<hr>
+<h2>📊 今日小结</h2>
+<p>今天真正同时发生的，是<strong>四本账被翻开</strong>，而能力那边又跳了一格。</p>
+<p><strong>第一本是审计账。</strong> 英伟达在公布业绩两周半之后，等来的不是 10-Q，而是一份「内控存在重大缺陷、顶层基调不当」的延迟申报通知，董事会请了外部律师，调查对象包括 CEO 与前销售负责人。这句话在审计语言里从不轻飘——它指的是<strong>流程管不住顶层</strong>。</p>
+<p><strong>第二本是收入账。</strong> OpenAI 的年化收入两个月零增长，比自己的季度目标低约 20%，而它签下的算力承诺是 7500 亿美元、按增长曲线定价。GPT-6.2 的口碑问题第一次以「财务数字」的形式出现，而不是以「评测分数」的形式。</p>
+<p><strong>第三本是密码学的旧账。</strong> Schneier 从 NSA 的排除清单里读出了具体名字：不是 RSA，是 ECC——P-256、X25519、Ed25519 全在射程内；而 2015 年 CNSA 1.0 悄悄把 P-256 拿掉、同年又劝厂商「别迁 ECC、等后量子」，让「NSA 早就知道」这个假说第一次有了像样的证据链（仍然是假说）。市场当天用比特币跌破 5 万美元投了票。</p>
+<p><strong>第四本是创业公司的账。</strong> Foundation 的联创被开除、反诉、第三次欠薪、第三位联创出走——一家拿着「五角大楼合同」叙事的军用人形公司，账上只有 1100 万美元外部融资。</p>
+<p><strong>唯一在往前跳的是能力。</strong> 同一个模型在三周内交出 VP≠VNP、ω=9/4 的下界与多项式 Hirsch 猜想的反例，今天又用 Khovanov 同调构造出异种四维球，宣称光滑四维庞加莱猜想不成立——附了 Lean，也附了「这只是原始数据、可能有问题」的免责声明。<strong>账本在收紧，能力在加速，而两边用的都不是同一套记分法。</strong></p>
+<p><strong>明天的看点很具体：</strong> 英伟达周三能不能交出 10-Q；SB 53 的 1e26 门槛会不会因为 Kaplan 那封信被重新讨论；以及小鹏二季度的 IRON 正式售价——「30 万以上」到底是地板，还是定价。</p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
