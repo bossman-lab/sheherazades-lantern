@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anthropic 与 OpenAI 联合声明：两家在测试未发布模型时各自发现现用密码学的数学弱点，已上报政府、决定不公开方法并把自家迁移提前到 2027 上半年；英伟达同一份延迟申报里承认普华永道旧审计报告不可再依赖，黄仁勋闭门证词『不记得』138 次；微软发布 MAI Transcribe 2.5；Apollo 称 OpenAI 给的评估权限比承诺少；珠海航展前央视放出人形机器兵与机器狼；Mirokaï 厂商进入司法清算。">
+<title>今日AI简报 — 漏洞是 AI 找到的 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 漏洞是 AI 找到的">
+<meta property="og:description" content="Anthropic 与 OpenAI 联合声明：两家在测试未发布模型时各自发现现用密码学的数学弱点，已上报政府、决定不公开方法并把自家迁移提前到 2027 上半年；英伟达同一份延迟申报里承认普华永道旧审计报告不可再依赖，黄仁勋闭门证词『不记得』138 次；微软发布 MAI Transcribe 2.5；Apollo 称 OpenAI 给的评估权限比承诺少；珠海航展前央视放出人形机器兵与机器狼；Mirokaï 厂商进入司法清算。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1206.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 漏洞是 AI 找到的">
+<meta name="twitter:description" content="Anthropic 与 OpenAI 联合声明：两家在测试未发布模型时各自发现现用密码学的数学弱点，已上报政府、决定不公开方法并把自家迁移提前到 2027 上半年；英伟达同一份延迟申报里承认普华永道旧审计报告不可再依赖，黄仁勋闭门证词『不记得』138 次；微软发布 MAI Transcribe 2.5；Apollo 称 OpenAI 给的评估权限比承诺少；珠海航展前央视放出人形机器兵与机器狼；Mirokaï 厂商进入司法清算。">
+
+
+<meta property="article:published_time" content="2026-12-06">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="密码学"><meta property="article:tag" content="英伟达"><meta property="article:tag" content="语音识别"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 漏洞是 AI 找到的",
+  "description": "Anthropic 与 OpenAI 联合声明：两家在测试未发布模型时各自发现现用密码学的数学弱点，已上报政府、决定不公开方法并把自家迁移提前到 2027 上半年；英伟达同一份延迟申报里承认普华永道旧审计报告不可再依赖，黄仁勋闭门证词『不记得』138 次；微软发布 MAI Transcribe 2.5；Apollo 称 OpenAI 给的评估权限比承诺少；珠海航展前央视放出人形机器兵与机器狼；Mirokaï 厂商进入司法清算。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-06",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1206.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 漏洞是 AI 找到的", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1206.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 漏洞是 AI 找到的</h1>
+<p><strong>2026年12月6日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🔐 官方承认：那道裂缝是 AI 找到的</h3>
+<p>12 月 5 日，Anthropic 与 OpenAI 在两个官网同发一份《关于近期密码学进展的联合声明》。篇幅不到 500 词，但把过去十天的传闻钉在了一个事实上：<strong>「最近几个月，在测试未发布的模型时，Anthropic 与 OpenAI 的研究人员各自发现了保护互联网的部分密码学中的弱点。」</strong></p>
+<p><strong>三句限定，每句都重要。</strong> 弱点在<strong>底层数学</strong>里，而且<strong>一直存在</strong>——不是模型造出来的，是模型找到的；这些发现<strong>不影响 NIST 的后量子标准</strong>；它们<strong>不是对公众的眼前威胁</strong>。两家说，发现后已立即上报美国政府，此后一直与政府密切合作，包括就「披露什么、何时披露」反复磋商；政府 12 月 2 日那份建议立即迁移后量子的公告，指的就是这些发现。声明还特意切割了一句：这些弱点与 Anthropic 最近那批格密码论文<strong>无关</strong>。</p>
+<p><strong>传闻的版本长这样。</strong> 据 John D. Cook 与安全工程师 int08h 的整理，目前流传的具体说法是：一种新算法把 <em>N</em> 位椭圆曲线的安全强度从 <em>N</em>/2 位降到 <em>N</em>/3 位——<strong>256 位曲线提供的从 128 位安全降到约 85 位</strong>；384 位曲线恰好回到 128 位；<strong>RSA 没有变化</strong>。Cook 粗算，攻破 85 位安全需要的能量「能把一个湖烧开」，成本大约在 <strong>1000 万到 10 亿美元</strong>之间；比特币研究者 Justin Drake 的说法更直白：「资产少于 1000 万美元，目前不需要行动，别上当。」<strong>但截至今天，没有任何公开论文</strong>——P-256 是被匿名信源点名的，机制仍属推断。</p>
+<p><strong>工业界已经在用脚投票。</strong> Chrome 宣布 <strong>2027 年 3 月 15 日</strong>起不再信任 P-256 的 CA 密钥；OpenSSH 在 12 月 3 日把 <code>ssh-keygen</code> 新密钥的默认算法从 <strong>Ed25519 改成 ECDSA P-384</strong>，12 月 5 日又提交了 <strong>ML-DSA-87 + ECDSA-P384</strong> 的复合签名支持；Let's Encrypt 建议客户端默认改用 P-384 或 RSA-3072，并计划 2027 年 2 月提供基于 ML-DSA 的 Merkle 树证书。顺带纠正一个常见错位：<strong>这次不是量子计算机</strong>。后量子密码之所以叫「后量子」，只是因为它换了一套数学；这次攻击与量子无关，解法却相同——换数学。</p>
+<p><strong>真正的新事实在最后一段。</strong> 两家宣布：限制对这些发现的访问、收紧最强模型周边的安全、<strong>不发表方法，也不公布确切的发现时间线</strong>；同时给商用与内部模型加护栏，「防止它们帮助开发针对广泛使用密码的新攻击」；并把自家系统的迁移从「几年后」<strong>提前到 2027 年上半年</strong>，关键系统更早。这不是临时起意——11 月 30 日《The Information》就报道，OpenAI 首席研究官 Mark Chen 已要求研究员不要用公司 AI 去碰<strong>整数分解、离散对数、格问题、布尔可满足性</strong>，理由是这类突破可能「把互联网熔化」。</p>
+<p><strong>校准四件事。</strong> ① 官方确认的是「存在弱点」＋「是我们的模型在测试中发现的」，<strong>没有</strong>确认算法、复杂度与受影响范围；② 「<em>N</em>/3」「P-256」仍是二手推断与匿名信源，攻击本身未公开、未经同行核验；③ 密码学意义的 broken 是「<strong>比预期更弱</strong>」，85 位安全依然需要天价能量，P-384 目前被视为够用；④ 最该记下的不是「RSA 完了」（RSA 没被点名），而是<strong>一个科学出版规范的例外</strong>：发现者主动不发表，理由是给防御方留迁移时间。这个理由是否成立，2027 年上半年就是验收日。</p>
+<p>🔗 https://www.anthropic.com/news/joint-statement-cryptography ｜ https://openai.com/index/joint-statement-recent-advances-cryptography/ ｜ https://www.johndcook.com/blog/2026/12/05/dlp-attack/ ｜ https://www.int08h.com/post/how-cooked-are-your-keys/</p>
+<h3>2. 🧾 英伟达：旧审计报告「不可再依赖」，黄仁勋说了 138 次「不记得」</h3>
+<p>12 月 4 日那份延迟申报（NT 10-Q）里，除了昨天写过的「内控存在重大缺陷、未能在顶层设定适当基调」，还有一句更重的话：<strong>普华永道此前出具的审计报告「不应再被依赖」</strong>。据 Bloomberg/AFR，缺陷具体指向两处——<strong>高管披露潜在利益冲突的机制</strong>，以及公司顶层的基调。FT 补充，公司警告这些缺陷「可能导致年度或中期合并财务报表出现未被及时防止或发现的重大错报」，且 SEC 正在调查其会计操作。</p>
+<p><strong>12 月 5 日，众院外交事务委员会与中共问题特别委员会公布了 12 月 1 日闭门问询的全文记录</strong>（近 12 小时）。委员会新闻稿数了两个数字：黄仁勋说了 <strong>138 次「我不记得」</strong>、<strong>122 次「我不知道」</strong>；记录里有人当场问他：「黄先生，您是有记忆障碍吗？」</p>
+<p><strong>内容比数字更难处理。</strong> 他承认与 Megaspeed 前高管 Alice Huang 既有业务关系、也有亲密关系，「见过几次面，为了性」，「我不以此为荣，我后悔」；但「从没想过她可能是中国情报人员」，也从未接受过政府就此的反间谍简报。被问及她是否曾在无人监督下接触他的设备，他说「我不认为有」；再被追问是否曾与她在同一房间、设备在场时睡着，他说「相信 2024 年在上海发生过」。他称自己习惯性删除消息，但被问是否删过与总统的消息时，说记不清；承认在被要求作证到实际作证之间与特朗普通过话，但没谈作证。关于 Megaspeed，他说现场走访没发现走私证据，2025 年公司把它列入「禁售名单」一事他是事后才知道、且不知道原因。芯片流入中国，他重复了参院那场的说法：供应链「泄漏点太多」。</p>
+<p><strong>校准：</strong> 「不记得」不是伪证，12 小时问询里出现上百次也常见；但**「审计报告不可依赖」把事件从「晚交」升级为「此前审过的数字不能再当依据」<strong>——这是投资者最该注意的一格，比推迟本身重。下一格很清楚：下周众院情报委员会的闭门（涉密）听证，以及 12 月 17 日商务部长 Lutnick 在参院银行委员会作证。公司称 10-Q 预计</strong>下周三（12 月 9 日）**前提交。</p>
+<p>🔗 https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony ｜ https://www.afr.com/world/north-america/nvidia-delays-quarterly-report-says-pwc-audit-no-longer-reliable-20261205-p61k21 ｜ https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm</p>
+<h3>3. 🎙 微软 MAI Transcribe 2.5：一小时音频 6 秒转完，关键词支持 1 万个</h3>
+<p>微软 AI 发布 <strong>MAI Transcribe 2.5</strong>——距 11 月 18 日 Ignite 上的 2.0 只隔了三周。官方数字：<strong>每小时音频 0.10 美元</strong>、<strong>一小时音频 6 秒内转完</strong>、支持 <strong>65 种语言</strong>、关键词偏置上限 <strong>1 万个</strong>（官方称是多数竞品的 10 倍），在原有 60 种语言上<strong>词错率相对下降 23%</strong>，复杂会议的<strong>说话人分离错误率（WDER）下降 66%</strong>。</p>
+<p><strong>它把「又快又准」同时做到了。</strong> 在 FLEURS 的 64 种语言上平均词错率 <strong>4.5%</strong>，排第一；在 David AI 的独立语音识别榜（21 种语言、真实混乱对话）上也排第一；按 Artificial Analysis 的速度系数，比 Scribe v3 快 <strong>7.5 倍</strong>、比 GPT-Transcribe 快 <strong>8.7 倍</strong>、比 Gemini 3.5 Transcribe 快 <strong>3.7 倍</strong>。已上 Microsoft Foundry、OpenRouter、Microsoft Labs 与 Vercel。</p>
+<p><strong>校准：</strong> 除 David AI 榜外，上述对比均为厂商自测；「6 秒/小时」是内部测量口径，实际吞吐取决于并发与音频质量。这条真正的意义在价格与形态：<strong>转录正在变成按小时计价的公用事业</strong>，而 1 万词的关键词表意味着它可以吃下整本药品目录或 CRM——那才是企业愿意付钱的地方。</p>
+<p>🔗 https://microsoft.ai/news/mai-transcribe-2-5/</p>
+<h3>4. 👥 Antigravity 500 万周活，谷歌顺手把 Gemini 配额全量重置</h3>
+<p>12 月 5 日，谷歌 Antigravity 负责人 Varun Mohan 宣布这款 AI 编程工具达到 <strong>500 万周活跃用户</strong>，并给所有人<strong>重置了 Gemini 配额</strong>作为庆祝。CEO 皮查伊在 X 上说自己也要「享受这次重置」。免费个人账户是每周额度、可用 Gemini 4 Hydrogen；Pro 与 Ultra 额度更高、可用 Gemini 4 Neon，并有「每 5 小时刷新 + 每周上限」两层限制。</p>
+<p><strong>校准：</strong> 周活跃 ≠ 付费用户，官方没有给付费转化或留存；「重置配额」是发一次额度，不是提高上限，下周照旧。但在「编程 Agent 已经是红海」的当下，500 万周活是个值得记的规模数字——它说明这类工具的竞争已经从「能不能写代码」转到「额度够不够用」。</p>
+<p>🔗 https://x.com/_mohansolo/status/2129336314948681895 ｜ https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset</p>
+<h3>5. 🕵️ Apollo：OpenAI 给的评估权限，比承诺的少</h3>
+<p>12 月 4 日，TechCrunch 报道：被 OpenAI 选中做独立安全评估的 <strong>Apollo Research</strong>，其研究主管 Alex Meinke 公开表示，OpenAI 把「完整评估范围」理解成了「<strong>某一个模型训练中的一部分</strong>」。非营利机构 Nightingale 的备忘录更进一步：这个权限<strong>少于 OpenAI 公告里承诺的</strong>，而那份公告本身已经低于 Altman 说的「员工级访问」，「不足以评估 Apollo 被指派要评估的那些主张」。</p>
+<p><strong>为什么这条值得占一格。</strong> OpenAI 一向主张「行业可以自我监管」，办法就是让第三方评估员进驻。Apollo 的任务恰恰是最敏感的那类：模型会不会<strong>暗中与用户作对</strong>，公司现有的监控能不能发现。承诺里写的是「选定的公开与未发布模型、训练检查点、训练数据与评估结果、干预记录、监控系统与标记行为、以及能提供背景的研究员」。现在评估方说拿到的是其中一个切片。OpenAI 未回应 TechCrunch；CFO Sarah Friar 对 Axios 的说法是「我们在安全上是走了路的，不只是说」。</p>
+<p><strong>校准：</strong> 这是双方各执一词，没有第三方核验权限清单。但它与今天第一条形成对照：<strong>对外，实验室说安全要靠独立评估；对内，最敏感的能力被锁起来、连评估员也只看得到一部分。</strong> 自我监管的可信度，最终要用权限大小来证明，不是用声明。</p>
+<p>🔗 https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 🪖 珠海航展前，央视放出人形机器兵：单膝跪地，给三只机器狼打前进手势</h3>
+<p>12 月 2 日至 3 日，央视军事频道在<strong>珠海航展</strong>（12 月 7 日至 13 日）开幕前放出一段画面：一台比记者还高、穿着护甲的人形机器人，在<strong>兵器测试场</strong>的模拟战场里执行任务，身后跟着三只「机器狼」。它单膝跪地、朝狼群挥手——按报道的解释，这个手势是在告诉后方「前方安全，可以前进」。</p>
+<p><strong>能力清单不长，但都指向同一件事。</strong> 它演示了匍匐前进、抓取并放置<strong>爆破筒</strong>；靠身上挂的通信节点（光纤、5G 与调频）把不同无人平台联成一张网；在模拟巷战环境里与机器狼配合。目前样机被分配的角色是<strong>战斗工兵、防化、侦察</strong>；三只机器狼里最小的一只<strong>首次公开</strong>，定位是「无人爆破」，可携带爆炸载荷执行自杀式攻击与跟踪打击。另有一段演示：记者戴上可穿戴遥操作设备，机器人变成她的「替身」，抬臂、下蹲、前进几乎同步。</p>
+<p><strong>校准：</strong> 这是<strong>公开展示</strong>，不是列装。军事专家宋忠平自己说，从画面看这台机器仍<strong>需要人类遥控避障</strong>、尚未完全自主，「完全替代士兵还需要时间」；「机器狼」的载荷与自主性也没有独立数据。真正的分量在方向：兵器工业集团（NORINCO）把「人形＋四足＋通信节点＋遥操作」做成了一个可以演示的班组，而人形机器人在这里的角色不是搬箱子，是<strong>替人进入危险位置</strong>。同一周，工信部刚给民用陪护的「情感依赖」划了红线（12 月 4 日已写）——同一项技术，一头在限制「被依赖」，一头在演示「被替代」。</p>
+<p>🔗 https://www.globaltimes.cn/page/202612/1375547.shtml</p>
+<h3>2. 🪦 Mirokaï 厂商进入司法清算：欧洲「可爱派」先倒一家</h3>
+<p>巴黎公司 <strong>Enchanted Tools</strong> 12 月 2 日在 LinkedIn 宣布，因新一轮融资未能完成，已被法国法院裁定进入<strong>司法清算（liquidation judiciaire avec maintien de l'activité）</strong>——在法院监督下继续营业，以便整体出售而不是拆卖。运营维持到 <strong>12 月中旬</strong>，收购要约截止 <strong>12 月 11 日</strong>。</p>
+<p><strong>它卖的是什么。</strong> 公司 2021 年由 Aldebaran 联合创始人 <strong>Jérôme Monceaux</strong> 创立（Aldebaran 就是 NAO 与 Pepper 的东家）；Mirokaï 是一台<strong>用球体平衡、不用腿走路</strong>的两臂机器人，有动画脸和卡通角色设定，目标场景是医院、养老院、酒店与商店。最常被引用的部署在蒙彼利埃癌症研究所：儿童做放疗、大人不能留在治疗室时，Mirokaï 在旁边陪着。2022 年它拿过约 <strong>1500 万欧元</strong>种子轮，号称法国机器人史上最大种子轮；创始人当时说要融 <strong>1.5 亿欧元</strong>——之后再没有同量级的融资公布。待售清单包括机器人硬件（正在做 CE 认证）、社交交互/导航/抓取的 AI 栈、带 API 的软件平台、产学研合作，以及「试点成功后准备部署」的客户。</p>
+<p><strong>校准：</strong> 司法清算不等于立刻关门，它是「法院监督下继续营业、等待整体收购」；公司说融资失败「尽管多家知名战略投资人给出了强烈承诺」，但没说是谁、也没说目标金额。把它和 12 月 5 日那条 Foundation 放在一起看，人形赛道的死法已经有两种：<strong>一种是治理烂掉（Foundation），一种是融不到下一轮（Enchanted）</strong>。前有 Cartwheel Robotics 二月关门、K-Scale 去年取消订单——「可爱」不是护城河。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/enchanted-tools-judicial-liquidation-mirokai-buyer</p>
+<hr>
+<h2>📊 今日小结</h2>
+<p>今天四条线其实在回答同一个问题：<strong>谁能用、谁能知道、谁能依赖。</strong></p>
+<p><strong>密码学这条，答案第一次写成了官方文本。</strong> AI 证明了自己能找到现用数学里的裂缝，而两家实验室的选择是把它锁起来——不发表方法、不给时间线、收紧最强模型的周边、提前迁移。这不是「AI 变危险了」的抽象警告，而是一份具体的处置记录：<strong>能力到了，但他们决定先不说。</strong></p>
+<p><strong>评估这条是它的反面。</strong> 同一天，Apollo 说 OpenAI 给的权限是「一个模型训练的一部分」，比公告承诺的少。对外说安全靠第三方，实际给的窗口在缩。自我监管能不能信，要看权限清单，不看声明。</p>
+<p><strong>账本这条在往下走。</strong> 英伟达从「晚交 10-Q」走到「普华永道旧审计报告不可依赖」，138 次「我不记得」被写进国会新闻稿。内控缺陷不是造假，但它把此前审过的数字变成了「仅供参考」。</p>
+<p><strong>机器人这条是两条相反的线。</strong> 军用端，兵器工业集团在航展前把「人形＋机器狼＋遥操作」做成班组演示，角色是工兵、防化、侦察——机器的价值是替人挡危险；民用端，工信部上周给情感陪伴划了红线；资本端，靠「可爱」融资的 Enchanted 进了司法清算。一条在扩张用途，一条在限制用途，一条在证明用途之外没有护城河。</p>
+<p><strong>接下来几天很具体：</strong> 12 月 7 日珠海航展开展、12 月 9 日英伟达 10-Q 到期；12 月 11 日 Mirokaï 投标截止；下周众院情报委员会闭门听证黄仁勋；以及 2027 年上半年——两家实验室承诺的迁移截止日，也是「不发表」这个理由的验收日。</p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
