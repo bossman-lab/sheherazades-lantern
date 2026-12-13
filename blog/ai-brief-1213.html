@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="OpenAI 一次放出 12 篇数论手稿（abc、Schanuel、戴德金 ζ 函数的 ERH），MIT 的 Sutherland 用 2,008 个 Lean 模块独立复检、双内核全过，但「这些命题是否就是论文所声称的」仍未审；同一天，AI 智能体从 303 款显示器固件里挖出 12 把 HDCP 2.x 私钥；空军因 22 个已过审软件包依赖中国厂商代码锁上 Platform One；BC 省就枪击案前的 ChatGPT 记录起诉 OpenAI。机器人侧：宇树开源「技能即文件」，银河通用报 100 万小时但没给台数。">
+<title>今日AI简报 — 谁来核验 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 谁来核验">
+<meta property="og:description" content="OpenAI 一次放出 12 篇数论手稿（abc、Schanuel、戴德金 ζ 函数的 ERH），MIT 的 Sutherland 用 2,008 个 Lean 模块独立复检、双内核全过，但「这些命题是否就是论文所声称的」仍未审；同一天，AI 智能体从 303 款显示器固件里挖出 12 把 HDCP 2.x 私钥；空军因 22 个已过审软件包依赖中国厂商代码锁上 Platform One；BC 省就枪击案前的 ChatGPT 记录起诉 OpenAI。机器人侧：宇树开源「技能即文件」，银河通用报 100 万小时但没给台数。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1213.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 谁来核验">
+<meta name="twitter:description" content="OpenAI 一次放出 12 篇数论手稿（abc、Schanuel、戴德金 ζ 函数的 ERH），MIT 的 Sutherland 用 2,008 个 Lean 模块独立复检、双内核全过，但「这些命题是否就是论文所声称的」仍未审；同一天，AI 智能体从 303 款显示器固件里挖出 12 把 HDCP 2.x 私钥；空军因 22 个已过审软件包依赖中国厂商代码锁上 Platform One；BC 省就枪击案前的 ChatGPT 记录起诉 OpenAI。机器人侧：宇树开源「技能即文件」，银河通用报 100 万小时但没给台数。">
+
+
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="OpenAI"><meta property="article:tag" content="abc猜想"><meta property="article:tag" content="Lean"><meta property="article:tag" content="数论"><meta property="article:tag" content="HDCP"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 谁来核验",
+  "description": "OpenAI 一次放出 12 篇数论手稿（abc、Schanuel、戴德金 ζ 函数的 ERH），MIT 的 Sutherland 用 2,008 个 Lean 模块独立复检、双内核全过，但「这些命题是否就是论文所声称的」仍未审；同一天，AI 智能体从 303 款显示器固件里挖出 12 把 HDCP 2.x 私钥；空军因 22 个已过审软件包依赖中国厂商代码锁上 Platform One；BC 省就枪击案前的 ChatGPT 记录起诉 OpenAI。机器人侧：宇树开源「技能即文件」，银河通用报 100 万小时但没给台数。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-13",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1213.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 谁来核验", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1213.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 谁来核验</h1>
+<p><strong>2026年12月13日</strong></p>
+<hr>
+<h2>📡 数据源A：中文频道动态</h2>
+<h3>1. 🧪 23,000 个「研究技能」：从选题到投稿，斯坦福 REAP 把社科实证流程拆成 Skill</h3>
+<p>频道介绍了一个仓库 <strong>brycewang-stanford/Auto-Empirical-Research-Skills</strong>：<strong>23,000+</strong> 个 Agent 技能，覆盖经济、政治、社会、心理等 <strong>8 个社会科学学科</strong>，从选题、翻文献、洗数据、因果识别、稳健性检验、做表格到写正文，整条实证研究流水线都由技能串起来，仓库说明里写明「精选、可复现、支持用户上传」。</p>
+<p><strong>底数先核。</strong> 这个仓库不是今天才出现的：GitHub API 显示 <strong>created_at 为 2026-04-03</strong>、最后一次 push 是 <strong>12 月 8 日</strong>，目前 <strong>5,567 星</strong>，由 CoPaper.AI（斯坦福 REAP，StatsPAI 背后的团队）维护。也就是说，今天这条是<strong>频道转发</strong>，不是「今日开源」。</p>
+<p><strong>校准。</strong> 频道那套「二十分钟捣鼓出一篇够得着顶刊的论文」是文案，不是结论——技能库能自动化流程，不能自动化「审稿人挑刺」和「期刊不收 AI 稿」这两道现实约束；23,000 个技能里有多少是可复现的、有多少是模板堆出来的，仓库没有分层统计。值得记的是方向：<strong>把研究方法本身变成可调用的文件</strong>，这比多一个写作助手要具体。</p>
+<p>🔗 https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills</p>
+<h3>2. 🎨 豆包 CLI 的「一张 12 积分」：频道里的个人玩法</h3>
+<p>频道作者称，豆包近期开放了 CLI，用 <strong>Seedream 5.5</strong> 出一张图扣 <strong>12 积分</strong>，他手里还剩一万多积分「根本用不完」，于是一口气把自制的「照样拍」插件接了进去：先用 <strong>MiniMax</strong> 反推提示词，再用 SD 5.5 生图；若换 <strong>DeepSeek V4.1 Flash</strong> 做反推，因豆包目前小额免费，可能根本不扣积分。插件此前已支持 <strong>Codex CLI</strong>，作者说下一步或许接 Antigravity CLI。</p>
+<p><strong>校准。</strong> 这是<strong>频道自述的单人体验</strong>，积分单价随活动与档位变化，不能当官方定价；「可能不扣积分」是作者的推测，不是计费规则。能确认的只有一点：国产模型的命令行入口正在被第三方插件当成「便宜的批量出图管道」在用。</p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🧮 OpenAI 一次放出 12 篇数论手稿：abc、Schanuel、ERH 全在里面，第三方的 Lean 复检已经跑完</h3>
+<p>12 月 12 日，OpenAI 的数学仓库更新了 <strong>history.md</strong>：一次性新增 <strong>12 篇手稿</strong>（论文版本为 <strong>12 月 11 日</strong>），分三个族。</p>
+<p><strong>摊开看是哪 12 篇。</strong> <em>超越数论</em>（family 382）8 篇：算术张量几何、张量的 Adelic 比较与 Hodge 滤链、周期之间的单值与代数关系、<strong>Schanuel 猜想</strong>、阿贝尔簇的 Mumford–Tate 猜想、<strong>奇数 ζ 值的代数独立性</strong>、Leopoldt 与 Gross–Kuz'min 猜想、p 进 Schanuel。<em>丢番图问题</em>（family 383）3 篇：<strong>abc 猜想</strong>（对互素正整数 a+b=c 给出 c/rad(abc)^{1+ε} 的显式上界，并对有理 ε 给出计算最小界的算法）、<strong>Vojta 猜想与强 Bombieri–Lang</strong>、混合 Shimura 簇上的有效 Zilber–Pink。最后一篇（family 384）是<strong>戴德金 ζ 函数的扩展黎曼猜想</strong>——每个数域的非平凡零点都在临界线上，有理数域那一条就是黎曼猜想。仓库自述目前共 <strong>748 篇手稿、379 个结果族</strong>。</p>
+<p><strong>这件事接在哪一格后面。</strong> 12 月 7 日，Anthropic 的数学家 Levent Alpöge 在 X 上称用 Claude 得到了 abc、Vojta、有效 Roth/Mordell 等结果，但只放出 <strong>41 个 Lean 文件的命题、证明全是 <code>sorry</code></strong>（本刊 1208 已写）。OpenAI 在 history.md 里主动写下这条 N.B.，并说明 Alpöge 分享的是 <strong>Lean 形式化的问题陈述</strong>（<code>alpo.ge/statements_only.tar.gz</code>），而他们想公开自己的路线——尤其是<strong>数论与「张量欧氏几何」之间那个意外的联系</strong>。换句话说，两边不是同一份证明的两个版本：一边是「命题 + 锁起来的关键定义」，一边是「论文 + Lean」。</p>
+<p><strong>核验已经跑到哪一步。</strong> MIT 的 <strong>Andrew Sutherland</strong> 做了一个独立核验页（<code>math.mit.edu/~drew/erh/</code>），页面标注 <strong>last updated 2026-12-12 21:00 UTC，所有检查已结束</strong>：</p>
+<ul>
+<li>ERH 的解答模块 <strong>1,081 个、199,784 行 Lean</strong>，只叠在 Mathlib 上；加上同一目录里 abc 证明的 <strong>927 个模块</strong>，重放覆盖 <strong>2,008 个模块</strong>；</li>
+<li>沙箱内构建 <strong>210 秒、0 错误 0 panic</strong>，构建后源码树未变；</li>
+<li><code>#print axioms</code>：<strong>5 个定理全部只依赖 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code></strong>；</li>
+<li>证明自带的 Mathlib 与一份干净的 Mathlib <strong>逐字节相同</strong>（8 个包目录）；</li>
+<li>双内核复检：<code>leanchecker</code> <strong>2,008/2,008 通过</strong>，<code>lean4lean</code> 同样 <strong>2,008/2,008 通过</strong>；</li>
+<li>OpenAI 的挑战文件由 Sutherland 一方用<strong>独立、干净的 Mathlib</strong> 编译：<strong>5 条 <code>sorry</code> 警告、0 错误</strong>。</li>
+</ul>
+<p><strong>关键限定句在页面上。</strong> 核验页自己写明：被检查的命题是 <strong>OpenAI 挑战文件里的那些命题</strong>，「它们是否就是论文所声称的，是另一个问题，本次检查无法回答」。这句话把这次的成色钉死在一个特定台阶上：<strong>证明合法、机器复核过、命题由第三方用独立环境重编译过，但「语句忠实」还没人审</strong>。</p>
+<p><strong>数学界的第一反应不是欢呼。</strong> 《科学美国人》12 月 12 日的报道说，外部数学家已核验其中一部分，包括一项<strong>对黎曼猜想的重要扩展</strong>（先于 Alpöge 的一项宣称）；但也在其他几篇里<strong>发现了 bug，可能容易修</strong>。智利天主教大学的 Hector Pasten 说 Schanuel 特别有意思：「我们完全不知道该怎么下手，OpenAI 的证明很短，而 Anthropic 没有声称它。」哥伦比亚的 Michael Harris 说：「这似乎是 OpenAI 希望全世界重复的那句话。时间会告诉我们，这是不是一种有人愿意去研究的理论。」同校的 Nestor Guillen 说得更直：「少数几个实体在玩抢分的游戏」，像「骚乱中抱着抢来的电器跑」。David Loeffler 的句子最耐读：「它看起来完全没用到当代数论的任何方法……这让我担心，我们数论学家过去三十年做的一切，也许都变得无关了。」</p>
+<p><strong>校准五条。</strong> ① 编译通过 + 双内核复检，<strong>不等于</strong>数学界已经读懂证明；② 挑战文件的命题是否忠实于论文，核验方明确说未决；③ 其他几篇里已被发现 bug，虽然可能易修；④ 这个仓库<strong>有撤回先例</strong>——10 月 7 日因一处符号错误失效了关键引理，撤回三篇、修补 14 篇，并公开把「顶级结果的形式化比例」写成 <strong>300/719 ≈ 42%</strong>（10 月口径）；⑤ 12 篇里有多少带 Lean，仓库本次没有逐篇标明。</p>
+<p><strong>下一格。</strong> 不是再发一批，而是：<strong>数学家逐篇读、bug 清单公开、以及「这些 Lean 语句就是那些定理」这句话由谁来签</strong>。</p>
+<p>🔗 https://github.com/openai/math/blob/main/history.md ｜ https://math.mit.edu/~drew/erh/</p>
+<h3>2. 🔐 AI 智能体把 HDCP 2.x 的私钥从显示器固件里挖出来：303 款、12 把钥匙</h3>
+<p>12 月 10 日，Vector 35 的研究员 <strong>Xusheng Li</strong> 在 Binary Ninja 博客发出《Breaking HDCP 2.x — Part 1》。起点很偶然：他先用 ChatGPT 查「桌面显示器会不会像智能电视那样上报屏幕内容」，结果在<strong>公开的显示器固件更新</strong>里撞见一组 HDCP 2.x 接收端证书与私钥。AI 智能体随后扫了 <strong>814 个公开固件、303 款显示器、31 个品牌</strong>，共找到 <strong>12 组接收端身份与私钥</strong>，还发现一个 <strong>16 字节的 LC128 全局秘密</strong>出现在 <strong>627 个固件文件</strong>里。</p>
+<p><strong>它还自己动手补了另一半。</strong> 为了拿到这个秘密，智能体用已知漏洞 root 了一台二手 <strong>OnePlus 7 Pro</strong>，<strong>约 5.5 小时</strong>逐字节爆破出来；然后又花了 <strong>24 小时以上</strong>，在 AMD/Xilinx <strong>ZCU104</strong> 开发板上从零写出了 HDCP 2.x 接收端。<strong>12 把钥匙全部通过认证</strong>，解出了受保护的 4K 视频——Chrome 里 Blender 的《Sintel》，以及 Safari 里的 <strong>4K Netflix</strong>。实测确认三星 <strong>U32J590</strong> 与 <strong>Pixio PX278 Wave</strong> 的零售机在用泄露的身份；Pixio 已确认并<strong>下架固件下载</strong>。</p>
+<p><strong>校准。</strong> HDCP 1.x 的主密钥 <strong>2010 年就公开过</strong>，这次是 2.x；但别写成「HDCP 被攻破」——作者自己说 2.3 的密码设计「看起来经受住了时间的考验」，破的是<strong>厂商把私钥写进公开固件</strong>这件事。留给 DCP（HDCP 的许可机构）的是个两难：吊销钥匙等于让最多 <strong>303 款</strong>在售显示器失去 4K 播放能力。</p>
+<p><strong>为什么放在这一周看。</strong> 12 月 9–12 日这条线上已经排了四件事：Anthropic 改 Usage Policy 限制密码分析（1209）、161 位密码学家联署要求对防守方开门（1212）、NSA 建议迁移后量子算法（1203–1205）。今天这一条给出了另一种答案：<strong>当厂商把钥匙放进固件，防守方最有效的工具可能就是一个会读二进制的智能体。</strong></p>
+<p>🔗 https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</p>
+<h3>3. 🪖 美空军锁上 Platform One：AI 查出 22 个「已过审」软件包依赖中国厂商代码</h3>
+<p>据路透社 12 月 10 日报道，美国空军限制了对 <strong>Platform One</strong> 的访问——这是向军方人员与武器系统交付软件的主要平台。起因是一家做国家安全业务的 AI 公司 <strong>American Intelligence</strong>：它用 AI 分析 <strong>Iron Bank</strong>（存放「已通过安全审查」软件组件的仓库）里各软件包的<strong>依赖树</strong>，发现 <strong>22 个包</strong>依赖了<strong>阿里、华为、腾讯、百度</strong>发布的代码；另外还有些组件依赖了 CISA 标记为「正在被在野利用」的漏洞，至少一个依赖了俄罗斯 <strong>Yandex</strong> 的代码。</p>
+<p><strong>后续动作。</strong> Iron Bank 已从公网下线，数家参与五角大楼软件开发的承包商据报被撤销访问；五角大楼说这是<strong>计划内的升级</strong>，不影响关键军事能力与机密通信。这是两个月里空军第二个技术平台出事：11 月，承载 Platform One 的云平台 <strong>Cloud One</strong> 刚因一起泄露被限制访问。</p>
+<p><strong>校准。</strong> 有中国或俄罗斯代码<strong>不等于</strong>恶意，也不等于五角大楼系统已被入侵；路透社也无法确认这次限制就是由该发现直接引发。纽约大学的 Justin Cappos 提醒，开源软件里出现意外依赖并不罕见，关键是持续监控。真正的新东西是<strong>方法</strong>：过去靠人工与清单审供应链，现在有人拿 AI 去把依赖树整片扫一遍。</p>
+<p>🔗 https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/</p>
+<h3>4. ⚖️ BC 省起诉 OpenAI：枪击案前的 ChatGPT 记录没有转给警方</h3>
+<p>12 月 12 日，BBC 报道加拿大<strong>不列颠哥伦比亚省</strong>已在加利福尼亚联邦法院起诉 OpenAI，指向公司在 <strong>Tumbler Ridge</strong> 校园枪击案前，没有把有问题的用户交互通报执法部门。今年 2 月 11 日，18 岁的 <strong>Jessie Van Rootselaar</strong> 在一所中学开枪，<strong>8 人死亡，其中 6 名是儿童</strong>。</p>
+<p><strong>已确认的部分。</strong> 公司此前已为「未在事发前把该账号标记给执法部门」道歉；4 月 Altman 在公开信里写「我非常抱歉我们没有通知执法部门」。媒体报道显示，OpenAI 的安全团队在袭击前<strong>数月</strong>就标记过该账号涉及枪支暴力的内容。BC 省总检察长 <strong>Niki Sharma</strong> 说，诉状问的是「当技术公司获知可信的严重暴力威胁时，它们承担什么责任」；她还说省里要求 OpenAI 交出这些聊天记录，<strong>被拒绝</strong>——「我们都该问一句：为什么？」任何胜诉所得将用于重建那所中学。</p>
+<p><strong>校准。</strong> 这是民事诉讼，指控尚未经法院判定；「未通报」是公司自己承认的事实，但<strong>因果与责任划分</strong>仍要由法院判断。受害者家属另有独立诉讼。它值得记的原因是身份：<strong>这是第一个由地方政府（州/省级）出面、而不是由受害者家属出面起诉的案子。</strong></p>
+<p>🔗 https://www.bbc.com/news/articles/c3wyz2rkgrx0o</p>
+<h3>5. 📈 Anthropic 12 月 21 日进入纳斯达克 100：被动基金必须买入</h3>
+<p>纳斯达克 12 月 4 日宣布，<strong>Anthropic（NASDAQ: ANT）<strong>将在 <strong>12 月 21 日开盘前</strong>纳入 <strong>纳斯达克 100 指数</strong>，走的是「新上市公司快速纳入」通道，距其 11 月 18 日定价（每股 <strong>83 美元</strong>）约一个月。这意味着跟踪该指数的基金</strong>必须</strong>建仓。作为参照，ANT 曾在 12 月 4 日盘中创下 <strong>128.27 美元</strong>的高点，目前仍比发行价高约 40%，但比那个高点低约 9%。</p>
+<p><strong>校准。</strong> 这是 12 月 4 日的公告，今天补记；「纳入」是规则性动作，不是对估值的背书——被动资金买的是权重，不是判断。真正的观察点是 12 月 21 日之后的成交与权重变化。</p>
+<p>🔗 https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 🦾 宇树把「技能」写成一个文件：十个技能、不采数据、不训模型</h3>
+<p>12 月 11 日，宇树在 X 上介绍 <strong>Unitree RobotSkills</strong>：一个<strong>开源技能框架</strong>，支持 <strong>R1-A7-D</strong> 等机型在开放、复杂的真实环境里自主完成任务。开源仓库是 <strong>Apache 2.0</strong>，自称官方技能库；核心设计是把「技能」写成 <strong>一个 SKILL.md 加一组代码工具</strong>，再接进 <strong>Codex 或 Claude Code</strong> 这类智能体——智能体读说明、看机器人摄像头、规划、执行。</p>
+<p><strong>仓库里的清单。</strong> 共 <strong>10 个技能、8 类任务</strong>：导航、绘画、中国象棋、做三明治、马克笔分拣、卫生间台面整理、五子棋、叠衬衫；支持机型包括 <strong>R1 D、R1 7a、G1 D</strong>。以三明治为例，README 说智能体读头部与腕部相机、估计物体位置、写出显式的末端执行器路点、逐步检查结果，逆运动学交给本地服务。每个技能都标注了测试用的模型，名单横跨 <strong>OpenAI、Anthropic、DeepSeek、Google</strong>。仓库的说法是「<strong>不采数据、不训模型</strong>」就能上新任务。</p>
+<p><strong>校准。</strong> 仓库自己承认 <strong>demo 是加速播放的</strong>，并且「剪掉了部分等待模型推理与网络请求的时间」——这点很重要：一个每步都要想很久的机器人是研究工具，不是厨房工。所以它现在证明的是<strong>接口</strong>（技能可以是一个文本文件），不是<strong>速度</strong>。下一格不是又一段演示，而是<strong>外部贡献者给它写了什么</strong>。</p>
+<p>🔗 https://www.humanoidbeat.com/news/unitree-robotskills-open-source-r1-a7-d-ten-skills-chess-sandwich-painting-no-training</p>
+<h3>2. 🏭 银河通用：100 万小时、500 个场景、2028 年一万台——但没说是多少台机器人</h3>
+<p>12 月 9 日，银河通用（Galbot）在北京的生态大会上公布：其机器人已在 <strong>500 个工业场景</strong>中累计完成 <strong>100 万小时</strong>全自主工作，客户包括<strong>宁德时代与西门子</strong>；任务完成率与交付率约 <strong>99%</strong>。公司创始人<strong>王鹤</strong>给出的理由是人力：「我不可能雇几万、几十万人进到每一个应用场景去部署我们的机器人。」所以答案做在软件里：一个叫 <strong>AstraBrain Agent</strong> 的智能体，加一个叫 <strong>Kitt</strong> 的开发平台——客户用自然语言描述任务、在仿真里验证、直接下发，不需要银河通用的工程师到场。他给出的目标是 <strong>2028 年有一万台</strong>机器人自主工作。</p>
+<p><strong>同场还有三样。</strong> 一台<strong>全尺寸双足</strong>新机型（无规格）、<strong>Galbot Store</strong> 机器人零售点位已过 <strong>230 个</strong>、以及一个叫 <strong>AstraBrain URA</strong> 的强化学习方法，把一段复杂舞蹈的调参从<strong>数周压到几分钟</strong>。</p>
+<p><strong>校准。</strong> 「100 万小时」听着巨大，除一下就没那么玄：<strong>100 万 ÷ 500 ≈ 每个场景 2,000 小时</strong>，单台机器三班倒不到三个月——它说明的是<strong>能做多少种活</strong>，不是<strong>某一台撑了多久</strong>；公司没给机器人台数。99% 未经外部审计；「一万台」是销售目标。这周另外几家（Mecka、Black Forest Labs）走的是相反的路：把人塞进客户现场。银河通用赌的是客户能自己部署——<strong>赌错了，一万台就变成招聘问题。</strong></p>
+<p>🔗 https://www.humanoidbeat.com/news/galbot-1-million-autonomous-hours-500-industrial-scenarios-catl-siemens-10000-robots-2028-target</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔥 <strong>最热</strong></td>
+<td>OpenAI 12 篇数论手稿（abc/Schanuel/ERH），Sutherland 用 2,008 个 Lean 模块独立复检，语句忠实性仍未审</td>
+</tr>
+<tr>
+<td>🔐 <strong>安全</strong></td>
+<td>AI 智能体从 303 款显示器固件挖出 12 把 HDCP 2.x 私钥，解出 4K Netflix</td>
+</tr>
+<tr>
+<td>🪖 <strong>供应链</strong></td>
+<td>空军锁上 Platform One：AI 扫出 22 个已过审包依赖阿里/华为/腾讯/百度代码</td>
+</tr>
+<tr>
+<td>⚖️ <strong>法律</strong></td>
+<td>BC 省起诉 OpenAI：枪击案前的 ChatGPT 记录未通报警方，公司已道歉</td>
+</tr>
+<tr>
+<td>🇨🇳 <strong>中国动态</strong></td>
+<td>宇树开源技能框架（10 技能、不训模型）；银河通用报 100 万小时/500 场景</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>机器人开始「把技能写成文件」，也把关键数字留在公司口径里</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天所有新闻都在问同一件事：谁来核验。</strong> 数学里，OpenAI 交了论文与 Lean，一位具名数学家（MIT 的 Sutherland）用独立环境、双内核把 2,008 个模块重放了一遍，然后写下一句「这些命题是否就是论文所声称的，是另一个问题」——这是这个月里最诚实的一句话，它把「机器核验」和「数学界读懂」隔开了。密码学里，AI 反过来当了核验员：厂商把私钥写进公开固件，一个会读二进制的智能体五小时半破开一台旧手机、一天写出接收端，把 303 款显示器的 4K 播放放到了吊销名单上。供应链里也是 AI 在扫：22 个「已过审」的包依赖了中国厂商的代码，空军的处理方式是把平台从公网拿下来。法律里则是法院来核：一家公司承认自己没通报，现在要由法官判断这算什么。</p>
+<p><strong>今天最该记住的两个否定。</strong> 一是「编译通过」不等于「证明成立」——它还差三格：命题忠实、有人读懂、同行评审；OpenAI 自己的仓库 10 月就撤回过三篇。二是「100 万小时」不等于「一台机器干了一百万小时」——除以 500，每场景两千小时；不问台数的部署数字，都是营销。</p>
+<p><strong>接下来：</strong> OpenAI 那几篇里被发现的 bug 会不会公开、怎么修；Sutherland 式的第三方核验会不会成为惯例，还是只有 ERH 这一篇享受了这种待遇；DCP 敢不敢吊销那 12 把钥匙；Platform One 的「计划内升级」什么时候结束；BC 省的案子能不能逼出那批聊天记录；以及宇树的技能库里，第一个由外部开发者写出来的技能长什么样。</p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
