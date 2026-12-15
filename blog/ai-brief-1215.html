@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="12 月 14 日同一天，Google 发 Gemini Agent、OpenAI 发 Skydive、DeepSeek 更新 V4.1-Flash-1214——三家都把手伸到了你的屏幕上。同一天，Alpöge 的 41 条 Lean 命题被独立核验全过（100,327 个模块、1,458 万行，代码被混淆），OpenAI 宣称证出 Beal 猜想；英伟达停止向中国出货合规版芯片；Anthropic 经济指数说高暴露行业生产力多涨 6 个百分点，失业与工资还看不出变化。机器人：Donut 的 FPGA 芯片自称 6 倍 H100，CurrentDojo 说桌面机械臂把模型差距压平了。">
+<title>今日AI简报 — 把鼠标交出去 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 把鼠标交出去">
+<meta property="og:description" content="12 月 14 日同一天，Google 发 Gemini Agent、OpenAI 发 Skydive、DeepSeek 更新 V4.1-Flash-1214——三家都把手伸到了你的屏幕上。同一天，Alpöge 的 41 条 Lean 命题被独立核验全过（100,327 个模块、1,458 万行，代码被混淆），OpenAI 宣称证出 Beal 猜想；英伟达停止向中国出货合规版芯片；Anthropic 经济指数说高暴露行业生产力多涨 6 个百分点，失业与工资还看不出变化。机器人：Donut 的 FPGA 芯片自称 6 倍 H100，CurrentDojo 说桌面机械臂把模型差距压平了。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1215.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 把鼠标交出去">
+<meta name="twitter:description" content="12 月 14 日同一天，Google 发 Gemini Agent、OpenAI 发 Skydive、DeepSeek 更新 V4.1-Flash-1214——三家都把手伸到了你的屏幕上。同一天，Alpöge 的 41 条 Lean 命题被独立核验全过（100,327 个模块、1,458 万行，代码被混淆），OpenAI 宣称证出 Beal 猜想；英伟达停止向中国出货合规版芯片；Anthropic 经济指数说高暴露行业生产力多涨 6 个百分点，失业与工资还看不出变化。机器人：Donut 的 FPGA 芯片自称 6 倍 H100，CurrentDojo 说桌面机械臂把模型差距压平了。">
+
+
+<meta property="article:published_time" content="2026-12-15">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="Skydive"><meta property="article:tag" content="DeepSeek"><meta property="article:tag" content="Beal"><meta property="article:tag" content="英伟达"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 把鼠标交出去",
+  "description": "12 月 14 日同一天，Google 发 Gemini Agent、OpenAI 发 Skydive、DeepSeek 更新 V4.1-Flash-1214——三家都把手伸到了你的屏幕上。同一天，Alpöge 的 41 条 Lean 命题被独立核验全过（100,327 个模块、1,458 万行，代码被混淆），OpenAI 宣称证出 Beal 猜想；英伟达停止向中国出货合规版芯片；Anthropic 经济指数说高暴露行业生产力多涨 6 个百分点，失业与工资还看不出变化。机器人：Donut 的 FPGA 芯片自称 6 倍 H100，CurrentDojo 说桌面机械臂把模型差距压平了。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-15",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1215.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 把鼠标交出去", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1215.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 把鼠标交出去</h1>
+<p><strong>2026年12月15日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🖱️ 同一天，三家把「手」伸到你的屏幕上：Google 免费、OpenAI 按周计时、DeepSeek 换了模型</h3>
+<p>12 月 14 日，Google、OpenAI、DeepSeek 在同一天推出自己的「能替你操作」的产品。三家口径完全不同，共同点是：<strong>Agent 从「会回答」挪到了「会动手」</strong>，而且都选在这一天。</p>
+<p><strong>Google 的 Gemini Agent：把「主动」写进产品。</strong> 新的 <strong>Agent</strong> 标签页把一天的事放进一条连续对话：早上给一份汇总（优先事项、日程冲突、收件箱要点），白天只在值得提醒时出声（未付发票、重复预订、该回的重要邮件）。后台跑腿在 <strong>Agent Compute Engine</strong> 的硬隔离虚拟机里执行；经授权可用 <strong>Google 密码管理器</strong>登录（不暴露密码）、用 <strong>Google Pay</strong> 结账（美国）、按指示打商家电话比价（美/加/澳/新），也能做网页比价、起草 Gmail、改日历。Google 说会自动盯折扣、促销时结账（之后接 <strong>Universal Commerce Protocol</strong>）；Android 上接入 <strong>Google Messages</strong> 的功能在 beta（美国、Google AI 订阅用户）。今天起在<strong>美、加、澳、韩</strong>上线，手机/网页/macOS/Windows 都能用，<strong>免费</strong>，明年扩到更多国家。<strong>Gemini Live</strong> 同时升级：由新的 <strong>Gemini 4 Live</strong> 模型驱动，能边看摄像头/屏幕边接手任务、挂断后继续做，<strong>70 多种语言</strong>，Android/iOS 免费（脚注：不含英国与 EEA）。</p>
+<p><strong>OpenAI 的 Skydive：把「快」做成卖点。</strong> 12 月 14 日发布，<strong>ChatGPT macOS 桌面端</strong>的新界面：说话或打字，它就在你的屏幕上点击、输入、操作应用。官方说比现有 ChatGPT computer use <strong>快 10 倍以上</strong>（响应时间默认档 17×、Fastest 档 26×，对比模型是 <strong>GPT-6.1 Terra</strong>）；<strong>OSWorld 2.1</strong> 上每任务约 <strong>2 分钟</strong>，此前 <strong>11 分钟</strong>（准确率相近，人的中位时间是 1.6 小时）。做法是重写整套链路：从「截屏→模型→再截屏」改成<strong>持续视频流</strong>，语音直接以音频 token 流入模型；屏幕上会叠加文字与标注，鼠标一动就能夺回控制，连按两次 Esc 退出。<strong>代价写在限额里</strong>（把全部额度都花在 Skydive 上）：Pro 100 每周 5 小时、Pro 200 10 小时、Pro 500 25 小时（Fastest 档只有 <strong>2.7 小时</strong>）、Business Premium 5 小时。上线范围：Pro 用户（<strong>不含 EEA、英国、瑞士</strong>）与全球 Business Premium。OpenAI 说屏幕画面、视频、麦克风音频<strong>不存储</strong>；但被安全检查标记时，可能留下提示文本、屏幕文字摘要与动作记录。</p>
+<p><strong>DeepSeek 的 V4.1-Flash-1214：把「动手」变成跑分。</strong> 12 月 14 日更新日志：网页、App、API 同步切到新版本，<strong>调用方式与价格不变</strong>（仍 <code>deepseek-flash</code>）。官方说这一版由<strong>英伟达 GPU 与昇腾 950DT 联合训练</strong>。数字：<strong>Terminal Bench 4.1 61.1</strong>、Terminal Bench Science 0.1 46.5、SWE-sweep 13.1、<strong>OSWorld V2.1 83.3</strong>*（*在 82 题无网子集上评测，防联网查答案）、<strong>THU-ResearchMath 65.7</strong>（清华 65 道研究级数学题的私有集）；编码 agent 分数是<strong>在 Claude Code 框架里</strong>测的。Computer Use 可在 DeepSeek Harness、Codex、Claude Code、OpenCode 里调用，适配 DSH CUA / Trycua / Codex CUA 后端；官方还强调「自我改进」：写训练用的算子、搭基础设施。HN 上这条 <strong>2,210 分</strong>，是当日最高。</p>
+<p><strong>校准。</strong> 三家都是<strong>自家数字</strong>：Google 没给「完成率」类指标，OpenAI 的倍数对标的是 6.1 Terra 而不是最新的 6.3，DeepSeek 的 OSWorld 分数限定在无网子集。更可比的其实是<strong>计价方式</strong>：Google 直接免费、OpenAI 按周给小时数、DeepSeek 不动价格——「Agent 很贵」这件事，三家给了三种答案。还有一条：三家都不约而同把<strong>权限</strong>写进产品（Google 的授权登录与 1-tap 确认、OpenAI 的停止键与发送前暂停、DeepSeek 的「授予相应权限」）。</p>
+<p>🔗 https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ ｜ https://openai.com/index/meet-skydive/ ｜ https://api-docs.deepseek.com/zh-cn/updates/</p>
+<h3>2. 🧮 AI 数学的两头：Alpöge 的 41 条全过机器核验，OpenAI 同日宣称证出 Beal 猜想</h3>
+<p><strong>先补完上一格。</strong> 12 月 7 日 Levent Alpöge 只发了 41 个 Lean 命题（证明里全是 <code>sorry</code>，关键定义没公开，本刊 1208 已写）。12 月 12 日他交出了 15 个工程；MIT 的 <strong>Andrew Sutherland</strong> 的独立核验页 <strong>12 月 14 日 16:28 UTC</strong> 更新：<strong>所有检查已完成</strong>。规模：<strong>100,327 个模块、14,577,554 行 Lean</strong>（另加 Mathlib），15 个工程从 3,175 到 13,128 个模块不等，14 个 tarball 共 <strong>225 MB</strong>。结论：<strong>41 条命题全部被证明</strong>，每条都通过「与 12 月 7 日发布的命题比对」、只用 Lean 三条标准公理、内核接受；<strong>没有任何一条失败</strong>。部分检查器在自己身上撞了墙（步数预算、递归/栈深度），但<strong>没有拒绝任何一条</strong>。页脚仍是那句限定：<strong>「这些检查说明 Lean 接受了对已发布命题的证明；这些命题是否就是那个意思，是另一个问题，不在这里解决。」</strong> 另附 12 月 13 日对日志、输入与导出哈希的 <strong>RFC 3161 时间戳</strong>，以及 abc 与 ERH 命题到 Formal Conjectures 的桥接。</p>
+<p><strong>争议在代码长得像什么。</strong> 这批 Lean 被改成了机器可读、人难读的样子：文件是 <code>P/M32461.lean</code>，定义与定理是 <code>w682678</code>、<code>w137692</code> 这样的编号，abc 的证明以 <code>theorem w072955.w765667</code> 收尾；Zulip 上有人贴出片段并写「不知道能不能证明意图，但确实有点怪」。HN 上的标题直接写成「<strong>故意混淆</strong>的 Lean 证明」——那是帖子标题的措辞，不是核验页的结论；<strong>能确认的是「被混淆」，不能确认的是「为什么」</strong>。</p>
+<p><strong>同一天，OpenAI 又放了 4 篇。</strong> 12 月 14 日（仓库提交为 12 月 15 日 07:37Z）<code>openai/math</code> 新增 <strong>family 385</strong>：<strong>证明 Beal 猜想</strong>——正整数 x^i + y^j = z^k（i, j, k ≥ 3）则三者有公共素因子；等指数时给出<strong>费马大定理的新证明</strong>；顺带解决 <strong>Erdős–Mollin–Walsh 猜想</strong>（三个 powerful 整数不能成公差 1 或 2 的等差数列）、正整数的 <strong>Nagell–Ljunggren 方程</strong>、以及有理数上的带符号 Catalan 方程（只有 9 − 8 = 1）。四篇手稿共用一个 45 页的主论文（署名 OpenAI），工具是 12 月 11 日那批的「算术张量几何」；仓库自述已有 <strong>752 篇手稿、380 个结果族</strong>。<strong>Lean 这边</strong>：证明覆盖 Beal 与 FLT，但文档写明「<strong>Lean 的 Beal 证明与论文里的证明不同</strong>」，且<strong>不覆盖另外三篇的主要结果</strong>；Comparator 挑战文件里的 <code>sorry</code> 是占位符。论文引文献把 Beal 的表述定在 <strong>1993 年夏天</strong>（1997 年公布）。</p>
+<p><strong>校准。</strong> 两条要分开：Alpöge 这批是<strong>机器核验过了、语句忠实性仍悬着</strong>（且代码被混淆）；OpenAI 这批是<strong>新的宣称 + 自家的 Lean</strong>，Lean 证明还和论文不是同一条路，<strong>第三方复检尚未出现</strong>。Beal 猜想的分量在于「一成立就顺手给出 FLT 新证明」；但「论文说证了」与「独立的人重放过了」在 AI 数学里是两格——1213 的 Sutherland 复检花了 2,008 个模块，这次轮到谁去重放 385，还没有人。</p>
+<p>🔗 https://math.mit.edu/~drew/alpoge-anon-claude/index.html ｜ https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf</p>
+<h3>3. 🔐「AI 破 P-256」的传闻，被 2012 年的论文认领了：造一台要 2^170 次运算</h3>
+<p>12 月 14 日，<strong>Daniel J. Bernstein 与 Tanja Lange</strong> 发了一页声明《Cube-root attacks》：很多人因为一个传闻在恐慌——「AI 想出了用 <strong>2^86 次椭圆曲线运算</strong>攻破任意一把指定 NIST P-256 密钥的攻击机」。他们指出，<strong>2012 年的论文《Non-uniform cracks in the concrete》早就写清了怎么造这台机器</strong>，也写清了它为什么对攻击者没用：<strong>造机器要 2^170 次运算</strong>、<strong>要 2^86 大小的表</strong>、<strong>延迟 2^86</strong>——三项都不可行；常规攻击机建得更快、延迟更低，「只问每把密钥算多少次，是问错了问题」。</p>
+<p><strong>对 NSA 的那段很直。</strong> 声明说 NSA「严重含糊的零星放话」造成了混乱：一端是猜测驱动的恐慌，一端是恐慌疲劳；密码决策者需要<strong>公开证据</strong>来防错、防破坏，如果真有可行攻击而 NSA 不拿证据，「是在拖慢重要的升级」。他们同时提醒不要把这句话读成「P-256 很安全」——多年一直在警告软件缺陷、密码分析进步与量子攻击；十多年前就建议把后量子密码作为<strong>另一层</strong>并行推进；并说 NSA 应当为 <strong>2021 年</strong>那份「先别做后量子」的声明向所有人道歉。</p>
+<p><strong>校准。</strong> 这是一份<strong>声明</strong>，不是论文、不是攻击演示；它没有说 ECC「没被削弱」，只说「这个传闻描述的是 2012 年那台不实用的机器」。接上本刊 1203–1206 的链：NSA 的公告 → 谁都不许点名的算法 → 二手流传的「N/3」→ 现在由原作者出面说「那是旧机器」。<strong>攻击本身仍未公开，也仍未经同行核验。</strong></p>
+<p>🔗 https://projectbullrun.org/statements/20261214-cuberoot.html</p>
+<h3>4. 🚢 英伟达停止向中国出货「合规版」AI 芯片：L20、RTX Pro 5000、6000D，12 月的 RTX Pro 5500 也取消</h3>
+<p>12 月 15 日路透社（两位知情人士）：英伟达已通知中国客户，<strong>暂停出货几款符合美国出口管制的 AI 芯片</strong>——这是对其「尽量多卖中国」长期策略的<strong>大幅反转</strong>。涉及<strong>四款产品</strong>，点名的是 <strong>L20、RTX Pro 5000、RTX Pro 6000D</strong>；同时<strong>取消了新款 RTX Pro 5500 原定 12 月的小批量出货</strong>（原计划 2027 年一季度开始商业交付）。路透 10 月曾报道，字节跳动、阿里巴巴、腾讯合计订购了 <strong>300 万张以上</strong> RTX Pro 5500，标价合计超过 <strong>350 亿美元</strong>。</p>
+<p><strong>为什么这条重。</strong> 英伟达截至 10 月 25 日季度来自中国与香港客户的收入是 <strong>110.5 亿美元</strong>，一年前是 <strong>29.7 亿美元</strong>。此刻它和 CEO 黄仁勋正面对两党审查，以及「先进芯片被转运到中国」的指控；11 月底华盛顿又收紧了离岸公司购买先进芯片的许可要求（要确保芯片不会被中国实体远程访问）。背景里还有 Megaspeed 与 Alice Huang 的调查（本刊 11 月多期已写）。<strong>但消息人士没说为什么停、要停多久，英伟达也没有回应。</strong></p>
+<p><strong>校准。</strong> 这是<strong>两位匿名信源</strong>的报道，不是公司公告；「合规芯片也不卖了」是政策风险、调查压力与商业判断混在一起的结果，路透没有给出因果。唯一能确定的是方向：<strong>过去三年「削性能换出货」的那条路，可能正在被英伟达自己关掉。</strong></p>
+<p>🔗 https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-us-export-rules-sources-2026-12-15/</p>
+<h3>5. 📉 Anthropic 经济指数《Undercurrents》：高暴露行业生产力多涨 6 个百分点，失业和工资还看不出变化</h3>
+<p>12 月 15 日，Anthropic 发布 12 月《Economic Index report: Undercurrents》（五位作者，含 Maxim Massenkoff、Peter McCrory）。它用 <strong>63 个行业</strong>截至 2026 年 Q2 的季度劳动生产率，按「Claude 被用到的程度」给行业排 AI 暴露度，做双重差分。</p>
+<p><strong>四个数字。</strong> ① 自 2022 年 11 月 ChatGPT 发布以来，<strong>AI 高暴露行业的人均每小时产出多了 20% 以上，低暴露行业只有 3%</strong>；2025 年以来最暴露的四分之一行业，年生产力增速比别的行业<strong>多出约 6 个百分点</strong>（按 2020–2024 的旧趋势本该多 5 个点，实际多了 13 个点）。② <strong>失业率与工资看不出变化</strong>：高低暴露岗位的差距自疫情后基本持平；自称「可能丢掉想保住的工作」的比例仍在 <strong>10%</strong> 左右（高暴露岗位 11% vs 其他 7%；过去三个月招聘放缓 34% vs 25%，但从 4 月到 10 月<strong>没有明显扩大</strong>）。③ <strong>25% 的美国企业报告在工作里用 AI</strong>（一年前 17%），信息行业 <strong>46%</strong>（Census 估计）。④ 受访 Claude 用户里，高暴露岗位说 AI 把生产力提升「很多」或「极大」的从 <strong>73% 升到 84%</strong>；所有岗位的人认为 AI 能<strong>完全独立完成 44% 的工作任务</strong>（4 月是 36%，当时预计一年后到 51%，半年后走到 44%）。另外：美国四年制大学<strong>计算机专业入学人数自 2024 年下降近 20%</strong>；AI 暴露度高的职业里<strong>初级岗位就业降得不成比例</strong>。</p>
+<p><strong>报告自己泼的冷水。</strong> 它写「AI 很可能不是唯一原因」；它按暴露度外推得到「2025 年以来美国年生产力被 AI 多推 <strong>4.4 个百分点</strong>」，又自己说<strong>难以与其他数据吻合</strong>——工人自报的时间节省对应的只有约 <strong>0.4 个百分点</strong>；而且暴露度是拿 Claude 的使用量当代理，<strong>不含「造芯片这类需求端暴露」</strong>（电力设备、金属加工、计算机制造业生产力也涨得快）。结论句是它自己的定性：效应「大多仍在表面之下」——除了投资，以及可能的生产力。</p>
+<p><strong>校准。</strong> 这是 Anthropic 自己发布的报告（数据含自有 Claude 调查，也有 BEA/BLS/Census 公共数据）；「高暴露行业」与「用了 AI」是相关不是因果，报告给了双重差分也给了上面的自辩。值得记的是它和同日那三条 Agent 新闻的反差：<strong>产品已经伸手去替你操作电脑，宏观账本上还只看得见生产力的一点点，看不见就业与工资。</strong></p>
+<p>🔗 https://www.anthropic.com/research/economic-index-december-2026-report</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 🧠 Donut Robotics：FPGA 原型上「6 倍 H100」的机器人推理芯片，和一个 25 万日元/月的租赁</h3>
+<p>东京的 <strong>Donut Robotics</strong> 12 月 2 日在东京 Midtown Hibiya 的 donut Conference 2026 上展示自研人形机器人推理芯片 <strong>donut Gamma</strong> 的原型，并把新一代人形 <strong>cinnamon 2</strong> 以 <strong>每月 25 万日元</strong>（一年 300 万日元）出租，<strong>限 50 台</strong>；12 月 15 日发了英文稿。台上 cinnamon 2 推着代表董事 <strong>Taisuke Ono</strong> 的轮椅出场。</p>
+<p><strong>数字都是 FPGA 原型上的。</strong> 跑 <strong>SmolLM2-360M</strong>（3.6 亿参数）、<strong>一次只处理一个请求</strong>：原型 <strong>4,834 token/秒</strong>，同样条件下 <strong>NVIDIA H100 是 795</strong>——「6 倍」就是这么来的。原型约 <strong>10 W、485 token/焦耳</strong>；公司估量产版（含 CPU 与内存）<strong>15–25 W</strong>，每 token 能耗大约是 <strong>Jetson Thor</strong> 的 <strong>1/20</strong>（它引的 Thor 是 2.1–9.8 token/焦耳、40–130 W）。路线图：<strong>2027 年下半年</strong>现场部署、<strong>2029 年</strong>量产，正与一家日本大型半导体厂商谈；计划加 <strong>PUF</strong>（物理不可克隆函数）与后量子密码，设计上<strong>与 NVIDIA GPU 并存</strong>（姿态控制等重活仍交给 GPU）。<strong>cinnamon 2 只给了租金与台数</strong>：身高、体重、自由度、负载都没公布，租期与包含什么都未说；上一代 cinnamon 1 今年 5 月对 ITmedia 说售价约 <strong>1,800 万日元</strong>；肢体等部件在中国工厂生产、在日本组装。</p>
+<p><strong>校准。</strong> 官方没给精度、没给 H100 那 795 用的是什么软件、也没说 Jetson Thor 那组数从哪来。<strong>「6 倍 H100」是单请求、小模型、低延迟的口径</strong>，H100 是拿来并行服务很多请求的数据中心卡；这条对「一台机器人本地跑一个小模型」有意义，对「算力总量」没有意义。公司自己也把它讲成<strong>安全</strong>的事：不依赖云，灾难现场与核设施也能干活，没那么容易被网络攻击。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/donut-robotics-gamma-chip-cinnamon-2-lease</p>
+<h3>2. 🤖 CurrentDojo：桌面机械臂把模型差距压平，放到 G1 人形上差距拉大——按它自己的表是 2.3 倍</h3>
+<p>12 月 14 日，Current Robotics 发布 <strong>CurrentDojo</strong> 基准：<strong>4 台真实机器、18 个任务</strong>。四台机器是：<strong>Unitree G1 人形</strong>（走、蹲、跨障 3 个任务）、<strong>Tianji M6S 机械臂 + Wuji 灵巧手</strong>（抓、转向、插入）、<strong>移动双 YAM</strong>（搜索、导航、搬运）、<strong>桌上的固定双 YAM</strong>（工具与记忆 8 个任务）。评测按「走到最远的里程碑」给分，完成 100 分；测了 <strong>GPT-6.3 Astra、GPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2</strong> 四个模型（文中给了三个的分）。</p>
+<p><strong>结果。</strong> 8 个桌面任务上：GPT-6.3 Astra <strong>76.1</strong>、Neon <strong>64.4</strong>、Fable <strong>50.1</strong>；换到 <strong>G1 人形</strong>：<strong>89.0、36.3、28.7</strong>——极差从桌面上的 <strong>26.0</strong> 分拉到 <strong>60.3</strong> 分。Wuji 手上 Astra <strong>95.0</strong>，比两家高约 50 分。作者在 X 上说「桌面机械臂把差距藏起来了，放到人形上差距涨了 4 倍」——按这张表算是 <strong>2.3 倍</strong>。</p>
+<p><strong>校准。</strong> 这是 Current Robotics 自建的基准（不是第三方）；人形任务只有 3 个，样本小；G1 上 Astra 的 89 分是全场最高，说明「人形上差距更大」也可能意味着<strong>人形任务更容易把好模型和弱模型分开</strong>，而不只是「弱模型更差」。值得记的结论：<strong>用桌面机械臂做的比较，可能系统性低估了模型之间的差距</strong>——这对所有「机器人基础模型评测」都成立。</p>
+<p>🔗 https://www.humanoidbeat.com/news/currentdojo-benchmark-18-real-robot-tasks-four-embodiments-g1-humanoid-gap-gpt-6-3-astra-gemini-neon-claude-fable</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔥 <strong>最热</strong></td>
+<td>12-14 三家同日发 Agent：Gemini Agent（免费、美加澳韩）、Skydive（macOS、按周限时）、DeepSeek V4.1-Flash-1214（价格不变）</td>
+</tr>
+<tr>
+<td>🧮 <strong>数学</strong></td>
+<td>Alpöge 41 条 Lean 命题全过独立核验（100,327 模块 / 1,458 万行；代码被混淆）；OpenAI 同日放 family 385 宣称证出 Beal 猜想</td>
+</tr>
+<tr>
+<td>🔐 <strong>密码</strong></td>
+<td>Bernstein 与 Lange：破 P-256 的传闻就是 2012 年那台 2^170 运算的旧机器；NSA 的含糊放话制造了混乱</td>
+</tr>
+<tr>
+<td>🚢 <strong>芯片</strong></td>
+<td>英伟达停发中国合规版（L20 / RTX Pro 5000 / 6000D），取消 12 月 RTX Pro 5500 小批量</td>
+</tr>
+<tr>
+<td>📉 <strong>经济</strong></td>
+<td>Anthropic 经济指数：高暴露行业生产力多涨约 6 个百分点；失业与工资看不出变化；计算机专业入学降近 20%</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>Donut Gamma 芯片 FPGA 原型「6× H100」（单请求小模型口径）；CurrentDojo：桌面机械臂低估了模型差距</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天的主线是「交出去」，但交出去的东西不一样。</strong> 三家 Agent 同一天发布，交的是<strong>鼠标与一次授权</strong>：Google 把「主动」做成产品（早上给汇总、白天替你跑腿），OpenAI 把「速度」做成产品（2 分钟干完 11 分钟的活，按周计费），DeepSeek 把「能力」写成分数（价格不动）。三家的共同点是权限都显式化了：授权登录、发送前暂停、随时夺回控制——<strong>Agent 的竞争已经不只比能力，还在比「你敢让它动多少」。</strong></p>
+<p><strong>数学那边交出去的是「理解」。</strong> Alpöge 的 41 条命题机器全过了，但代码被编号化，人读不懂；Sutherland 的页脚还是那句「命题是否就是那个意思，是另一个问题」。OpenAI 的 Beal 更彻底：证明和 Lean 不是同一条路，Lean 还不覆盖另外三篇。<strong>当证明的生产速度超过读懂的速度，验证就变成「谁有空重放」的问题</strong>——1213 是 2,008 个模块，这次是 100,327 个模块、1,458 万行。</p>
+<p><strong>两条校准不要丢。</strong> ① 「6× H100」是单请求、3.6 亿参数的小模型口径，不是算力总量；CurrentDojo 的「4 倍」按它自己的表算是 2.3 倍。② Bernstein 与 Lange 没说 ECC 安全，只说了那个传闻是旧机器——<strong>攻击仍未公开，NSA 的证据仍然缺位</strong>；而经济指数自己承认「AI 不是唯一原因」，它的 4.4 个百分点外推<strong>和工人自报的 0.4 个百分点对不上</strong>。</p>
+<p><strong>接下来：</strong> 谁去独立重放 OpenAI 的 385（Beal + FLT）；Alpöge 的命题「是否就是那个意思」会不会有人审；英伟达的暂停会不会变成正式政策（以及 RTX Pro 5500 那 350 亿美元订单怎么办）；Skydive 的「按周小时」与 Gemini Agent 的免费，哪一种先撑不住；Donut 的芯片能否从 FPGA 走到硅片（2027H2 部署、2029 量产）；以及经济指数里那个「初级岗位降得不成比例」，会不会在下一季就业数据里显形。</p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
