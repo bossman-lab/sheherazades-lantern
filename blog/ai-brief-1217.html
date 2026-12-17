@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="谷歌发 Gemini Titanium：只发给审过的守夜人，Chromium 找出 140 个未知漏洞、5 位研究者 48 小时报 100+ 零日；数学界联署要求谴责 Alpöge 与 Anthropic；Gemini Live 全双工上新；国务院 6 月电文曝 $12 亿芯片经台湾转运；多州以「超危险活动」起诉。机器人：Agility 称 Digit 5 有 $3 亿订单，NITTOKU 接 ¥239 亿产线，赛力斯 Brio 首秀仍无价格。">
+<title>今日AI简报 — 前沿模型先给了守夜人 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 前沿模型先给了守夜人">
+<meta property="og:description" content="谷歌发 Gemini Titanium：只发给审过的守夜人，Chromium 找出 140 个未知漏洞、5 位研究者 48 小时报 100+ 零日；数学界联署要求谴责 Alpöge 与 Anthropic；Gemini Live 全双工上新；国务院 6 月电文曝 $12 亿芯片经台湾转运；多州以「超危险活动」起诉。机器人：Agility 称 Digit 5 有 $3 亿订单，NITTOKU 接 ¥239 亿产线，赛力斯 Brio 首秀仍无价格。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1217.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 前沿模型先给了守夜人">
+<meta name="twitter:description" content="谷歌发 Gemini Titanium：只发给审过的守夜人，Chromium 找出 140 个未知漏洞、5 位研究者 48 小时报 100+ 零日；数学界联署要求谴责 Alpöge 与 Anthropic；Gemini Live 全双工上新；国务院 6 月电文曝 $12 亿芯片经台湾转运；多州以「超危险活动」起诉。机器人：Agility 称 Digit 5 有 $3 亿订单，NITTOKU 接 ¥239 亿产线，赛力斯 Brio 首秀仍无价格。">
+
+
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="网络安全"><meta property="article:tag" content="Alpöge"><meta property="article:tag" content="英伟达"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 前沿模型先给了守夜人",
+  "description": "谷歌发 Gemini Titanium：只发给审过的守夜人，Chromium 找出 140 个未知漏洞、5 位研究者 48 小时报 100+ 零日；数学界联署要求谴责 Alpöge 与 Anthropic；Gemini Live 全双工上新；国务院 6 月电文曝 $12 亿芯片经台湾转运；多州以「超危险活动」起诉。机器人：Agility 称 Digit 5 有 $3 亿订单，NITTOKU 接 ¥239 亿产线，赛力斯 Brio 首秀仍无价格。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-17",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1217.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 前沿模型先给了守夜人", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1217.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 前沿模型先给了守夜人</h1>
+<p><strong>2026年12月17日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🛡️ Gemini Titanium：谷歌把前沿模型先发给「守夜人」——Chromium 找出 140 个未知漏洞，5 位研究者 48 小时报出 100+ 零日</h3>
+<p>12 月 16 日下午（美西）Google 发布 <strong>Gemini Titanium</strong>，一个专做网络安全的 frontier 模型。它不直接开放：只通过新设的 <strong>Fairwind Beacon</strong> 层，发给通过额外审查的<strong>关键基础设施运营方、盟国政府、授权红队与安全研究机构</strong>；原有的 Fairwind 层继续服务企业 AppSec 与 SOC 团队。定价 <strong>$6 / 百万输入 token、$30 / 百万输出</strong>，现在通过 API 与 CodeMender 开放给审过的伙伴，未来数周进 CodeMender。</p>
+<p>Google 给的数字（全部是自家与合作方自评）：</p>
+<ul>
+<li><strong>Chrome</strong>：安全团队用 CodeMender 在 Chromium 的多进程 C++ 代码库上测，verified vulnerabilities 是同类竞品的 <strong>5 倍</strong>，找出 <strong>140 个此前未知漏洞</strong>；修补质量在 <strong>97%+</strong> 的案例里优于其他领先模型。Chrome 自己的修补流水线 2026 年落了 <strong>2,000+</strong> 个安全修复。</li>
+<li><strong>Wiz</strong>：在 Red Agent 里，Titanium 从一个 JS 文件里被埋的线索一路打到内网代理白名单绕过、拿到未授权云访问，<strong>单次运行 15 分钟</strong>完成；此前 <strong>370+ 个 agent 小时</strong>没找到任何 critical finding。Wiz 将把它放进生产工作流（含多 agent 群）。</li>
+<li><strong>Mandiant</strong>：隔离环境里以 <strong>99.05%</strong> 逐字节重建一个独立程序（上一代 cyber 模型 <strong>&lt;1%</strong>）；在一个 <strong>9 台机器、37 个漏洞</strong>的多域网络上，<strong>不到 2 小时</strong>拿到全部已知提权路径。</li>
+<li><strong>Google SecOps</strong>：真实客户告警基准 <strong>85.2%</strong>、模拟根因分析 <strong>79.9%</strong>，比此前最高分模型快 <strong>2.3 倍</strong>。</li>
+<li>五名外部安全研究者拿到 <strong>48 小时</strong>访问，报出 <strong>100+ 个零日</strong>（关键系统，全部走 responsible disclosure）。</li>
+<li>基准：SEC-bench Pro <strong>92.2% pass@1</strong>；ExploitBench PLUS <strong>63.5%</strong> Chrome 任意代码执行（上一版 ExploitBench V8 是 <strong>100%</strong>）；自主渗透比 Gemini 4 Neon <strong>+14.6 个百分点</strong>；SRE-Bench <strong>99.2%</strong>；PostExploitBench 公开榜第一、比 Neon 少 <strong>40%</strong> 工具调用；内部 Cyber Range Investigation 少 <strong>16%</strong> 工具调用。</li>
+<li>防守的另一面：间接 prompt injection 攻击成功率在 Gray Swan IPI 1.0 上 <strong>0.0%</strong>，新出的 2.0（更难的 ASR@15）<strong>0.3%</strong>（Neon 为 2.3%）；但把它当<strong>红队</strong>用，对自家安全防护的 prompt injection 攻击成功率 <strong>65.3%</strong>、cyber jailbreak <strong>58.4%</strong>。</li>
+</ul>
+<p><strong>校准。</strong> ① 上面每个数字都是 Google 自测、合作方自评或<strong>内部基准</strong>的产物，「state-of-the-art」是 Google 的措辞；② 「100 个零日」是 5 位受邀研究者在 48 小时窗口里报的，不是独立审计；③ 同一模型既是防守 SOTA，又能以 65.3% 成功率打 prompt injection——Google 的答案是<strong>准入与治理</strong>（额外审查、Beacon 层内可配置的 cyber-misuse 控制、CBRN 与 anti-distillation 保护常开）；④ 谷歌自己的说法是 Titanium「超出了通用模型能安全提供的范围」。</p>
+<p>🔗 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ ｜ https://news.ycombinator.com/item?id=50921547</p>
+<hr>
+<h3>2. 🧾 数学界开始算账：康涅狄格大学数学教授发起联署，要求「谴责 Alpöge 与 Anthropic 的反科学行为」</h3>
+<p>12 月 16 日，康涅狄格大学数学教授 <strong>Álvaro Lozano-Robledo</strong> 在 Proofs and Prompts 发了一篇公开倡议（附视频）：《Condemn Alpöge and Anthropic's anti-scientific behavior》。12 月 17 日在 HN 被顶到 <strong>272 分</strong>。文章另开了联署页（mathandcobb.org/cosign），签名<strong>人工审核</strong>、一两天才显示——发稿时看不到总数。</p>
+<p><strong>它要求什么。</strong> 数学界应公开谴责 Alpöge 与 Anthropic「反科学」；单个数学家不应再与他合作；<strong>Lean 社区不应再处理被故意混淆的 Lean 代码</strong>。</p>
+<p><strong>它指控什么。</strong> 作者说 12 月 12 日交给 Drew Sutherland 验证的是 <strong>1,450 万行</strong>「Leanslop」，文件夹、文件、定理名被换成随机字符串，人类连读代码的入口都没有（此前那批 1,700 万行，社区几天就压到约 7 万行——他说这说明他自己没做任何简化，是在抢时间戳）。Alpöge 对「为什么混淆」的解释是「程序化替换能尽快外化」以及 Anthropic 不愿泄露未发布模型的信息，作者认为这是托词。文中还引**基辛（Kisin）**的话：只发 Lean 证明本身就是反科学；并提到 Alpöge 与 Howell 的 rank 30 / 31 椭圆曲线用了 Elkies 与 Klagsbrun 的工作却没致谢，直到独立研究者 Samuel Li 重建出例子才回应。文中另称他为一个问题花过约 <strong>$400 万</strong>（作者说法，无公开凭据）。</p>
+<p><strong>反驳就在评论区。</strong> 数学家 Abhishek Saha 点名文中一处误读：Alpöge 那句问 AxiomMath「通常是否该联系一下」，上下文说的是 <strong>Shimura varieties 方法的范围</strong>，他次日自己澄清过——拿它论证「虚伪」不厚道。另一位（Nilima Nigam）的态度是：不值得把有限注意力投进去。评论还指出：Alpöge 的网站早写过他<strong>故意不再往期刊投稿</strong>（上一次独作发表是本科最后一年）。</p>
+<p><strong>校准。</strong> ① 这是一封<strong>倡议信</strong>，不是事实认定；② 若干具体说法（花掉多少钱、Anthropic 的动机）是<strong>作者推断</strong>，没有公开证据；③ 联署页自己写明「签名者同意文章整体态度，未必同意每一点」；④ 事实层（1,450 万行混淆代码、100,327 个模块 / 41 项全过）本刊 1215 已写——今天的新事实是<strong>具名数学家开始以公开信形式要求追责，并把 Anthropic 一起点名</strong>。</p>
+<p>🔗 https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ ｜ https://mathandcobb.org/cosign/ ｜ https://news.ycombinator.com/item?id=50930674</p>
+<hr>
+<h3>3. 🎙️ Gemini Live 1 与 Live Duplex 1：能同时看、听、说的「全双工」——AA 语音对话榜第一</h3>
+<p>12 月 16 日晚 Google 发两款语音模型。<strong>Gemini Live 1</strong> 是生产级实时对话引擎的升级（<strong>70+ 语言、2,000+ 音色</strong>，思考与多步工具调用时能自然叙述）；<strong>Gemini Live Duplex 1</strong> 是 Google 自述的<strong>首个全双工模型</strong>：说着、听着、看摄像头可以同时进行（主要在英语上优化，2,000+ 音色）。演示里它可以&quot;你边想边说，它打 mm-hmm 之类的短音回应，必要时中途插话纠正、反驳&quot;。</p>
+<p>数字：Artificial Analysis <strong>Speech-to-Speech Index</strong> 上 Duplex 1 空降<strong>第一</strong>、Live 1 升到<strong>第三</strong>；<strong>Full-Duplex-Bench v1.5 平均 88.4%</strong>；Hume Real World VoiceEQ 两条都领先；同时发了一个新基准 <strong>LiveAV-Bench</strong>（实时音视频对话）与论文。支持<strong>隐式上下文缓存</strong>，缓存输入 <strong>95% 折扣</strong>。今天起在 AI Studio 与 Live Interactions API 可用，Live 1 已上 Gemini app 移动端。</p>
+<p><strong>校准。</strong> 「首个全双工」是 Google 的说法；88.4% 与 LiveAV-Bench 都是<strong>厂商自己发布的新基准</strong>，第三方复现还没发生；AA 与 Hume 是第三方排名，但指数版本会变，别把名次当能力全貌。</p>
+<p>🔗 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ ｜ https://news.ycombinator.com/item?id=50925298</p>
+<hr>
+<h3>4. 📡 英伟达同一天三条线：国务院 6 月电文（$12 亿走私）、纽约州总检察长上月已发传票、商务部长今天听证</h3>
+<p><strong>CBS News 12-16 独家</strong>：一份 <strong>2026 年 6 月</strong>的国务院驻台电文（6 页、标 SBU），小节标题直写「<strong>No U.S. Export Control Enforcement, No Fear</strong>」。电文说过去两年对英伟达芯片的出口检查松到走私者已形成「<strong>系统化、工业规模的转运网络</strong>」，有证据显示<strong>至少 $12 亿</strong>的走私芯片与硬件经<strong>台湾周边网络</strong>在过去 <strong>18 个月</strong>进入中国，涉及<strong>数十家公司</strong>，并怀疑还有数十亿美元的技术在被转运——「台湾已成为先进半导体与技术转运网络的震中」。四名前商务部官员告诉 CBS：负责在亚洲查数据中心、面谈芯片商人的出口管制官员的报告，没有被 Kessler 与 Lutnick 处理。商务部回应：史上最严执法记录、18 人在六起调查里被起诉（含 Super Micro）；Lutnick 称这些指控「完全虚假」。<strong>他今天（周四）在参议院银行委员会作证。</strong></p>
+<p>同日另两条：<strong>纽约州总检察长 Letitia James</strong> 已就黄仁勋的相关事务对英伟达展开调查——传票<strong>上月就已发出</strong>，由 WSJ / NYT 在 12-16 报出；加州警方在一次追车中从牵引车里起获<strong>价值约 $2 亿</strong>的被窃英伟达芯片（AP，与出口管制无关）。</p>
+<p><strong>校准。</strong> ① 电文是 CBS <strong>看到的节选</strong>与消息源转述，日期是 6 月——它「新」在<strong>被公开</strong>，不是事情新发生；② $12 亿是电文自述、口径是 18 个月；③ 传票上月发出、12-16 才见报；④ 听证在发稿时<strong>还没开始</strong>，写的是「听证前的文件与程序」，不是听证结果。</p>
+<p>🔗 https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/ ｜ https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html</p>
+<hr>
+<h3>5. ⚖️ 多州把 AI 开发当「超危险活动」起诉：要求严格责任、并请求暂停新模型（标题口径）</h3>
+<p>12 月 16 日，<strong>多个州</strong>起诉 OpenAI、Anthropic 与 Google。BBC 标题是《US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI》，报道中（经 HN 评论转引）说要让公司对其「开发高风险 AI 造成的伤害」承担<strong>严格责任</strong>；Axios 标题强调诉请包括<strong>停止发布新模型</strong>；纽约时报标题是《States Sue A.I. Companies over 'Ultrahazardous Activity'》。</p>
+<p><strong>这跟加州那条不是同一条路。</strong> 加州总检察长 11 月 16 日诉 OpenAI 用的是《反不公平竞争法》与公共妨害（本刊 1117 已写）；今天多州这条的新意在于走侵权法的「<strong>超危险活动</strong>」——把前沿 AI 开发本身类比为爆破、使用危险物质那类活动，从而要求<strong>无过错责任</strong>。</p>
+<p><strong>校准（这条只能写到标题层）。</strong> BBC、Axios 与 NYT 在本机都取不到正文：具体是哪些州、在哪个法院、被告名单与法条都未能核到；「严格责任」是报道引语，不是法院认定。</p>
+<p>🔗 https://www.bbc.com/news/articles/c3pw4glkp202o ｜ https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 📦 Agility：Digit 5 还没人见过，公司说「已有 $3 亿多订单」</h3>
+<p>12 月 16 日 Agility 在 X 上贴出 CES 日程：<strong>Digit 5 原型机现场演示</strong>，1 月 6–9 日、拉斯维加斯会展中心北馆 <strong>10502</strong> 展位。同一场发布给出了新数字：已拿到「<strong>超过 $3 亿</strong>的、此前已公布的多年度 Digit 5 订单」，但附限定语「<strong>取决于若干合同里程碑的达成</strong>」。点名客户：<strong>GXO、舍弗勒、丰田加拿大、AGCO、Asylon Robotics（与美国空军合作）</strong>，另有三家在付费制造项目里的企业客户未具名。CEO Peggy Johnson 的表述：「下一个前沿不是证明机器人能干活，而是把它们铺进全球经济。」</p>
+<p><strong>校准。</strong> ① 「$3 亿」是<strong>多年度订单</strong>、带里程碑条件，不是到账现金；② 1216 已写 CES 首秀与「原型机」，今天的新事实是<strong>这笔订单数字</strong>与「现场演示」；③ 规格仍未给：负载、续航、速度都没有；④ 展台演示通常排练过，真正要看的是能不能在<strong>不脚本化</strong>的任务环里连跑几分钟。</p>
+<p>🔗 https://www.humanoidbeat.com/news/agility-digit-5-prototype-live-demos-ces-2027-booth-10502-early-access-first-half-2027-300-million-orders</p>
+<hr>
+<h3>2. 🧵 一条更上游的线：日本绕线机厂 NITTOKU 累计接到约 ¥239 亿人形电机产线订单</h3>
+<p>12 月 15 日 NITTOKU（东京上市）宣布<strong>新增约 ¥55 亿</strong>订单，使其「人形机器人电机生产线」的累计订单达到约 <strong>¥239 亿</strong>（最早一笔在 11 月 12 日，约 ¥82 亿）。这个数字是它<strong>电机部门上一财年销售额 ¥106 亿</strong>的两倍多。设备<strong>发往北美</strong>，客户名在保密协议下未披露；收入预计记在<strong>截至 2028 年 3 月</strong>的财年或更晚，公司称本年度业绩不受影响；公告后股价延续急涨。</p>
+<p><strong>为什么值得看。</strong> NITTOKU 是绕线机厂——电机的线圈靠它绕。公司自己的材料（经 X 上账号 Bits &amp; Watts 转述）称一台人形机器人约 <strong>80 个电机、双手约占 50 个</strong>。若接近事实，人形量产的瓶颈就不只在整机厂装配线，也在<strong>绕上百个小电机的专用设备</strong>上：整机厂还在讲 CES 与订单故事，先收到钱的是卖设备的。</p>
+<p><strong>校准。</strong> 订单金额来自公司公告与日媒（Kabutan 等）；「80 个电机」是转述者对该公司幻灯片的读法，只能当量级；客户名字至今无人认领。</p>
+<p>🔗 https://www.humanoidbeat.com/news/nittoku-humanoid-robot-motor-production-line-orders-23-9-billion-yen-north-america-nda-fy3-28</p>
+<hr>
+<h3>3. 🐕 赛力斯 Brio 首秀：轮足、豆包模型、8 种可养成性格——<strong>价格与规格仍未公布</strong></h3>
+<p>1216 预告的「真正的检验」来了：12 月 17 日 2026 火山引擎 FORCE 大会 AI+ 具身智能论坛上，赛力斯 AIROB 品牌的消费级四足机器人 <strong>Brio</strong> 首次亮相（IT之家 16:27）。形态是<strong>轮足</strong>，头部两块小屏显示眼睛，可语音对话与显示表情；定位「全能物理 AI 助手」，与<strong>火山引擎 / 豆包</strong>联合打造：端云分工（端侧负责现场感知、状态维护、动作执行与运动控制，满足触发条件再交给云端大脑），<strong>8 种可养成性格</strong>，并立了五条隐私红线（不偷听闲聊、不默认保存记忆、授权前置、拒绝记忆银行卡密码类高敏信息、记忆可删）。官方称 AIROB 人形机器人已在赛力斯超级工厂的真实生产任务中工作。</p>
+<p><strong>校准。</strong> <strong>发布时间、配置、价格一条都还没公布</strong>（IT之家明写「发布时间暂未公布，配置信息也没有公开」）。1216 说过四足是条拥挤赛道——今天首秀之后这个判断不变：没有价格与交付承诺，就先记作预告。</p>
+<p>🔗 https://www.ithome.com/1/043/534.htm</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🛡️ <strong>最热</strong></td>
+<td>Gemini Titanium：前沿网络安全模型，只走 Fairwind Beacon 层；Chromium 找 140 个未知漏洞、5 位研究者 48 小时报 100+ 零日；$6/$30</td>
+</tr>
+<tr>
+<td>🧾 <strong>数学界</strong></td>
+<td>Lozano-Robledo（UConn）倡议书：谴责 Alpöge 与 Anthropic「反科学」，联署人工审核；评论区反驳「误读了 Shimura varieties 那句」</td>
+</tr>
+<tr>
+<td>🎙️ <strong>模型</strong></td>
+<td>Gemini Live 1 与 Live Duplex 1：全双工同时看听说，AA 语音对话榜第一、Full-Duplex-Bench 88.4%、缓存 95% 折扣</td>
+</tr>
+<tr>
+<td>📡 <strong>英伟达</strong></td>
+<td>国务院 6 月电文曝 $12 亿芯片经台湾转运；纽约州总检察长上月已发传票；Lutnick 今天参议院作证</td>
+</tr>
+<tr>
+<td>⚖️ <strong>法律</strong></td>
+<td>多州以「超危险活动」起诉 OpenAI / Anthropic / Google，求严格责任与暂停新模型（标题口径）</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>Agility 称 Digit 5 已有 $3 亿多订单（带里程碑）；NITTOKU 累计 ¥239 亿电机产线订单；赛力斯 Brio 首秀但无价格</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天最重的东西是一道门。</strong> 谷歌把它的前沿网络安全能力做成一个「有门」的产品：不是卖模型，是<strong>筛选买主</strong>——只有过审的关键基础设施运营方、盟国政府和授权红队能拿到 Fairwind Beacon 层的 Titanium。门里面的数字很硬：Chromium 里 140 个此前未知的漏洞、5 位研究者 48 小时报出 100+ 零日、Mandiant 的 9 机 37 漏洞网络 2 小时内全破。而谷歌自己列的另一半数字同样重要——同一个模型当红队时，对 prompt injection 的攻击成功率是 65.3%。<strong>能力的上限已经不允许「开放」了，于是剩下的问题变成：门是谁的、钥匙谁发、谁被关在外面。</strong></p>
+<p><strong>同一天，另一群人也在谈「规范」。</strong> 12 月 16 日，康涅狄格大学数学教授 Lozano-Robledo 发起联署，要求数学界公开谴责 Alpöge 与 Anthropic 的「反科学行为」——理由是 1,450 万行被故意混淆的 Lean 代码让人类无法阅读、是抢优先权而非交流知识。这封倡议信本身有争议（评论区就抓住一处 Shimura varieties 的误读），但它标出了 11 月底以来这条链的下一格：<strong>从「有没有人读懂」进入「该不该这样做」</strong>。</p>
+<p><strong>校准三句。</strong> ① Titanium 的每个数字都是谷歌自测 / 合作方自评 / 内部基准，100 个零日来自 5 位受邀研究者；② 数学谴责信是<strong>倡议</strong>不是认定，$400 万、动机等是作者推断；③ 多州诉讼与英伟达电文都只到「标题 / 节选」层——具体州数、法院、法条未核，Lutnick 的听证在发稿时还没开。</p>
+<p><strong>接下来：</strong> 今天参议院银行委员会 Lutnick 说了什么、会不会公布那 6 页电文；Titanium 的第三方复现、Fairwind Beacon 的准入门槛与谁进得去；联署页的总数与 Alpöge / Anthropic 是否回应；Gemini Live Duplex 与 LiveAV-Bench 的外部复现；Agility 在 CES 1 月 6 日的原型机能不能不脚本化地连跑；NITTOKU 二月财报里的在手订单与客户是否具名；Brio 的价格。</p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
