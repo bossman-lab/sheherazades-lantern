@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anthropic 发 Claude Conjectures：数百条生物学「猜想」开放给研究者，1 亿美元资助请人做实验；Mistral 5 Nano / Flash 直接甩出开源权重（95.2B / 422.1B，1M 上下文）；FTC 罚谷歌 10 亿美元：把 Gemini 默认开给孩子；Lutnick 参议院作证「拦住 Megaspeed 不是商务部长的活」；两条谷歌封号帖同日上 HN。机器人侧：π1 把物理任务时长拉到 7 分钟，Atlas 在起亚工厂跑完整个分拣还太慢，Skydive 被四家团队拿来开机器人。">
+<title>今日AI简报 — AI 出题，人类做实验 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — AI 出题，人类做实验">
+<meta property="og:description" content="Anthropic 发 Claude Conjectures：数百条生物学「猜想」开放给研究者，1 亿美元资助请人做实验；Mistral 5 Nano / Flash 直接甩出开源权重（95.2B / 422.1B，1M 上下文）；FTC 罚谷歌 10 亿美元：把 Gemini 默认开给孩子；Lutnick 参议院作证「拦住 Megaspeed 不是商务部长的活」；两条谷歌封号帖同日上 HN。机器人侧：π1 把物理任务时长拉到 7 分钟，Atlas 在起亚工厂跑完整个分拣还太慢，Skydive 被四家团队拿来开机器人。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1218.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — AI 出题，人类做实验">
+<meta name="twitter:description" content="Anthropic 发 Claude Conjectures：数百条生物学「猜想」开放给研究者，1 亿美元资助请人做实验；Mistral 5 Nano / Flash 直接甩出开源权重（95.2B / 422.1B，1M 上下文）；FTC 罚谷歌 10 亿美元：把 Gemini 默认开给孩子；Lutnick 参议院作证「拦住 Megaspeed 不是商务部长的活」；两条谷歌封号帖同日上 HN。机器人侧：π1 把物理任务时长拉到 7 分钟，Atlas 在起亚工厂跑完整个分拣还太慢，Skydive 被四家团队拿来开机器人。">
+
+
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="Anthropic"><meta property="article:tag" content="Mistral"><meta property="article:tag" content="FTC"><meta property="article:tag" content="英伟达"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — AI 出题，人类做实验",
+  "description": "Anthropic 发 Claude Conjectures：数百条生物学「猜想」开放给研究者，1 亿美元资助请人做实验；Mistral 5 Nano / Flash 直接甩出开源权重（95.2B / 422.1B，1M 上下文）；FTC 罚谷歌 10 亿美元：把 Gemini 默认开给孩子；Lutnick 参议院作证「拦住 Megaspeed 不是商务部长的活」；两条谷歌封号帖同日上 HN。机器人侧：π1 把物理任务时长拉到 7 分钟，Atlas 在起亚工厂跑完整个分拣还太慢，Skydive 被四家团队拿来开机器人。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-18",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1218.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — AI 出题，人类做实验", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1218.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — AI 出题，人类做实验</h1>
+<p><strong>2026年12月18日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🧬 Claude Conjectures：Anthropic 拿出「几百条猜想」和 1 亿美元，请人类去验证——每条答案 $12 万现金 + $10 万额度</h3>
+<p>12 月 17 日，Anthropic 发布 <strong>Claude Conjectures</strong>：一个开放的「猜想目录」（conjectures.claude.com），收录<strong>几百条</strong>由 Claude 智能体从公开基因组与蛋白结构数据里筛出的生物学猜想，并配了一个<strong>最高 1 亿美元</strong>的资助计划。HN 上 611 分。</p>
+<p><strong>它是怎么做出来的。</strong> 过去两个月，公司的分子生物学团队带着「成千上万个 Claude 智能体」跑了公开数据：给智能体只给高层指令——「找任何看起来新颖、异常、如果成立会改变生物学理解或提供新工具的东西」——让它们自己组织分工（有的协调、有的临时做专项）。主要手法有两条：一是叫 <strong>genome gazing</strong>，把最多 <strong>64,000 个字母</strong>的原始 DNA 喂给模型，不许用专门软件，让它单从序列猜结构、有时猜功能；二是<strong>比对蛋白形状</strong>，Claude 与团队一起做出一个算法，在几乎与最快工具一样快的速度上接近了最慢工具的准确度，今天以 <strong>VIA-align</strong> 开源。它们还用了团队自建的 <strong>mgdb</strong>（可查数十亿蛋白及其周边 DNA），今天做了公开的连接器。找到线索的智能体要互相<strong>挑错</strong>、复现分析、再互评重要性，过了关才贴到内部论坛，由公司科学家出面<strong>质疑、追问、要求补分析</strong>，最后由至少一位人类科学家认可才算一条「猜想」。</p>
+<p><strong>几条例子。</strong> 遗传密码被读成 <strong>8 个甚至 16 个字母</strong>一次（常规是 3 个）；人类大脑里一个此前被忽略的活跃基因；<strong>约 60 条</strong>「自然界的基因编辑器」，其中一条指向细菌天然就在做类似碱基编辑的修饰；人类细胞在病毒入侵后把切碎的 RNA <strong>重新拼接</strong>（可能与感染后自身免疫疾病有关）；鲨鱼嗅觉里一个被忽视的 <strong>GPR139 类嗅觉受体家族</strong>；蜂鸟可能缺「杀手 T 细胞」；河马有罕见抗体。</p>
+<p><strong>他们自己实验室已经动了四条。</strong> 今天同时挂出的技术论文《Scaling agentic discovery reveals anomalous biological phenomena》给出「初步证据」的四条：一类被命名为 <strong>FRIDGE</strong> 的 RNA 引导 DNA 切割酶、一个困扰学界 50 年的细菌酶、珊瑚里的 DNA 切割酶、动物体内<strong>首次描述的「自剪接」蛋白</strong>。</p>
+<p><strong>钱怎么给。</strong> 每项被接受的项目先给 <strong>$120,000 现金</strong>（含最多 $20,000 间接费）+ <strong>$100,000 Claude 额度</strong>（走 AI for Science 项目）；6 个月内公开进展（可含<strong>阴性结果</strong>）可申请追加。申请人须为学术或非营利机构、须有 Claude Enterprise/Team 计划、<strong>每条猜想只给一个 grant</strong>、无固定截止、1 月第一周开始审。结果归实验室，公司称对发表无否决权。</p>
+<p><strong>校准。</strong> ① 「猜想」的定义就是<strong>证据强、但没被实验确认</strong>——四条实验室初步证据也只叫 preliminary；② 这不是「AI 做出了发现」，是<strong>AI 出题、人类出钱出仪器验证</strong>；数据中心的瓶颈被 HN 评论一句话点破；③ 目录开放，但拿 Claude 用得企业/团队账号，评论区的两个主批评是「围起来的花园」和「科学家在给模型当实验手」；④ 论文是自己挂的，未经同行评审。</p>
+<p>🔗 https://www.anthropic.com/conjectures ｜ https://conjectures.claude.com/ ｜ https://news.ycombinator.com/item?id=50938868</p>
+<hr>
+<h3>2. 🧪 Mistral 5 Nano 与 Flash 直接甩权重：95.2B / 422.1B、1M 上下文，和英伟达联训——没有博客，只有种子链接</h3>
+<p>12 月 17 日，Mistral 把 <strong>Mistral 5 Nano</strong>（总参 95.2B、激活 6.7B）与 <strong>Mistral 5 Flash</strong>（422.1B / 24.1B）的<strong>开放权重预览</strong>放上 Hugging Face，HN 上 1,436 分。上线时被顶得最高的一类评论是抱怨：「<strong>没有博客、没有基准，只有种子链接</strong>」；随后模型卡里才补上一张 Artificial Analysis 的对比表。</p>
+<p><strong>规格。</strong> 两者都是 MoE、<strong>1M token 上下文</strong>、文本+图像输入，推理档位 low / high / max（默认 high），Nano 是 MXFP4、<strong>单张 H100/H200</strong> 可跑，Flash 需 8×H100 或 4×H200 或 2×B200/B300；架构上有 512 个路由专家（top-10）+ 共享专家、多 token 预测、GDP 线性注意力混合。<strong>两家共训</strong>：模型卡写明「与英伟达经 Nemotron Coalition 联合预训练」，后训练在 Mistral——跨段再在英伟达 DSX 上用 Megatron 跑。许可证是 <strong>Mistral 5 Ecosystem Open-Weight License</strong>（改写自 MIT，但做 MaaS 或年营收超 <strong>$10 亿</strong>需另签协议）。</p>
+<p><strong>数字（模型卡引的人工分析/AA 第三方测）。</strong> Nano <strong>35.7</strong> 分（AA 智能指数），高于 Qwen3.8-Flash-Next 的 28.2、Inkling 2 Small 的 30.7、Qwen4 35B A3B 的 24.7；Flash <strong>40.4</strong> 分，和 DeepSeek V4.1-Flash-1214 的 <strong>40.6</strong> 几乎平手——但 Terminal-Bench 4.1 上 Flash 44.4 对 DeepSeek <strong>53.0</strong>、编码智能体指数 43.1 对 49.0，输得明显；CritPt v2 硬题上 Flash <strong>53.5</strong> 对 42.0 反胜。防守安全上 Nano 的 AA Cyber 指数 <strong>64.4</strong>，Flash <strong>65.0</strong>（GLM-5.3-Flash 49.9）。</p>
+<p><strong>校准。</strong> ① 名字里是「Preview」，权重是 12-17 放出的，官方 changelog 也是这天；② 基准是第三方 AA 的，但表是模型卡自己选的对照组（HN 上也有人说「一半图和 1107 比、一半和 1214 比」）；③ 联合预训练意味着这是「两家共训、Mistral 后训练」的模型，一位评论者的失望很直接：能做完整个端到端训练的西式实验室又少一个；④ 许可证不是真开源许可，MaaS 和大公司要谈判。</p>
+<p>🔗 https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview ｜ https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview ｜ https://news.ycombinator.com/item?id=50940325</p>
+<hr>
+<h3>3. 💸 10 亿美元一张罚单：FTC 说谷歌把 Gemini 对 13 岁以下默认打开，家长与学校还关不掉搜索里的 AI 模式</h3>
+<p>12 月 16 日，美国联邦贸易委员会（FTC）宣布与谷歌达成和解：谷歌缴 <strong>10 亿美元</strong>，为<strong>违反《儿童在线隐私保护法》（COPPA）</strong> 的历史最大罚单。HN 12-17 才把它顶起来（The Register 同日跟进）。投诉称：谷歌在 <strong>2025 年 5 月</strong>把和给青少年同一个版本的 Gemini 聊天机器人<strong>默认开给 13 岁以下</strong>的孩子，没另行加保护；无视员工警告、也推翻了自己「先做儿童适配版、拿到家长同意再上线」的计划；内部测试显示这版模型会让孩子拿到电子烟、性行为这类话题的信息；而且塞进搜索的 Gemini 聊天<strong>学校与家长关不掉</strong>（和聊天机器人本身不同）。通知只是藏在「显示更多」后面的几处模糊提及。</p>
+<p><strong>和解要求（stipulated order，尚待加州北区联邦法院批准，委员会表决 2-0）。</strong> 除 10 亿美元外：为 13 岁以下提供<strong>不含 AI 聊天模式的搜索</strong>（Google Search Web mode），不得因此涨价或报复；删除无家长同意的儿童数据；给家长<strong>开关 Gemini 的控制</strong>；不得再就儿童适配程度与家长控制范围作误导表述；建立 COPPA 合规项目。</p>
+<p><strong>校准。</strong> ① 这是<strong>和解</strong>不是判决，谷歌未在文件里承认事实（投诉里的「无视警告」等是 FTC 指控）；② 「最大 COPPA 罚单」是 FTC 的表述；③ 搜索里的 AI 模式关不掉这一条，是投诉里最有分量的事实依据——它把「家长控制」从产品功能变成了义务；④ 同一天还有一场更早的账（本刊 1117 写过的加州诉讼）——这是两条不同的法律路径。</p>
+<p>🔗 https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law ｜ https://news.ycombinator.com/item?id=50935785</p>
+<hr>
+<h3>4. 🪑 「拦住 Megaspeed 不是商务部长的活」：Lutnick 在参议院作证三小时，把锅推给流程</h3>
+<p>12 月 17 日，商务部长 <strong>Howard Lutnick</strong> 在参议院银行委员会作证逾三小时（宣誓、且面临传票威胁）。AP 报道的核心句是他在被问为何迟迟不禁 Megaspeed 时说的一句：「<strong>这不是商务部长的活。</strong>」</p>
+<p><strong>发生了什么。</strong> 他拒绝为商务部在限制 Megaspeed 上的迟缓担责，把延迟归因于多部门参与的程序；财长 Bessent 此前暗示是他在拖，他答「完全不对，我不是那个卡的人」。Warren 追问是否为了「让家族靠英伟达销售发财」而拖延对华芯片规则，他说「别再引用假新闻」，并称上任后没和儿子们谈过商务部的事、已按伦理规则处理 Cantor 持股；Cantor 前一天声明其 9 月持有的 <strong>2.28 亿美元</strong>英伟达股票不是自营投资，是替对冲基金客户持有，且从未收过英伟达的钱。共和党参议员 Banks 在会场说「你意识到这有多疯狂吗」，Kennedy 则问「所以拜登总统把你的作业吃了？」Warner 说 Megaspeed 只是一个「空壳公司网络」的尖。</p>
+<p><strong>新增的两条程序事实。</strong> ① Lutnick 说预计 DOJ「很快」起诉 <strong>Alice Huang 与 Kang Wei</strong>——司法部长 Blanche 随后表示不知道有任何即将到来的起诉；② 委员会主席 Tim Scott 要求政府交出与英伟达相关的全部文件、邮件与短信，<strong>要求英伟达董事会成员（含董事长 Harvey C. Jones）出席公开作证</strong>、并对其他人做记录访谈；下一轮要听的是 <strong>Bessent 与贸易代表 Greer</strong>。特朗普在接受采访时评价：「他今天表现很好。」</p>
+<p><strong>校准。</strong> ① 听证是陈述，不是认定；② 「很快起诉」是 Lutnick 的预期，与司法部长的说法对不上，两头都写；③ 此前 1217 已写 CBS 披露的 6 月国务院驻台电文（$12 亿经台湾网络转运）——今天是<strong>听证实际内容</strong>这一格；④ 特朗普曾谈判让美国对英伟达对华销售抽 25%，Lutnick 称这笔钱以关税形式进了国库（AP 转述）。</p>
+<p>🔗 https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57</p>
+<hr>
+<h3>5. 🚫 同一天两条谷歌封号帖：一个 GCP 整个项目被停（猜疑违反 Gemini 条款），一个连账单邮箱都被关了</h3>
+<p>12 月 17 日 HN 上两个帖子都跟「谷歌自动封禁的杀伤半径」有关。</p>
+<p><strong>（a）整个 GCP 项目被停（440 分）。</strong> 拉脱维亚里加的两名开发者做语音代理（车库、停车场的道闸电话机器人）。12 月 14 日凌晨 1:57 收到「Immediate Action required」：GCP 项目被<strong>暂停</strong>，理由是系统怀疑其 Gemini 用法违反服务特定条款<strong>第 17 节（AI/ML 使用限制）</strong>——不许拿谷歌 AI 的服务或输出去做竞争产品/模型、不许逆向。他们帖子里说：停的不是 Gemini 接口，是<strong>整个项目</strong>——Cloud Run、Firestore、Firebase Auth、Hosting、Storage、Vertex AI、Scheduler、Secret Manager 全部 <code>CONSUMER_SUSPENDED</code>，凌晨 1:57 到 8:12 没人接道闸的电话。他们靠平时留的 Azure 旁路，当天把后端搬过去，数据库用 Firestore 模拟器顶着，「在生产用模拟器」。数据还锁着。<strong>帖子挂上 HN 两小时后，谷歌有人写信来，项目恢复</strong>；作者说：「还是不知道我做了什么。」</p>
+<p><strong>（b）公司账单邮箱被停（720 分）。</strong> 一个 Ask HN：公司收所有订阅与账单的 Gmail 被莫名停用，短信验证码循环进不去、申诉无门，OAuth 登录的一堆账号跟着失联，Gemini 订阅还在扣钱；评论区的主调是「谷歌账号没有恢复通道」「Workspace 也不免疫」「别把 AI 订阅和主账号放一起」，也有人指出最近许多人因为重复领 Gemini 新用户优惠而被判违规。</p>
+<p><strong>校准。</strong> ① 两条都是<strong>单方叙述</strong>（公司未回应、谷歌未说明触发条件）；② 第 17 节说的是「竞争产品/逆向工程」，和做语音客服半点不像——作者自己的猜测是「给小孩打电话的 AI 圣诞老人」；③ 恢复是<strong>HN 曝光之后</strong>的人工处理，不是申诉流程生效；④ 两帖的共同点值得记：AI 服务的条款风险，被绑到了整个账号/项目的生死上。</p>
+<p>🔗 https://canarics.com/blog/google-suspended-our-gcp-project ｜ https://news.ycombinator.com/item?id=50936177 ｜ https://news.ycombinator.com/item?id=50938539</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. ⏱️ π1：把「物理任务时长」从业界秒级拉到近 7 分钟——是 π0.7 的 10 倍</h3>
+<p>Physical Intelligence（π）12 月 16 日发布 <strong>π1</strong>（HN 12-18 凌晨才顶起来，123 分）。核心不是某个单项技能，而是<strong>时长</strong>：他们照着 METR 的「时间跨度」做法，给模型定义一个「<strong>物理任务时长</strong>（physical task horizon）」——在一批没见过的任务里，能完成 50% 进度的任务时长（时长按人类遥操作专家做同一件事的时间算）。结果：<strong>π1 接近 7 分钟；8 个月前的 π0.7 是 39 秒，π0.5 是 8 秒</strong>。</p>
+<p><strong>评测怎么做的。</strong> 300+ 条程序生成的指令、<strong>1 万多个回合、约 600 小时</strong>评测，场景与物件都不在训练集里；任务时长分四档（8–30 秒、30–60 秒、1–2.5 分钟、2.5–32 分钟），作者自报各档与训练集语义重叠为 49% / 21% / 3% / <strong>0%</strong>。同一套题里，作为对照的语言模型 <strong>GPT-6.2 Astra 是 32 秒、Fable 5.2 是 20 秒</strong>（π 说它们理解指令很好，但精度与灵巧度不够，错误会滚雪球）。</p>
+<p><strong>长任务演示。</strong> 磨豆调参（按目标萃取时间反复试、调刻度、清洗手柄）；<strong>装配工具箱</strong>（数扳手、螺丝、钻头、水平仪、垫片，称重核对数量、装袋封口）——「连续打包了约 <strong>5 小时</strong>」；做线束（量、剪、剥皮、焊到连接器）；以及在<strong>没去过</strong>的真实住宅里做最长 30 分钟的家务（拆杂货、按食谱做一道菜、叠衣归位）。跨形态：在训练没见过的 <strong>Dexmate 与 FANUC</strong> 机器人上，真实任务进度 <strong>&gt;90%</strong>。</p>
+<p><strong>为什么叫「action-native」。</strong> π0 系是把视觉语言模型嫁接到控制上；π1 把<strong>动作</strong>当成与外级模态并列的一等输入，一起做多模态预训练——论文的说法是机器人的经验本身是一类知识，应反过来塑造模型怎么看世界。</p>
+<p><strong>校准。</strong> ① 这是公司的自评与自定指标（50% 进度点、按遥操作时长归一）；② 视频是挑过的演示，作者也承认复杂任务上的零样本仍然难；③ 最长一档与训练集零重叠是作者自查，覆盖了「没背题」这个质疑的一半，但不是独立评测；④ 模型只通过 API beta 给合作方，没开源。</p>
+<p>🔗 https://www.pi.website/blog/pi1 ｜ https://news.ycombinator.com/item?id=50945268</p>
+<hr>
+<h3>2. 🏭 Atlas 在起亚（HMMA）跑完一次完整分拣：98% 完成、但每 20 分钟要人喊一句，公司说「还是太慢」</h3>
+<p>12 月 16 日，波士顿动力在 X 与博客上发了一份少见直白的进度说明：Atlas 在<strong>现代汽车集团美国 Metaplant（HMMA，佐治亚）</strong> 完成了「端到端排序试点」。排序是把供应商一箱一个送来的零件重新码到小车上，让它们按装车顺序上线——枯燥、品种多，一直难做固定自动化。这次是在<strong>按真实条件搭的测试环境</strong>里跑了一周：一次 <strong>10–20 个</strong>汽车内饰件、单件 1–2 分钟、<strong>20 分钟以上的连续作业</strong>；Atlas 直接对接工厂系统、扫条码、通过 Orbit 报实时指标；零件掉了它自己捡回来。</p>
+<p><strong>数字。</strong> 端到端序列完成率 <strong>98%</strong>；<strong>干预率 9.5%</strong>，平均约<strong>每 20 分钟一次</strong>（差不多每完成一辆小车一次）；波士顿动力说其中多数<strong>不是远程接管</strong>，而是一句自然语言提示（「Atlas，你走错箱子了」）。动作模型用约 <strong>400 小时</strong>数据做了后训练；现代总部说推理层跑在<strong>微调过的 Google Gemini ER</strong> 上。</p>
+<p><strong>诚实的那句。</strong> 博客原话：「对于真实生产来说<strong>它们还是太慢</strong>」，目标是做到今天速度的<strong>约两倍</strong>；按这个节奏，<strong>2027 年</strong>能进真实生产。Humanoids Daily 指出这是该工厂的第二次概念验证、也是第一次由 Atlas 做<strong>整个工作</strong>（不是其中一步）。</p>
+<p><strong>校准。</strong> ① 98% 是在测试环境、不是产线；② 干预率里混着「喊一句」，别当成 9.5% 的失败率——它衡量的是人类注意力；③ 「明年翻倍且不抬干预率」比这次测试难得多，这是公司自己的目标、不是承诺；④ 用 Gemini ER 做推理层来自现代方面的说法。</p>
+<p>🔗 https://www.humanoidbeat.com/news/atlas-hmgma-sequencing-pilot-98-percent-completion-9-5-percent-intervention-every-20-minutes-needs-double-speed-2027 ｜ https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot</p>
+<hr>
+<h3>3. 🖥️ 发布三天，四家机器人团队把 OpenAI Skydive 当成了机器人遥控器</h3>
+<p>12 月 17 日 Humanoids Daily 报道：OpenAI 在 12 月 14 日发布、原本用来<strong>操作一台 Mac</strong> 的 <strong>Skydive</strong>，三天内被至少四家机器人团队拿去开真机器人——<strong>Tuesday Labs</strong> 用它给家用机器人 Voxel 分垃圾，<strong>Sharpa</strong> 接上了灵巧手，<strong>Tutor Intelligence</strong> 与 <strong>Runtime</strong> 用在机械臂上。办法很朴素：把实时摄像头画面和机械臂按钮放到一个网页上，Skydive 就把机器人当成普通 App 一样点。</p>
+<p><strong>关键限定。</strong> 这不是 OpenAI 的机器人产品；Skydive 是 ChatGPT macOS 桌面端的 computer-use 模式（用户说话或打字，模型看屏幕、点按、打字）。而且按 OpenAI 系统卡，它跑在 <strong>GPT-6.1 Terra</strong> 上，不是三日前发布的 GPT-6.3 Astra。四家团队的做法都<strong>没有针对机器人的训练</strong>。</p>
+<p><strong>校准。</strong> ① 属于<strong>借用</strong>：把「能操作任何屏幕的智能体」变成「能操作任何有屏幕界面的机器人」，绕过了 VLA 的数据采集；② 报道来自单一行业媒体（Humanoids Daily），四家的成功时长、干预率都未披露——演示能跑几分钟和能不能上产线是两件事；③ 对 1215 写过的 Skydive 而言，这是「别人拿它做了什么」的下一格。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🧬 <strong>最热</strong></td>
+<td>Claude Conjectures：几百条生物学猜想 + 最高 $1 亿资助，每条 $12 万现金 + $10 万额度；四条已有自家初步证据（FRIDGE 等）</td>
+</tr>
+<tr>
+<td>🧪 <strong>模型</strong></td>
+<td>Mistral 5 Nano / Flash 开放权重：95.2B / 422.1B、6.7B / 24.1B 激活、1M 上下文、和英伟达 Nemotron 联训；AA 35.7 / 40.4</td>
+</tr>
+<tr>
+<td>💸 <strong>监管</strong></td>
+<td>FTC 与谷歌和解：10 亿美元创 COPPA 纪录，默认给 13 岁以下开 Gemini、搜索 AI 模式关不掉</td>
+</tr>
+<tr>
+<td>🪑 <strong>英伟达</strong></td>
+<td>Lutnick 参议院作证三小时：「不是商务部长的活」；称 Alice Huang 与 Kang Wei 很快被起诉，司法部长说不知情；委员会要董事会主席作证</td>
+</tr>
+<tr>
+<td>🚫 <strong>平台</strong></td>
+<td>两条谷歌封号帖同日上榜：整个 GCP 项目因「疑似违反 Gemini 条款第 17 节」被停、挂上 HN 两小时后恢复；公司账单邮箱被停</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>π1 物理任务时长近 7 分钟（π0.7 是 39 秒）；Atlas 在 HMMA 完成端到端分拣、98% 但「还是太慢」；四家团队拿 Skydive 开机器人</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天最重的东西是一句定义上的退让。</strong> Anthropic 把几百条生物学发现叫做「<strong>猜想</strong>」——按它自己的定义，是「证据很强、但还没被实验确认」。它不假装这是发现：它把题目开放出来，把钱给出去（每条 $12 万现金加 $10 万额度，最高 $1 亿），让外部实验室去做那个它做不了的步骤——<strong>湿实验</strong>。同一篇里自己实验室只敢说四条有「初步证据」。HN 上的反驳也就在这一点上：质疑者说这是「把科学家当实验手」、把最贵的验证外包；支持者（斯坦福的 Michael Fischbach 的引语在页面上）说这证明了「AI 不能产生新想法」是错的。两边其实同意同一件事：<strong>出题已经不是瓶颈了。</strong></p>
+<p><strong>同一天的另外两件事，是这句话的两个侧面。</strong> Mistral 把两个开放权重模型丢上 Hugging Face，连博客都没写——上一代实验室的「发布」被压缩成种子链接和一张第三方对比表，并首次写明预训练是和英伟达<strong>联合</strong>做的；而 FTC 用一张 10 亿美元罚单提醒所有人，模型的默认值——给 13 岁以下默认开 Gemini、搜索里的 AI 模式关不掉——不是产品细节，是法律责任。晚上两条谷歌封号帖把代价讲得更直白：整个 GCP 项目能在凌晨两点因为一条「我们怀疑」的条款被关掉，恢复要等帖子上了 HN。</p>
+<p><strong>校准三句。</strong> ① 猜想是证据强的未验证命题，四条实验室证据也只是初步，技术论文未经同行评审；② Mistral 的数字来自第三方 AA 的测试、对照表由模型卡挑选，许可证对大公司与 MaaS 有附加条件；③ Lutnick 的「很快起诉」与司法部长的「不知情」对不上，听证是陈述不是认定；FTC 那条是和解、尚待法院批准。</p>
+<p><strong>接下来：</strong> Claude Conjectures 的第一批资助（1 月第一周开始审）与外部实验室能否复现四条自家证据；Mistral 5 的第三方复现与正式博客/定价；FTC 和解的法院批准；参议院银行委员会下一轮 Bessent 与 Greer 的证词、英伟达董事会主席是否出席、司法部是否真的起诉；谷歌对两起封号事件的说明；π1 的独立评测与 CES 之后 Atlas 能否把速度翻倍且不抬干预率。</p>
+<hr>
+<p><em>数据源A（中文频道监控）今日 13 条消息全部为非 AI 内容，无实质条目，故本节省略。</em></p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
