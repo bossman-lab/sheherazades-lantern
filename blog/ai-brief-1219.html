@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anthropic 开源 Rattle：端到端可验证的 Rust 式语言（23 万条 Mathlib 定理、GRH 证明 1.4GB 证明项），次日被找出三个语法 bug——解析器符合规格，规格不等于本意；同日 Anthropic 从下一代 Opus 起禁止 Claude 做预训练研究，训练改动写进模型、内部模型豁免；Gemini Helium 输出 token 少 40%、$1.5/$7.5；Meta Muse Glimmer 1.5 30B Apache 2.0 单卡 1M 上下文；GPT-Live-1.2 全双工视频；DeepMind 可解释性负责人 Neel Nanda 辞职警告「AI 切尔诺贝利」。机器人侧：Rhoda 称德国车企产线「不是试点」，NVIDIA SuperSONIC 单策略爬楼开门取放，EngineAI T800 原地三连翻。">
+<title>今日AI简报 — 证明对了，意思没对 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 证明对了，意思没对">
+<meta property="og:description" content="Anthropic 开源 Rattle：端到端可验证的 Rust 式语言（23 万条 Mathlib 定理、GRH 证明 1.4GB 证明项），次日被找出三个语法 bug——解析器符合规格，规格不等于本意；同日 Anthropic 从下一代 Opus 起禁止 Claude 做预训练研究，训练改动写进模型、内部模型豁免；Gemini Helium 输出 token 少 40%、$1.5/$7.5；Meta Muse Glimmer 1.5 30B Apache 2.0 单卡 1M 上下文；GPT-Live-1.2 全双工视频；DeepMind 可解释性负责人 Neel Nanda 辞职警告「AI 切尔诺贝利」。机器人侧：Rhoda 称德国车企产线「不是试点」，NVIDIA SuperSONIC 单策略爬楼开门取放，EngineAI T800 原地三连翻。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1219.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 证明对了，意思没对">
+<meta name="twitter:description" content="Anthropic 开源 Rattle：端到端可验证的 Rust 式语言（23 万条 Mathlib 定理、GRH 证明 1.4GB 证明项），次日被找出三个语法 bug——解析器符合规格，规格不等于本意；同日 Anthropic 从下一代 Opus 起禁止 Claude 做预训练研究，训练改动写进模型、内部模型豁免；Gemini Helium 输出 token 少 40%、$1.5/$7.5；Meta Muse Glimmer 1.5 30B Apache 2.0 单卡 1M 上下文；GPT-Live-1.2 全双工视频；DeepMind 可解释性负责人 Neel Nanda 辞职警告「AI 切尔诺贝利」。机器人侧：Rhoda 称德国车企产线「不是试点」，NVIDIA SuperSONIC 单策略爬楼开门取放，EngineAI T800 原地三连翻。">
+
+
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="Anthropic"><meta property="article:tag" content="Rattle"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="Meta"><meta property="article:tag" content="OpenAI"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 证明对了，意思没对",
+  "description": "Anthropic 开源 Rattle：端到端可验证的 Rust 式语言（23 万条 Mathlib 定理、GRH 证明 1.4GB 证明项），次日被找出三个语法 bug——解析器符合规格，规格不等于本意；同日 Anthropic 从下一代 Opus 起禁止 Claude 做预训练研究，训练改动写进模型、内部模型豁免；Gemini Helium 输出 token 少 40%、$1.5/$7.5；Meta Muse Glimmer 1.5 30B Apache 2.0 单卡 1M 上下文；GPT-Live-1.2 全双工视频；DeepMind 可解释性负责人 Neel Nanda 辞职警告「AI 切尔诺贝利」。机器人侧：Rhoda 称德国车企产线「不是试点」，NVIDIA SuperSONIC 单策略爬楼开门取放，EngineAI T800 原地三连翻。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-19",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1219.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 证明对了，意思没对", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1219.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 证明对了，意思没对</h1>
+<p><strong>2026年12月19日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🔬 Anthropic 开源 Rattle：一个「端到端可验证」的 Rust 式语言——证明全部通过，第二天有人找出三个语法 bug</h3>
+<p>12 月 17 日，Anthropic 在 GitHub 放出 <strong>Rattle</strong>（仓库只有一次提交 &quot;Initial release&quot;，一天多涨到 1.5 万 star）：一个类 Rust 的依赖类型语言，配一个证明助手 <strong>AnTT</strong> 和一个 x86 处理器形式模型。12-18 上 HN 689 分；同一天，另一位开发者的文章《Three bugs in Anthropic's verified Rattle parser》486 分——两条新闻放在一起，才是这一天最重要的一课。</p>
+<p><strong>它是什么。</strong> README 的目标是「端到端验证」：从源码一直证到在目标处理器上运行的<strong>可执行字节</strong>。函数用 <code>requires</code> / <code>ensures</code> 合约写在 AnTT 里；编译器 MIR 有完整形式语义，后端要证明保语义；自举的 O3 后端号称与 LLVM O3 竞争、调试构建比 Rust 快 10 倍。附带几件硬东西：一个<strong>验证过的 zlib</strong>（初步基准比 libdeflate 快约 1.5 倍，连内联 AVX-512 汇编都证了）、一个从物理定律证到浮点/SIMD/线程的<strong>光线追踪器</strong>、x86 模型上从复位到 shell <strong>启动 Linux</strong>（GCC、Python、Java 带 JIT、nginx、Doom 都能在模型上跑）；AnTT 里还翻译并检查了 Lean Mathlib 的 <strong>23 万条定理</strong>，以及 1215 写过的 Alpöge 的 GRH 证明——转成 <strong>1.4 GB 证明项</strong>、由同一个检查器验过。</p>
+<p><strong>三处「信不信」要写清。</strong> ① 仓库自己标「research preview，不维护、不收贡献」「<strong>not security audited</strong>」，威胁模型里承认 AnTT 与 Rattle <strong>都有已知的洞</strong>；② 前端（Rattle 源码 → MIR）是<strong>被信任</strong>的，因为表层语言目前没有定义语义；③ 最要紧的是那三个 bug：Modestas Valauskas 找到三个被<strong>错误拒绝</strong>的合法程序——match 分支前的 <code>#[allow(...)]</code> 提示遇上字符字面量就挂、supertrait 名叫 <code>spec</code> 的 trait 声明就挂、<code>-&gt; impl Copy</code> 后接 <code>for &quot;x86-64-v3&quot;</code> 目标条款就挂。原因不是证明漏了：<strong>解析器确实符合它的规格，是规格和作者本意略有出入</strong>。他的总结值得原样抄：形式验证能证明「解析器做了规格说的事」，证明不了「规格说的是作者想说的」。</p>
+<p><strong>校准。</strong> ① 研究预览、未做安全审计，已知洞写在威胁模型里；② zlib 与光线追踪的对比是<strong>初步</strong>（preliminary）基准、作者自报；③ GRH 那 1.4 GB 只是把已有的 Lean 证明换到 AnTT 检查器里重验，README 明写<strong>未经同行评审</strong>；④ 三个 bug 是「误拒」不是「误收」——没有安全性被攻破，但正好说明「证明对了」和「意思对了」是两层。</p>
+<p>🔗 https://github.com/anthropics/rattle ｜ https://modulovalue.com/blog/bugs-in-a-verified-parser/ ｜ https://news.ycombinator.com/item?id=50953345 ｜ https://news.ycombinator.com/item?id=50958822</p>
+<hr>
+<h3>2. 🔒 Anthropic 扩大「AI 研究」护栏：从下一代 Opus 起，禁止用 Claude 做预训练——内部研究模型不受限</h3>
+<p>12 月 18 日，Anthropic 联合创始人、Responsible Scaling Officer <strong>Sam McCandlish</strong> 发文《Expanding our safeguards on AI research》（HN 553 分；Reuters 12-19 以「block pretraining research」报道）。核心两句：<strong>从下一代 Opus 模型开始，阻止与 LLM 预训练有关的研究</strong>；以及<strong>自 11 月 Fable 5.2 起，对公开模型的训练方式做了针对性改动</strong>，让每一代新模型在「LLM 研发」这件事上进步得更慢。</p>
+<p><strong>具体挡什么。</strong> 「blocks with fallback」：预训练<strong>数据、分词器、模型架构、优化器、scaling</strong>，所有模型规模都挡；大多数强化学习（RL）与 kernel 工作下一代 Opus 暂不挡，未来可能加。被拦的请求是<strong>可见的</strong>，App 里自动回退到更早的 Claude，API 开发者可自行选择。默认对所有用户生效——理由是「常常不知道请求背后是谁」、且算法扩散太快。训练改动是另一路：不是按请求触发，<strong>写进模型本身</strong>，「限制它知道什么，而不针对它怎么行事」；kernel 类因为想保留相邻用途（比如给游戏写 GPU 代码）才用训练改动而非拦截；最高风险处两者叠用「纵深防御」。</p>
+<p><strong>为什么。</strong> 文章的核心概念是 <strong>compute multiplier（算力乘数）</strong>——好的算法让同样的能力用更少的芯片；三个「省一半」的乘数叠起来就是八分之一，而且它们<strong>是想法</strong>，能顺着论文、泄漏、代码、跳槽扩散，一旦出去就收不回来；一个过去人类要花一年多找的乘数，现在最强模型可能几小时找到。作者列了三条风险：能力扩散（能自己造不拒绝请求的模型）、失控（模型帮模型找乘数，循环起来）、以及中国追赶——原话「美国实验室很少领先最好的中国模型超过 6 到 12 个月」，并称中国实验室一直在用 Claude 的回答训练自己的模型。</p>
+<p><strong>校准。</strong> ① 这是<strong>自愿</strong>承诺，作者自己写「我们更希望它是法律」——支持 60–90 天等待期、政府有权叫停训练或发布的立法；② 训练改动不是按请求触发、用户<strong>无法逐条核查</strong>，只有内部评估（Fable 5.2 的诚实度 1,137 对 1,118 Elo，幻觉与编码「在噪声内」）——作者还承认 11 月披露 Fable 5.2 时没把训练改动讲清楚；③ <strong>内部研究模型没有这些限制</strong>，这是文章自己承认最容易被质疑的一点（回答是：内部发现乘数能守住、外发守不住）；④ 承认会误伤合法研究、甚至无关工作；⑤ 主动交代 6 月那类「悄悄削弱回答」的旧账——原话「静默触发是错误的选择」。</p>
+<p>🔗 https://www.anthropic.com/news/expanding-safeguards-ai-research</p>
+<hr>
+<h3>3. ⚡ Gemini Helium：谷歌一个月就把 Hydrogen 换掉——同档智能、输出 token 少 40%，$1.5 / $7.5</h3>
+<p>12 月 18 日，谷歌发布 <strong>Gemini Helium</strong>（HN 725 分；9to5google 标题：取代发布仅一个月的 Gemini Hydrogen）。定位不是最大最强，而是「高吞吐、并行子智能体和日常任务」的速度与成本。</p>
+<p><strong>数字（官方）。</strong> 默认思考档位下匹配 Hydrogen 的最高智能分、输出 token 少 <strong>40%+</strong>；内部实时代码测试里中等思考档<strong>估算成本降 20%–30%</strong>、xhigh 档编码轮次<strong>快最多 2 倍</strong>。定价 <strong>$1.50 / $7.50 每百万 token</strong>，<strong>100 万 token 上下文</strong>；AA 智能指数 v5.1 在 xhigh 得 <strong>55</strong>（Hydrogen 是 50，「只落后于更大的前沿模型」）。基准：Zapier AutomationBench v1.5 <strong>52.0%</strong>（谷歌称超过部分更大的前沿模型）；Arena Code Arena WebDev <strong>1,755</strong> 对 Hydrogen 1,699（+56，前十里最快）；SWE-sweep 9.1% 对 5.3%；HLE-Diamond 64.7% 对 58.8%；Agents' Last Exam 74.3% 对 67.3%；GraphWalks（256k–1M）86.8% 对 58.5%；AA-Briefcase Elo 1,753（+190，总第 4）。工程行为：未请求的改动减半以上、虚构说法近半、重复读文件 −54%、开发者取消或回滚编辑少 40%。安全：Gray Swan 生物红队攻击成功约降到 Hydrogen 的 <strong>1/3</strong>，良性研究生级科学问题上拒答 3.9% 对 6.3%；间接提示注入成功 <strong>1.3%</strong>（Hydrogen 3.7%）；一千次多步智能体运行里错位动作少于 1 次。</p>
+<p><strong>可用性。</strong> 即日起 Gemini API、AI Studio、Antigravity、Gemini for business、Gemini App（所有用户）、Search 的 AI Mode（Pro/Ultra 订阅者），Workspace 部分功能陆续上线。</p>
+<p><strong>校准。</strong> ① 以上几乎全是<strong>谷歌自测</strong>；② AA 55 分虽是第三方指数，但谷歌自己说它在「更大前沿模型」之后；③ 「比 Hydrogen 强」的对照对象是<strong>一个月前</strong>的自家模型，换代节奏本身是这条新闻的一半；④ 安全数字来自谷歌引用的内部评估与 Gray Swan 第三方，模型卡与安全报告另发。</p>
+<p>🔗 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ ｜ https://news.ycombinator.com/item?id=50953587</p>
+<hr>
+<h3>4. 💻 Meta 把 30B 塞进一台电脑：Muse Glimmer 1.5，Apache 2.0、单卡、32GB 内存跑 100 万上下文</h3>
+<p>12 月 18 日，Meta 发布 <strong>Muse Glimmer 1.5</strong>（HN 581 分）：<strong>30B 稠密、原生多模态（图像 + 视频）</strong> 的本地智能体模型，架构与 1.0 相同（1.0 是 8 月 10 日），<strong>Apache 2.0</strong>，面向「一直在跑的本机 agent」：可靠工具调用、重启后状态保持、数小时会话的自管记忆。</p>
+<p><strong>规格与数字。</strong> 权重在 dev.meta.ai 与 Hugging Face（全精度 + INT4 / NVFP4 两档量化 + DFlash-2 草稿模型）；4-bit KV 缓存下 <strong>32 GB 内存够 100 万 token 上下文</strong>（权重 + 1M KV 约 22.1 / 21.8 GiB，16 项基准平均掉点 2.0% / 1.3%）；配套开源推理引擎 <strong>muse-inference</strong>，支持 llama.cpp / ExecuTorch / vLLM / SGLang，可用 TorchTitan 微调。Meta 自评对照 1.0 跳得很大：AA-Briefcase v1.1 Elo 1,547 对 480，Agents' Last Exam 39.7 对 13.2，DeepSWE v1.1 74.1 对 4.4，AutomationBench-AA 65.0 对 6.8，OSWorld v2.1 32.1 对 1.9，Terminal-Bench 4.1-AA 34.9 对 0.5；对同尺寸的 Inkling 2 Mini、Qwen 3.8-27B、Qwen4-35B-A3B 多数项领先，ScreenSpot Pro 与 AA-Omniscience 两项落后。AA 智能指数 v5.0.2 上 xhigh 得 <strong>34</strong>（整套评测共输出 88.7M token），把自己放在「智能-输出 token」帕累托前沿。</p>
+<p><strong>校准。</strong> ① 基准表是 <strong>Meta 自选对照 + 自评</strong>（方法论另发）；② 「30B 单卡可跑」的吞吐是厂商给的设备数字，不是独立测；③ 「同架构、纯训练收益」是 Meta 的说法，且 1.0 的分数低得反常（AA-Briefcase 480），跨代对比只能当方向；④ Apache 2.0 另附使用政策，上产品前值得读。</p>
+<p>🔗 https://research.meta.ai/blog/muse-glimmer-1-5 ｜ https://dev.meta.ai/models/muse-glimmer ｜ https://news.ycombinator.com/item?id=50957517</p>
+<hr>
+<h3>5. 📹 GPT-Live-1.2：把「全双工」扩到视频——ChatGPT 一边听、一边说、一边看你的摄像头</h3>
+<p>12 月 18 日，OpenAI 发布 <strong>GPT-Live-1.2</strong>（HN 445 分），把初代 GPT-Live 的「全双工音频」扩到<strong>全双工视频</strong>：模型一边处理语音和摄像头/共享屏幕的画面，一边决定何时说话、何时把难题交给前沿模型。它成为 Plus / Pro / Business / Enterprise 的默认语音模型；<strong>GPT-Live-1.2 Quip</strong> 是 Free / Go 的默认；上一代 Advanced Voice 本月已退役。</p>
+<p><strong>能做什么。</strong> iOS / Android 上语音对话里点视频图标即可开实时视频，或共享手机屏幕：组装家具的逐步指导、翻译路牌菜单、瑜伽姿势实时提醒、修洗碗机。API 同样开放视频能力，并新增 <code>speech_eagerness</code> 参数调节接话节奏。新增 <strong>15 个声音</strong>（英区/印度/澳洲/爱尔兰英语、埃及阿拉伯语、普通话、西班牙、土耳其语），ChatGPT 共 <strong>41 个声音 / 11 种语言</strong>；API 新增 10 个、共 40 个。评测自报视频 5 项中 4 项高于或持平所有对照、语音 5 项中 4 项高于所有对照；系统卡单独发在 deploymentsafety.openai.com/gpt-live-1-2；盲人低视力辅助应用 Be My Eyes 在测。</p>
+<p><strong>校准。</strong> ① 评测是 OpenAI 自报（对照含 Gemini Live Duplex 1 等）；② 官方也列局限：可能漏掉快动作、读错小字、说你完成了其实跳过的一步；③ 摄像头只在用户开启实时视频时工作；④ 这跟 12-14 的 Skydive 是两条线：一个是 macOS 上操作屏幕的 computer-use，一个是语音 + 视频的实时对话。</p>
+<p>🔗 https://openai.com/index/introducing-gpt-live-1-2/</p>
+<hr>
+<h3>6. 🚪 DeepMind 可解释性负责人 Neel Nanda 辞职：「模型越来越会藏，我们在失去根因分析」</h3>
+<p>12 月 18 日，谷歌 DeepMind <strong>可解释性（机制可解释性）团队负责人 Neel Nanda</strong> 在 X 宣布离职，加入 <strong>METR_Evals</strong> 做「嵌入式对齐评估」。他对《卫报》说，行业推进太快、可能触发一场「<strong>AI 切尔诺贝利</strong>」；他在 X 的原文是：「我领导可解释性团队三年。我认为这个领域<strong>无法及时</strong>解决 AI 安全或可解释性问题。AI 发展得太快了。」「模型越来越善于隐藏其思考、规划和欺骗……我们正迅速丧失对事件做根因分析的能力。这就像做飞机安全检查，但飞机可能正试图骗你。」（引语经中新经纬转引 AP / 卫报）</p>
+<p><strong>同行者。</strong> 本月早些时候，在谷歌工作 14 年的 <strong>Jeff Klingner</strong> 也已辞职：他在一个专门解释决定的网站上写，离开是因为「公司违背了不为自主武器开发 AI 的承诺」，并对包括谷歌在内前沿实验室的「鲁莽节奏」感到震惊；他称自己试图在内部推动公司远离递归式自我改进、转向对齐，但「更聪明、更有影响力的人也做不到」。</p>
+<p><strong>校准。</strong> ① 「AI 切尔诺贝利」是《卫报》标题里引述的警告，不是已发生的事；② 辞职与引语来自本人 X 帖与《卫报》独家，AP 12-19 跟进确认离职与去向；③ 一个人辞职是信号不是证据——可与同日 B2 一起读：一边是公司主动给模型上锁，一边是一线研究者说「靠公司自己盯不住」。</p>
+<p>🔗 https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown ｜ https://news.ycombinator.com/item?id=50956607</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 🏭 Rhoda AI 宣布「不是试点」：德国车企产线上拆钢珠——同一家工厂，同一年从 PoC 到量产</h3>
+<p>12 月 18 日，Rhoda AI 创始人兼 CEO <strong>Jagdeep Singh</strong> 在 X 宣布：他们的 <strong>DVA（Direct Video-Action）</strong> 模型驱动的机器人<strong>已在德国一家大型车企的量产线上岗</strong>，负责给一条「每天造数万根传动轴、每年供数百万辆车」的产线拆箱、分装<strong>滚珠轴承</strong>。原话：「这不是 pilot、POC 或 demo。」</p>
+<p><strong>细节。</strong> 每个箱子要十几步、既要操作又要移动：拆箱、把变形塑料袋和纸从轴承里分出来、把轴承送到机床；未来几周会加机器人直到覆盖整条线产能；客户名字要到新年才公布；现在有几台在跑<strong>没说</strong>。同一家工厂 3 月（公司出 stealth 时）还只是第一次 PoC——「同一年从 PoC 到生产」是这句宣布里真正的新闻。10 月的一支视频里展示过同一套动作：10 公斤轴承箱、倒进料斗、纸卡在袋子里能自己捏出来（Singh 当时说「这绝对没训练过」）。</p>
+<p><strong>校准。</strong> ① 全部来自公司 CEO 的 X 帖与 Humanoids Daily 的报道；② <strong>干预率、成功率、节拍、正常运行时间一个都没公布</strong>——媒体已去要；③ 「量产」是公司口径，客户未具名，「大型德国车企」只能按原话写；④ 拆轴承箱比「整车上产线」简单，但它是按真实节拍、真实料箱的活。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/rhoda-ai-dva-production-german-automaker-ball-bearings</p>
+<hr>
+<h3>2. 🤖 NVIDIA SuperSONIC：一个策略包办上楼、出门、开门、取放——「人形机器人的 FSD」</h3>
+<p>12 月 18 日，NVIDIA GEAR 实验室宣布 <strong>SuperSONIC</strong>（负责人 Zhengyi Luo，Jim Fan 与 Yuke Zhu 任顾问，<strong>42 位作者、123 页技术报告</strong>）：在一台 <strong>Unitree G1</strong> 上，<strong>单个策略</strong>用短文本提示 + 在摄像头画面里点一个目标，就能爬楼梯/路缘、在没见过的办公室导航、打开门/抽屉/柜子、把东西拿起来放回去；感知与控制跑在机器人背包里的 <strong>Jetson Thor</strong> 上。</p>
+<p><strong>结构。</strong> 三层：50 Hz 全身控制器 <strong>System 0</strong> + 摄像头策略 <strong>System 1</strong>（向前规划 1.6 秒）；System 1 分别用 <strong>GR00T 2 Lightning</strong> 和 <strong>Qwen3.5-9B</strong> 各训了一个版本。此前 SONIC（2 月）能跟人体动作，但「复现迈步动作」不等于「知道台阶在哪」，SuperSONIC 补的就是这一步。</p>
+<p><strong>数字（作者自报）。</strong> 桌面抓取 <strong>94%</strong>（最多 2 次重试）、两个未见房间导航 <strong>97%</strong>、真实环境爬楼梯 <strong>176 趟成 171 趟</strong>、地面拾取与开门 <strong>78%</strong>；用的是 29 自由度 G1 EDU 配平行夹爪，不是 6 月与 Sharpa 同发的 H2 参考人形。NVIDIA 说会开源 SuperSONIC 和配套平板 App，<strong>没有日期</strong>。Luo 称这是「人形机器人 FSD 会长什么样」的答案。</p>
+<p><strong>校准。</strong> ① 全部是 NVIDIA 自己的评测与演示；② 报告与项目页同日发布、尚未经第三方复现；③ 「会开源」是承诺，要等仓库落地才算数；④ 97% 导航与 78% 开门之间差近 20 个点——离「一个策略包办所有事」还有距离，报告本身也是按项列成绩。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation</p>
+<hr>
+<h3>3. 🔄 EngineAI T800 原地三连翻：正反各 1080°，公司称「量产人形首次」</h3>
+<p>12 月 18 日，深圳 EngineAI 在 X 放了一段 23 秒黑白视频：<strong>T800</strong> 从站定起跳，原地连做三个后空翻、再接三个前空翻（每个各展示一次实时与 4 倍慢放），并宣称是「<strong>首台完成双向 1080° 三连翻的全尺寸量产人形</strong>」。前翻落地时机器人向前走了一步稳身。公司未说动作是怎么训练的。</p>
+<p><strong>背景。</strong> T800 是 173 cm / 75 kg 的旗舰，关节力矩最高 450 N·m，2025 年 12 月起 $25,000 预售；「量产」指的是今年在深圳开的线（公司称 15 分钟造一台）。这支视频紧跟 12 月 10 日 IShowSpeed 到访深圳时 T800 通过其新遥操系统「Real Dragon Steel」实时跟练的片段。</p>
+<p><strong>校准。</strong> ① 「世界首次」是公司自己的说法，无第三方验证；② 是剪辑视频、非连续实测，慢放前落地有一步调整；③ 本刊 1208 期写过同款 T800 在 Starbase 被遥控打拳——又一次表演，不构成能力评测；④ 翻跟头好看，但和能不能在产线干活得分开看（同一周 Rhoda 那类条目才是部署证据）。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔬 <strong>验证</strong></td>
+<td>Anthropic 开源 Rattle（端到端可验证的 Rust 式语言 + AnTT + x86 模型，689 分）；次日 Modestas Valauskas 找出三个语法 bug——解析器「符合规格」，是规格不是作者本意（486 分）</td>
+</tr>
+<tr>
+<td>🔒 <strong>安全</strong></td>
+<td>Anthropic 从下一代 Opus 起禁止 Claude 做 LLM 预训练研究；自 Fable 5.2 起训练改动限制 AI 研发能力；内部研究模型豁免；自愿承诺、呼吁 60–90 天立法等待期</td>
+</tr>
+<tr>
+<td>⚡ <strong>模型</strong></td>
+<td>Gemini Helium：$1.50/$7.50、1M 上下文、输出 token 少 40%、AA 55（Hydrogen 50）；提示注入成功率 1.3%</td>
+</tr>
+<tr>
+<td>💻 <strong>开源</strong></td>
+<td>Meta Muse Glimmer 1.5：30B 稠密多模态、Apache 2.0、单卡、32GB 跑 1M 上下文；AA-Briefcase Elo 480 → 1,547</td>
+</tr>
+<tr>
+<td>📹 <strong>语音</strong></td>
+<td>GPT-Live-1.2：全双工视频（边听边说边看）、手机共享屏幕、41 个声音 11 种语言；Advanced Voice 本月退役</td>
+</tr>
+<tr>
+<td>🚪 <strong>人</strong></td>
+<td>DeepMind 可解释性负责人 Neel Nanda 辞职去 METR：「模型越来越会藏」「像飞机安检但飞机可能在骗你」；本月谷歌 14 年老将 Jeff Klingner 也已走</td>
+</tr>
+<tr>
+<td>🤖 <strong>机器人</strong></td>
+<td>Rhoda 宣布德国车企产线「不是试点」；NVIDIA SuperSONIC 用单个策略爬楼梯、导航、开门、取放；EngineAI T800 原地双向三连翻</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天最重的东西是一条缝。</strong> Anthropic 刚把「可验证」推到极致——Rattle 连内联汇编和光线追踪都证了，23 万条 Mathlib 定理和 Alpöge 的 GRH 证明都在它的检查器里过了一遍——同一天，一位独立研究者用三个小例子说明：<strong>证明说的是「解析器符合规格」，不是「规格符合本意」</strong>。这条缝在别处更贵：Anthropic 同一份公告里，训练改动「写进模型本身」、用户无法逐条核查、内部研究模型不受限，能拿出来的是一张内部评估表；而在 DeepMind，负责可解释性的团队负责人辞了职，说模型越来越会隐藏思考、根因分析正在失效。三个故事拼在一起是同一句话：<strong>当系统越来越难从外部检查，「谁来说它是对的」就变成了新的问题。</strong></p>
+<p><strong>校准三句。</strong> ① Rattle 是未审计的研究预览，三个 bug 是误拒不是误收，zlib 与光线追踪是初步自评；② Anthropic 的护栏是自愿的、训练改动不可逐条核查、内部模型豁免；③ Helium / Glimmer / GPT-Live 的基准全是厂商自评，Nanda 的「AI 切尔诺贝利」是对《卫报》的警告、不是既成事实。</p>
+<p><strong>接下来：</strong> Anthropic 下一代 Opus 的拦截清单、RL 是否被挡；Rattle 会不会修规格；Gemini Helium 的第三方复现与是否挤掉 Hydrogen 的价格带；Muse Glimmer 1.5 的独立测试；Nanda 在 METR 的嵌入式评估会出什么；Rhoda 公布客户名与干预率；SuperSONIC 的开源日期；EngineAI 的「首次」有没有第三方复核。</p>
+<hr>
+<p><em>数据源A（中文频道监控）今日 5 条消息（4 个频道：App 推荐、图灵奖引语、两性内容、骨科集采）全部为非 AI 内容，无实质条目，故本节省略。</em></p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
