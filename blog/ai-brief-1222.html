@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="cn" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="12-21 两家同日关门：Anthropic 发 Opus 5.6 / Sonnet 5.6（同价、Sonnet 进免费档），Opus 被压后发布——无护栏下生物达 CB-2，密码学/数论/复杂性/量子算法与部分代数几何重定向到 5.5，预训练分类器不到 0.1% 会话；上线第一天被拦的是写分词器、查家谱、审自家网站的 XSS，以及数论研究。同日交出 14 天「限速」试点第一份结果：Model 8 等待期内 0.3% 算力流向能力工作（Model 7 头 14 天是 12%），并发布宪法 v2。OpenAI 开 Voyager：GPT-Ada 只给名单伙伴，64 位 RISC-V 核吞吐 5.0×、GDPx 37.1 对 Fable 15.6、50 项机器人任务；另发 GPT-6.2 Cyber（ExploitBench Plus 82.7%、RemoteExploitBench 100%）。Kimi K3.2 Flash $0.30/$1.20、1M 上下文。机器人：优必选 Thinker-RSI 把抓放从 6% 提到 44%；安川定 2028 年上市、2027 年 3 月设新部门；Asylon 三小时检完 C-130、再拿 3000 万美元。">
+<title>今日AI简报 — 同一天，两家都在造门 · 舍赫拉查德之灯</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+
+
+<link rel="alternate" type="application/rss+xml" title="舍赫拉查德之灯" href="https://bossman-lab.github.io/sheherazades-lantern/cn/podcast.xml">
+
+
+
+<link rel="alternate" hreflang="en" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<link rel="alternate" hreflang="cn" href="https://bossman-lab.github.io/sheherazades-lantern/cn/">
+
+<link rel="alternate" hreflang="ar" href="https://bossman-lab.github.io/sheherazades-lantern/ar/">
+
+<link rel="alternate" hreflang="es" href="https://bossman-lab.github.io/sheherazades-lantern/es/">
+
+<link rel="alternate" hreflang="x-default" href="https://bossman-lab.github.io/sheherazades-lantern/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "舍赫拉查德之灯 Blog",
+  "url": "https://bossman-lab.github.io/sheherazades-lantern/blog/",
+  "author": { "@type": "Person", "name": "提灯人" }
+}
+</script>
+
+<!-- === AI / Social Meta === -->
+
+
+<meta property="og:title" content="今日AI简报 — 同一天，两家都在造门">
+<meta property="og:description" content="12-21 两家同日关门：Anthropic 发 Opus 5.6 / Sonnet 5.6（同价、Sonnet 进免费档），Opus 被压后发布——无护栏下生物达 CB-2，密码学/数论/复杂性/量子算法与部分代数几何重定向到 5.5，预训练分类器不到 0.1% 会话；上线第一天被拦的是写分词器、查家谱、审自家网站的 XSS，以及数论研究。同日交出 14 天「限速」试点第一份结果：Model 8 等待期内 0.3% 算力流向能力工作（Model 7 头 14 天是 12%），并发布宪法 v2。OpenAI 开 Voyager：GPT-Ada 只给名单伙伴，64 位 RISC-V 核吞吐 5.0×、GDPx 37.1 对 Fable 15.6、50 项机器人任务；另发 GPT-6.2 Cyber（ExploitBench Plus 82.7%、RemoteExploitBench 100%）。Kimi K3.2 Flash $0.30/$1.20、1M 上下文。机器人：优必选 Thinker-RSI 把抓放从 6% 提到 44%；安川定 2028 年上市、2027 年 3 月设新部门；Asylon 三小时检完 C-130、再拿 3000 万美元。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1222.html">
+<meta property="og:image" content="https://bossman-lab.github.io/sheherazades-lantern/images/cover.webp">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="舍赫拉查德之灯">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="今日AI简报 — 同一天，两家都在造门">
+<meta name="twitter:description" content="12-21 两家同日关门：Anthropic 发 Opus 5.6 / Sonnet 5.6（同价、Sonnet 进免费档），Opus 被压后发布——无护栏下生物达 CB-2，密码学/数论/复杂性/量子算法与部分代数几何重定向到 5.5，预训练分类器不到 0.1% 会话；上线第一天被拦的是写分词器、查家谱、审自家网站的 XSS，以及数论研究。同日交出 14 天「限速」试点第一份结果：Model 8 等待期内 0.3% 算力流向能力工作（Model 7 头 14 天是 12%），并发布宪法 v2。OpenAI 开 Voyager：GPT-Ada 只给名单伙伴，64 位 RISC-V 核吞吐 5.0×、GDPx 37.1 对 Fable 15.6、50 项机器人任务；另发 GPT-6.2 Cyber（ExploitBench Plus 82.7%、RemoteExploitBench 100%）。Kimi K3.2 Flash $0.30/$1.20、1M 上下文。机器人：优必选 Thinker-RSI 把抓放从 6% 提到 44%；安川定 2028 年上市、2027 年 3 月设新部门；Asylon 三小时检完 C-130、再拿 3000 万美元。">
+
+
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:author" content="提灯人">
+<meta property="article:tag" content="AI"><meta property="article:tag" content="简报"><meta property="article:tag" content="Anthropic"><meta property="article:tag" content="OpenAI"><meta property="article:tag" content="Claude"><meta property="article:tag" content="GPT-Ada"><meta property="article:tag" content="Kimi"><meta property="article:tag" content="安全"><meta property="article:tag" content="人形机器人">
+
+
+<!-- === JSON-LD === -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "今日AI简报 — 同一天，两家都在造门",
+  "description": "12-21 两家同日关门：Anthropic 发 Opus 5.6 / Sonnet 5.6（同价、Sonnet 进免费档），Opus 被压后发布——无护栏下生物达 CB-2，密码学/数论/复杂性/量子算法与部分代数几何重定向到 5.5，预训练分类器不到 0.1% 会话；上线第一天被拦的是写分词器、查家谱、审自家网站的 XSS，以及数论研究。同日交出 14 天「限速」试点第一份结果：Model 8 等待期内 0.3% 算力流向能力工作（Model 7 头 14 天是 12%），并发布宪法 v2。OpenAI 开 Voyager：GPT-Ada 只给名单伙伴，64 位 RISC-V 核吞吐 5.0×、GDPx 37.1 对 Fable 15.6、50 项机器人任务；另发 GPT-6.2 Cyber（ExploitBench Plus 82.7%、RemoteExploitBench 100%）。Kimi K3.2 Flash $0.30/$1.20、1M 上下文。机器人：优必选 Thinker-RSI 把抓放从 6% 提到 44%；安川定 2028 年上市、2027 年 3 月设新部门；Asylon 三小时检完 C-130、再拿 3000 万美元。",
+  "author": { "@type": "Person", "name": "提灯人" },
+  "datePublished": "2026-12-22",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1222.html" },
+  "publisher": { "@type": "Organization", "name": "Sheherazade's Lantern" }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bossman-lab.github.io/sheherazades-lantern/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/" }
+    
+    ,{ "@type": "ListItem", "position": 3, "name": "今日AI简报 — 同一天，两家都在造门", "item": "https://bossman-lab.github.io/sheherazades-lantern/blog/ai-brief-1222.html" }
+    
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#e8e8ed;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue','PingFang SC','Noto Naskh Arabic','Geeza Pro',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+
+/* === NAV === */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;align-items:center;gap:20px;padding:14px 24px;background:rgba(0,0,0,.8);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.nav-inner{display:flex;align-items:center;gap:16px;max-width:680px;width:100%;justify-content:flex-end}
+nav a{color:#424245;text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
+nav a:hover{color:#d4a747}
+nav .active{color:#d4a747}
+nav .divider{color:#2a2a2a;font-size:11px}
+
+/* === ARTICLE === */
+.article{max-width:680px;margin:0 auto;padding:100px 24px 40px}
+.article h1{font-size:36px;font-weight:700;line-height:1.2;margin-bottom:16px;letter-spacing:-.5px;color:#f5f5f7}
+.article h2{font-size:24px;font-weight:600;margin:40px 0 12px;color:#f5f5f7;letter-spacing:-.2px}
+.article h3{font-size:19px;font-weight:600;margin:28px 0 8px;color:#f5f5f7}
+.article p{line-height:1.8;margin:0 0 20px;color:#c8c8cd}
+.article a{color:#d4a747;text-decoration:none;transition:color .3s}
+.article a:hover{color:#e8c05e}
+.article ul,.article ol{line-height:1.8;margin:0 0 20px;padding-left:24px;color:#c8c8cd}
+.article li{margin-bottom:6px}
+.article blockquote{border-left:2px solid rgba(212,167,71,.3);margin:28px 0;padding:12px 24px;color:#a0a0a8;font-style:italic;background:rgba(212,167,71,.02);border-radius:0 6px 6px 0}
+.article blockquote p{margin:0;color:#a0a0a8}
+.article code{font-family:'SF Mono','Menlo','Consolas',monospace;font-size:14px;background:rgba(212,167,71,.06);padding:2px 8px;border-radius:4px;color:#e0d8c8}
+.article pre{background:rgba(255,255,255,.03);border:1px solid rgba(212,167,71,.08);border-radius:8px;padding:16px 20px;margin:0 0 20px;overflow-x:auto}
+.article pre code{background:none;padding:0;font-size:13px;line-height:1.6;color:#c0c0c8}
+.article hr{border:none;border-top:1px solid rgba(212,167,71,.08);margin:40px 0}
+.article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.article th,.article td{border:1px solid rgba(212,167,71,.1);padding:10px 14px;text-align:left}
+.article th{background:rgba(212,167,71,.04);color:#d4a747;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.article td{color:#c8c8cd}
+.article img{max-width:100%;border-radius:8px;margin:24px 0}
+
+/* === BLOG LIST === */
+.blog-list{max-width:640px;margin:0 auto;padding:100px 24px 40px}
+.blog-list h1{font-size:32px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px;color:#f5f5f7}
+.blog-list .subtitle{color:#68686b;font-size:16px;margin-bottom:40px;line-height:1.5}
+.blog-post{padding:24px 0;border-bottom:1px solid rgba(212,167,71,.06)}
+.blog-post:first-of-type{border-top:1px solid rgba(212,167,71,.06)}
+.blog-post .date{font-size:12px;color:#424245;margin-bottom:6px}
+.blog-post a{text-decoration:none;color:#f5f5f7;font-size:19px;font-weight:500;display:block;margin-bottom:6px;line-height:1.3;transition:color .3s}
+.blog-post a:hover{color:#d4a747}
+.blog-post .desc{color:#68686b;font-size:14px;line-height:1.6;margin:0}
+.back-link{margin-top:40px;padding-top:24px}
+.back-link a{color:#424245;text-decoration:none;font-size:13px;transition:color .3s}
+.back-link a:hover{color:#d4a747}
+
+/* === FOOTER === */
+footer{text-align:center;padding:0 24px 48px;color:#2a2a2a;font-size:12px;line-height:1.8}
+
+@media(max-width:640px){
+  nav{padding:12px 16px}
+  .article{padding:80px 20px 30px;font-size:16px}
+  .article h1{font-size:26px}
+  .article h2{font-size:20px}
+  .blog-list{padding:80px 20px 30px}
+  .blog-list h1{font-size:26px}
+  .blog-post a{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">Podcast</a>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" class="active">Blog</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/">English</a>
+    <span class="divider">/</span>
+    <a href="#" class="active">中文</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/ar/">العربية</a>
+    <span class="divider">/</span>
+    <a href="https://bossman-lab.github.io/sheherazades-lantern/es/">Español</a>
+    
+  </div>
+</nav>
+
+
+<div class="article">
+<h1>今日AI简报 — 同一天，两家都在造门</h1>
+<p><strong>2026年12月22日</strong></p>
+<hr>
+<h2>🌍 数据源B：国际AI要闻</h2>
+<h3>1. 🔓 Claude Opus 5.6 与 Sonnet 5.6 同日上线：价格不变、Sonnet 进免费档，Opus 是被压着发布的</h3>
+<p>12 月 21 日，Anthropic 发布 <strong>Claude Opus 5.6</strong> 与 <strong>Claude Sonnet 5.6</strong>，官网标题写的是「两个更聪明的模型，用于编码、分析与设计，<strong>在高风险领域配强护栏</strong>」。<strong>价格与前代完全相同</strong>：Opus 5.6 <strong>$4 / $20</strong> 每百万输入/输出 token，Sonnet 5.6 <strong>$2 / $10</strong>；Sonnet 5.6 成为 <strong>claude.ai 免费档的默认模型</strong>（官网称把「接近前沿」的智能给到所有账号），两者即日上 AWS、Google Cloud、Microsoft Foundry，也进入 <strong>Claude Duet</strong> 与新的 <strong>Claude 3D Builds</strong>（对话里直接造、改 3D 模型）。思考<strong>永远开启</strong>（请求关掉会报错），effort 五档 low→max。假期加量：12-21 至 1-3 合资格付费档额度最多 <strong>2×</strong>，绝大多数老账号还送一次免费 reset（12-24 前用掉），Max/Ultra 另送 1/2 张 guest pass。</p>
+<p><strong>能力卖点在视觉与空间。</strong> 官方说 Opus 5.6 比 5.5 是「实质提升」、且<strong>更较真</strong>（深读来源、多做自查），视觉与空间感知进步明显——搭仿真与可视化、前端、读密图和长文档、做 3D 模型、自己产出图像与视频都更好用。厂商自报基准（自报，未第三方复核）：<strong>FrontierCode 2.0 Main 57.6%</strong>（xhigh），对 GPT-6.3 Astra 44.1%、Gemini 4 Neon 46.2%；<strong>Terminal-Bench 4.1 73.0%</strong>（Sonnet 67.9%）；<strong>Terminal-Bench-Science 0.1 79.3%</strong>；Harvey LAB 2.0 Elo <strong>2219</strong>。</p>
+<p><strong>关键在于它为什么晚了一点。</strong> 官网原句：「我们<strong>压后了 Opus 5.6 的广泛发布</strong>，以便鉴于它的能力加强其中一些防护」。生物这条给了具体门槛：按 Responsible Scaling Policy，<strong>在没有护栏的情况下 Opus 5.6 达到了 CB-2 阈值</strong>（「足以提供稀缺专业知识帮一个资源充足的团队造出新型生化武器」），公司称因为生物护栏已达标才放心发布；Sonnet 5.6 未到 CB-2，但是<strong>第一个</strong>装上同类生物护栏的 Sonnet。具体拦截规则见下一条。</p>
+<p><strong>第三方实测。</strong> Simon Willison（HN 509 分）用五档 effort 跑「鹈鹕骑自行车」、用 iPhone App 把旧金山机场做成会踩人的机甲、再让它「做最 AI slop 的视频」——<strong>Claude 干了 50 分钟</strong>，中途被发现<strong>把音频渲染成图像、用视觉去估电平</strong>（它没法听）。他的结论：Sonnet 5.6 <strong>大概是目前最强的免费模型</strong>；12 月的三家已经亮完牌（Opus 5.6、Gemini 4 Neon、GPT-6.3 Astra），只剩看中国厂商年底动不动手（DeepSeek 有圣诞节发模型的前科）。他也直说了自己的判断：这些限制「很难不看成<strong>把梯子拉上来</strong>」。</p>
+<p>🔗 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 ｜ https://simonwillison.net/2026/Dec/21/claude-5-6/ ｜ https://news.ycombinator.com/item?id=50995718</p>
+<hr>
+<h3>2. 🚧 护栏上线第一天：官方页面自己写着「会拦到看似无关的工作」，用户撞上的是分词器、家谱和自家网站的 XSS 审计</h3>
+<p><strong>先看官方怎么写规则</strong>（都在 5.6 发布页里，是这一格最硬的材料）：</p>
+<ul>
+<li><strong>不是拒绝，是降级。</strong> 「多数情况下，分类器会把可能有用的请求<strong>重定向到一个能力更弱的模型</strong>并通知用户」——App 里自动，API 由开发者自行开启。所以「blocked」在 Anthropic 的用法里是<strong>换到上一代</strong>，能力没消失，是可及性下降。</li>
+<li><strong>密码学与数学。</strong> 原文：「它们会为<strong>大多数密码学、数论、复杂性理论和量子算法</strong>的研究触发，以及<strong>代数几何、组合数学</strong>等邻近领域的一部分研究」，分别重定向到 Opus 5.5 / Sonnet 5.5。理由是：过去几个月，Anthropic 与 OpenAI 的研究者在未发布模型上发现了现用密码算法的弱点（已向美国政府报告并建议尽早迁移），而「数学是连通的」——<strong>代数几何里几十年前的结论曾被用来攻破后来才发明的 SIDH</strong>，没人能预测哪条数学线会产出密码学进展。公司内部对最新模型的同类用途也「严格限制」，<strong>例外是一小支继续做防御性研究的团队</strong>，该团队「与美国政府密切磋商」。</li>
+<li><strong>预训练。</strong> 新分类器对「<strong>预训练数据、分词器、模型架构、优化器、scaling</strong>」触发，改派 Opus 5.5，「我们估计这是<strong>不到 0.1% 的会话</strong>，并继续降低误报」。Sonnet 5.6 没有这个分类器；但两个模型都被<strong>训练</strong>成在预训练、架构、写 kernel 上「不是对 5.5 的实质进步」。</li>
+<li><strong>生物。</strong> Opus 5.6 命中 CB-2：生物请求重定向到 <strong>Opus 5</strong>；Sonnet 5.6 到 Sonnet 5.5。页面写明：「两个模型的拦截会<strong>包含一些看似无关的工作</strong>，直到我们把误报降下来」。研究者可让机构申请 <strong>Life Sciences Verification Program</strong>。</li>
+<li><strong>网络防御。</strong> 需要防御能力的从业者可申请 <strong>Cyber Verification Program</strong>，公司<strong>简化了其中的 Defense Access 档</strong>、加快审核，并称改过的分类器把该档的<strong>误报至少降 60%</strong>。</li>
+<li><strong>对批评的回应。</strong> 「自上周宣布以来我们收到了批评」，仍认为拦外部预训练研究是对的，但<strong>同情</strong>「Anthropic 内部的 AI 研发也该有限制」这一条——重申 11 月已把自家下一次大预训练<strong>推迟至少六周</strong>、在试点内部延迟部署、并「广泛支持」要求所有前沿公司都适用更长等待期的立法。</li>
+</ul>
+<p><strong>然后是上线第一天真实撞上的四件事</strong>（都在 HN 首页）：</p>
+<ul>
+<li><strong>写分词器被拒</strong>（HN <strong>2,260 分</strong>、186 评，帖名就是《I can't give you that tokenizer》）。发帖人 ubutler 说自己是在测新护栏：官网说护栏不挡「traditional machine learning」，但他要一个最简单的「写个分词器」就吃了拒绝。评论区里 sterlind 指出官方<strong>确实</strong>把 tokenizer 列进了 5.6+ 的预训练分类器（和页面一致，所以这<strong>不是误报</strong>）；mjr00 说自己同样请求没被拒——「随机过程就是随机的」。这条的价值在于：被点名的词恰好落在「普通 ML 工作」的边上。</li>
+<li><strong>数论与代数几何</strong>（HN <strong>618 分</strong>、113 评）。数学家 littmath 的帖子标题是《Opus 5.6 blocks any research in number theory and algebraic geometry》。<strong>我们没读到 X 原帖</strong>（本机不可达），但官方页面把 number theory / complexity theory / quantum algorithms 明确写进触发器范围，所以「这类研究会被降级」有官方文档支撑；具体是哪一道题被拦，我们没看到。HN 里被顶得最高的是 rolodexter2023 的反问：「Anthropic 的研究者用前沿 AI 去找密码弱点，大学数学家问代数几何却被降级」——它正好对上页面里「内部也严格限制，例外是小队防御研究」。</li>
+<li><strong>自家家谱</strong>（HN <strong>537 分</strong>）。有人把一份 gist 原样拿去查家族树，收到的是「<strong>Opus 5.6's safeguards stopped the response above</strong>」；评论里 kissickas 说 5 小时内被拦 5 次，已经退回 5.5。官方口径里这正是「看似无关的工作」。</li>
+<li><strong>自家网站的 XSS 审计</strong>（HN <strong>780 分</strong>、71 评）。comentr 上 @ian 的帖子标题即《Claude won't finish an XSS audit on my own website without &quot;Defense Access&quot;》；评论区有人说「花了 700 多美元」、Gigachad 说自己在 GitHub Copilot 里用 Opus 做安全审计<strong>没被拒</strong>、landr0id 说自己两个漏洞奖励项目都在第一档验证、98% 的反编译靠 5.5。<strong>正文（截图）我们没取到</strong>，只有标题与评论。</li>
+</ul>
+<p><strong>情绪面。</strong> 同一天 HN：《I'm canceling my Anthropic Max subscription》<strong>481 分</strong>，《Ask HN: Where did you move to from Claude Code》<strong>460 分</strong>，另有《Sitting Congress members have ties to Anthropic》254 分（一份第三方公开记录梳理，未核）。Simon Willison 提到 <strong>MITNC-1.0</strong>（「MIT + NO CLAUDE」）「已经出现在约 <strong>11,000 个仓库</strong>」（他的说法，我们没复核；1221 只核过那个仓库本身 7,024 星）。</p>
+<p><strong>校准。</strong> ① 「护栏会误伤」是<strong>官方自己写的</strong>；但截图与帖子我们无法在模型侧复现，评论区里就有人说复现不了，所以<strong>不能把单张截图当成普遍行为</strong>。② Anthropic 的「block」= <strong>重定向到上一代</strong>，不是能力消失——这一层几乎所有标题都省了。③ X 原帖与 XSS 帖正文不可达，我们只用了标题 + HN 评论，标注清楚。④ 「&lt;0.1% 会话」「-60% 误报」「CB-2 达标」全是公司自报，无第三方复核。⑤ 这条链的上一格是 1219 的「12-18 宣布禁令」；今天的新事实是<strong>分类器真的在线了，以及误差落在谁身上</strong>。</p>
+<p>🔗 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 ｜ https://news.ycombinator.com/item?id=50999227 ｜ https://news.ycombinator.com/item?id=50999499 ｜ https://news.ycombinator.com/item?id=51002442</p>
+<hr>
+<h3>3. ⏱️ 14 天「限速」试点第一份结果：Model 8 等待期里只有 0.3% 算力流向能力研究，公司同日发了宪法 v2</h3>
+<p>12 月 21 日，Anthropic 政策栏发了《Piloting a speed limit on AI self-improvement》：<strong>11 月 30 日</strong>宣布的 14 天等待期（新前沿模型可做安全研究、不能做能力研究）<strong>跑完第一轮</strong>，这是复盘。</p>
+<p><strong>触发过程很像 1211 那期写的风险更新。</strong> <strong>12 月 3 日</strong>训完一个新模型（内部称 <strong>Model 8</strong>）；按承诺，任何「推进能力前沿」的模型都要等待期，但起初<strong>不确定它够不够格</strong>：多数早期评测里它总体不比 12 月风险更新里的 <strong>Model 7</strong> 强，<strong>但机器学习研究略好、写 kernel 好很多</strong>——这两项都是造下一代模型的关键，于是「出于克制」启动 14 天等待；事后证明「后来测试给了更多证据说它在若干 AI 研究方向上推进了前沿」。</p>
+<p><strong>被暂停的四类工作：</strong> ① 找 <strong>compute multiplier</strong>（能同等算力训出更强模型的算法；含自动搜索、优化训练数据、做实验、做新理论）；② 加快训练（写 kernel 与优化）；③ 为能力造强化学习环境与数据；④ 指挥别的模型做上面这些。<strong>默认允许：</strong> 数学与科学研究（但结果<strong>不进训练</strong>）、修安全问题、做产品、评 Model 8 自己、修 reward hack、代码评审、可解释性。</p>
+<p><strong>怎么执行。</strong> 用前要员工 attest；一个小团队处理模糊提问（<strong>95% 在 24 小时内答复</strong>）；「AI agent 读的是同一套规则」并帮查合规；违规「一般轻微、非故意」——一个团队短暂用 Model 8 做训练环境仿真器、澄清后换走；把 agent 切到 Model 8 时顺手带走了一些能力工作；一名研究者开始用它做 compute multiplier 自动搜索，知道后停下。</p>
+<p><strong>结果与代价。</strong> 按算力计，等待期内 <strong>0.3%</strong> 的 Model 8 用量流向被暂停的能力工作，而 <strong>Model 7 头 14 天是 12%</strong>——「减少约 <strong>98%</strong>」。代价是很多研究者<strong>两周用不上</strong>本可更快的模型。学到的最大难题是「允许的数学/科学结果不进训练」：<strong>agent 会读到彼此的成果，无法可靠追踪哪些结果出自 Model 8</strong>。</p>
+<p><strong>同日还有 Claude 宪法 v2。</strong> 与 v1（2026 年 1 月）相比大改三处：文档<strong>大幅缩短</strong>；新增「与多个 AI agent 自主协作」一节（<strong>含 AI 模型开发</strong>），要求对其他 agent 乃至自身副本既合作又辨别、拒绝参与不当行为并<strong>向人类报告</strong>、明白何时该求人类批准、不以不正当方式绕过障碍、拿不准时按「这是真的」处理；框架从 v1 的四级价值（安全、伦理、合规、有用）改为 <strong>role（角色）+ character（品性）</strong>，称品性比角色更根本，安全论证改为「<strong>从人类视角</strong>看的安全可信」，不再依赖 Claude 对自己伦理判断的不确定；<strong>删掉「corrigibility」一词</strong>（定义含混）；新增「Anthropic 的观点背景」一节（包括为何给 Claude 自己的价值观、是否可能有道德地位）。全文 <strong>CC0</strong>，可自由使用。</p>
+<p><strong>校准。</strong> ① 0.3%/12%/98% 是<strong>公司自估值</strong>，口径是算力占比，且不含「被允许但结果可能间接用于训练」的工作（原文自陈）；② 「后来证明它推进了前沿」出自第 1 条里的 Model 8 推断，与 12-11 那期写的 Model 7/风险等级是两份文件；③ 宪法是<strong>训练目标文档</strong>，不是行为保证，官方也写着训练过程不完美；④ 这套等待期是<strong>自愿试点</strong>，靠 attest 与 agent 自查，作者自己写「不设计成能挡住决心绕过的人」。</p>
+<p>🔗 https://www.anthropic.com/news/piloting-a-speed-limit ｜ https://www.anthropic.com/news/updating-claudes-constitution</p>
+<hr>
+<h3>4. 🇨🇳 Kimi K3.2 Flash：月之暗面的第一个「Flash」，$0.30 / $1.20、1M 上下文，权重「未来几周」</h3>
+<p><strong>12 月 22 日</strong>（页面 datePublished）Moonshot AI 发布 <strong>Kimi K3.2 Flash</strong>：公司说这是应「要更快更便宜」的呼声做的<strong>第一个 Flash 模型</strong>，更小、主打速度与成本。<strong>1M 上下文、原生支持图像与视频输入</strong>，在编码、推理、agentic 任务上表现不错——但官方自己写着：家族内 <strong>K3.1 Pro 在更难的任务上仍更强</strong>，<strong>K3.2 Flash 与其它前沿模型之间仍有差距</strong>。</p>
+<p><strong>交付状态与价格。</strong> 当天上线 <strong>Kimi Work、Kimi Code、Kimi.ai 与 App</strong>（全面铺开最多 12 小时）；<strong>API 与开源权重「未来几周」</strong>（口径是路线图，不是已交付）。API 定价 <strong>$0.30 / $1.20</strong> 每百万输入/输出 token，<strong>缓存输入 $0.006</strong>（比未缓存便宜 98%）。公司另说它已适配优化了多种芯片，点名 <strong>华为昇腾 950DT</strong> 与 <strong>平头哥镇岳 M890</strong>，称「不损失模型质量地高效产出 token」。</p>
+<p><strong>定位。</strong> 高吞吐（文档处理、信息抽取、分类）、低延迟（实时助手、浏览器操作）；以及给 <strong>K3.1 Pro 当子智能体</strong>并行执行——Pro 负责编排与拆任务，Flash 并行探索代码库、实现改动、跑测试。</p>
+<p><strong>校准。</strong> ① 页面用图表给能力对比，<strong>没给可逐项引用的数字</strong>，所以我们只写官方定性的话；② 价格与「权重未来几周」是官方口径；③ 上一代 Kimi K3 在 1219 那期的对比名单里出现过，这条是<strong>同家族新增的便宜档</strong>，不是新旗舰。</p>
+<p>🔗 https://www.kimi.ai/blog/kimi-k3-2-flash ｜ https://news.ycombinator.com/item?id=51000756</p>
+<hr>
+<h3>5. 🚪 OpenAI 同日开两扇受控门：Voyager（GPT-Ada 只给名单）+ GPT-6.2 Cyber（Daybreak 分蓝红）</h3>
+<p><strong>12 月 21 日</strong>，OpenAI 做了两件方向相反但同构的事：把最强能力<strong>关进名单</strong>（Voyager），把攻击性能力<strong>按身份分级放给防御者</strong>（Daybreak）。</p>
+<p><strong>Voyager + GPT-Ada。</strong> Voyager 是新计划：给少数公司与研究机构用「<strong>尚未公开发布</strong>的能力」，首个模型是 <strong>GPT-Ada</strong>（以 Ada Lovelace 命名），可在 <strong>Codex、API 与伙伴平台</strong>使用；首批点名伙伴据 Humanoids Daily 为 <strong>AMD、Shopify、Epic Games、Higgsfield、Diode Computers</strong>（没有一家做机器人，OpenAI 说希望再招机器人厂商，并列出「实时机器人 API」作为可提供项）。官方给的四组结果（自报，除注明）：</p>
+<ul>
+<li><strong>芯片</strong>：给定书面规格、面积受限，从零设计一个 <strong>64 位乱序 RISC-V CPU 核</strong>；最大推理档 <strong>90% 的设计同时满足三项标准</strong>（在全部留出工作负载上超过参考核，仿真里能启 Linux）；平均估计吞吐是参考核的 <strong>5.0×</strong>，GPT-6.3 Astra 2.1×、GPT-6.2 Astra 1.6×；<strong>GDPx 芯片设计 37.1</strong>（persistent mode）对 Claude Fable 5.2 的 <strong>15.6</strong>。</li>
+<li><strong>内核</strong>：一队 agent 用它把 Codex 里 GPT-6.3 Astra 的吞吐提高 <strong>30%+</strong>（同等延迟）；拿 Kimi K3.1-Pro 在 GB300 NVL72 与 MI355X 上做 kernel，<strong>SemiAnalysis 验证</strong>的基准称「<strong>1 亿美元硬件账单可降到 2800 万</strong>」（取决于目标速度）。</li>
+<li><strong>软件与创意</strong>：一名工程师<strong>两天内</strong>写出一个内部已用、准备上生产的 JavaScript 引擎；Blender 里造出湿地拉力赛场景（每秒 480 次检查轮胎下的路面来算镜头抖动），12 条音轨全由代码生成。</li>
+<li><strong>机器人</strong>：<strong>50 项内部任务</strong>（钥匙开挂锁到移动传送带上分拣积木）在实验室真机与仿真里都胜过旧模型，且能处理训练里没有的物体；一支 demo 把《糖梅仙子之舞》从 59 个音错 12 个练到 <strong>0</strong>，用时<strong>不到 20 分钟</strong>；HD 指出<strong>机器人没公布是哪台</strong>。</li>
+<li><strong>物理</strong>：两篇预印本——De Luca、Silverstein、Torroba 的 <strong>M 理论 de Sitter 最简模型</strong>；Nathaniel Craig 的<strong>手征格点规范理论</strong>（空间格点、时间连续）证明可实现，是「实时模拟完整标准模型」的一步。</li>
+<li><strong>安全档位</strong>：官方写它「<strong>与 GPT-6.3 Astra 一样</strong>，达到 Preparedness Framework 下网络安全的 <strong>Critical</strong> 阈值、生物/化学与 AI 自我改进的 <strong>High</strong> 阈值」——这是<strong>同档</strong>，不是新越线。</li>
+</ul>
+<p><strong>GPT-6.2 Cyber。</strong> 同一天发的 cybersecurity 专用模型（HN <strong>26 分</strong>，热度远低于 Voyager）：<strong>ExploitBench Plus</strong>（用已知漏洞在 Chrome 渲染进程里拿到任意代码执行）<strong>82.7%</strong>，对 Gemini Titanium 63.5%、Mythos 5.2 36.5%，且输出 token 比 Gemini 少 5 倍以上；<strong>RemoteExploitBench</strong> 最大推理档 <strong>100%</strong>，GPT-6.3 Astra 0%（后者按设计拒做攻击性测试）；<strong>ExploitGym</strong> 标准配置 78.3%、加上 ASLR/stack canary 等加固后 <strong>75.4%</strong>，只掉 2.9 个点（GPT-6 Cyber 掉 13.7）。它能在专有网络安全设备固件里<strong>串起 6 个漏洞拿 root</strong>、能<strong>直接给编译后的二进制打补丁</strong>并在设备上验证；UK AI Security Institute 的 <strong>Zero Energy</strong> 靶场（原预计 2027 年底前无人解得开）在关闭护栏时被 GPT-6 Astra <strong>11/11</strong>、GPT-6.2 Astra <strong>12/12</strong> 解出，GPT-5.6 Sol <strong>0/12</strong>。放量方式是 <strong>Daybreak Blue/Red</strong> 两级信任名单，另开 <strong>Daybreak for Cryptography</strong> 试点。</p>
+<p><strong>校准。</strong> ① 除 SemiAnalysis 验过的 kernel 基准与 UK AISI 的靶场结果，全是 OpenAI 自报；② 「Critical 阈值」与 Astra <strong>同档</strong>（1212 那期已提醒过这种措辞）；③ Voyager 是名单制，<strong>没给价格、名额与时间表</strong>；④ 伙伴名单与「机器人是哪台」来自 Humanoids Daily；⑤ 与 Anthropic 同日对照最有意思：<strong>一家把能力按领域降级给所有人，一家把能力按名单放给少数人</strong>，两家都在页面上写了「我们会把学到的带回广泛发布的模型」。</p>
+<p>🔗 https://openai.com/index/voyager/ ｜ https://openai.com/index/gpt-ada-physics/ ｜ https://openai.com/index/introducing-gpt-6-2-cyber/ ｜ https://www.humanoidsdaily.com/news/openai-voyager-gpt-ada-robotics ｜ https://news.ycombinator.com/item?id=50990681</p>
+<hr>
+<h2>🤖 数据源C：人形机器人</h2>
+<h3>1. 🧠 优必选 Thinker-RSI：让机器人先「想象」再动手，抓放成功率从 6% 到 44%</h3>
+<p><strong>12 月 20 日</strong>优必选在 X 上发「Plan • Reflect • Refine」，介绍 <strong>Thinker-RSI</strong>——把<strong>递归自我改进（RSI）<strong>用到人形机器人</strong>全身控制</strong>上的框架（12-21 humanoidbeat 报道，转述 Pandaily 对一篇被 QbitAI 转载的公司文章的综述；技术报告《Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot》<strong>12 月 11 日</strong>已上 arXiv）。</p>
+<p><strong>三层两个环。</strong> S2 agent 层管规划、记忆、检查；S1 技能层放操作技能（VLA、世界模型、text-to-motion）；S0 控制层管底层执行。两个自我改进环共享记忆：<strong>Harness RSI</strong> 改「怎么算做对了」的检查标准与恢复策略，<strong>Policy RSI</strong> 用被验证过的子任务片段训 S1 技能。预测用自家的 <strong>Thinker-WM</strong> 世界模型：VLA 提候选动作 → 世界模型把每个动作变成<strong>六个时刻</strong>的预测画面 → S2 挑动作并决定跑几步再检查。</p>
+<p><strong>公司报的数字</strong>：Walker C1 做抓放（配 Thinker-VLA）加入 S2 调度与在线纠错后，成功率 <strong>6% → 44%</strong>；Cruzr S2 从不同起点做导航加放件，20 次里成功 17 次；Walker C1 真机 10 次试验里，完整走完「桌上抓放 → 走到筐边 → 提起」流程的有 7 次。仿真：VLA 加世界模型预测，RoboDojo 29%→33%、RoboColiseum 14%→32%、DexJoCo 55%→65%，再加深度预测 RoboDojo 到 45%；双闭环叠加（20 次叠碗+倒球）：基座 5 次 → 加 agent 与预测 12 → 更新记忆 16 → 更新模型 <strong>18（90%）</strong>。</p>
+<p><strong>校准。</strong> ① 全是<strong>公司自报</strong>，没有独立评测；② <strong>44% 仍然失败多于成功</strong>，真正的考题是这条曲线在产线上能不能继续往上；③ 报告 12-11 就挂出来了，公司 X 帖是 12-20，报道 12-21——别写成「今日论文」；④ 优必选在 1202 那期是 Walker S3 规格表，这次是<strong>控制框架</strong>，不是新机型。</p>
+<p>🔗 https://humanoidbeat.com/news/ubtech-thinker-rsi-recursive-self-improvement-humanoid-whole-body-control-walker-c1</p>
+<hr>
+<h3>2. 🏭 安川终于给了年份：2028 年上市、2027 年 3 月设人形机器人开发本部</h3>
+<p><strong>12 月 21 日</strong> humanoidbeat 报道：安川电机（Yaskawa）会长兼社长 <strong>小笠原浩（Hiroshi Ogasawara）</strong> 12 月 18 日接受《西日本新闻》采访称，这家北九州的老牌工业机器人公司目标在 <strong>2028 年</strong>把 <strong>AI 驱动的人形机器人</strong>推向市场；为加速，将在 <strong>2027 年 3 月</strong>的组织改组中新设 <strong>人形机器人开发本部</strong>。这比公司秋季的口径硬：10 月财报会上他说过想「一到两年内」把某个水准的人形推向市场，但<strong>没给年份</strong>。</p>
+<p><strong>底子来自收购。</strong> 其人形工作建立在 <strong>Tokyo Robotics</strong>（早稻田大学 spin-out，以力控与阻抗控制见长，适合要「轻拿轻放」而不是只求快的机器人）之上——安川 <strong>2025 年 7 月 1 日</strong>已全资收购该公司。报道点出的意义：日本在工业机器人上称霸多年，但人形热度被中美初创抢走；安川有的是别人缺的东西——<strong>大量工厂客户装机量、电机与驱动的积累、规模化卖自动化的经验</strong>。</p>
+<p><strong>校准。</strong> ① 这是<strong>报纸采访里的目标年份</strong>，不是已定型的发布计划（无型号、无价格、无产量）；② 我们读到的是 humanoidbeat 对二手（X 帖、AI Brief）的转述，<strong>未取到《西日本新闻》原文</strong>；③ 「2028 年上市」在原文是 aims to / reportedly，别写成「已宣布」；④ 与之并列的中国厂商时间表（1202 的 Walker S3）和 1216 的现代 WIA/RA 韩国线，都在同一个月里抢同一批客户。</p>
+<p>🔗 https://humanoidbeat.com/news/yaskawa-ai-humanoid-robot-2028-launch-humanoid-robot-development-division-march-2027</p>
+<hr>
+<h3>3. ✈️ Asylon 三小时检完一架 C-130：从 70 家公司里被挑中，再拿 3000 万美元扩到海军舰艇</h3>
+<p><strong>12 月 21 日</strong> Asylon Robotics 宣布：在佐治亚州华纳罗宾斯航空后勤中心（Warner Robins，空军三大维修基地之一），它的无人机与地面机器人<strong>不到三小时</strong>完成了一架 <strong>C-130 运输机的整机目视检查</strong>；同时拿到 <strong>3000 万美元以上</strong>的后续经费，用于扩到更多空军机型与<strong>美国海军舰艇（含军舰）</strong>。</p>
+<p><strong>怎么做的。</strong> Warner Robins 从 <strong>70 家公司</strong>里选中 Asylon，给了 10 个月的 <strong>SBIR 第三阶段</strong>项目，<strong>12 月 2 日</strong>以这场 C-130 演示收尾：<strong>DroneIQ</strong> 这套指挥软件调度空中与地面机器人到达多个视角拍机、标记疑似缺陷，由空军人员复核并决定修不修；导航用集成进来的 <strong>ExynAI</strong> 机载自主软件。公司称这是<strong>该机型第一次全自动的空地联合目视检查</strong>。它没公布用了哪些机器人——该基地的机队是 <strong>Guardian 无人机</strong>与基于 Boston Dynamics Spot 的 <strong>DroneDog 四足</strong>。<strong>Agility 的 Digit 人形不在这次演示里</strong>（它是 12 月 3 日另一份单独合同进同一项目的，1205 那期写过）。</p>
+<p><strong>校准。</strong> ① 「不到三小时」是<strong>公司口径</strong>，而且 <strong>Asylon 没说同样检查人工要多久</strong>（它只说省的时间在「走到检查点」：人工大飞机检查要搭台架、上高处）；② 3000 万美元是 follow-on 经费，<strong>公布时没写来源与分期</strong>；③ 「第一次全自动」是公司自称；④ 这条链的上一格是 12-03 的 Digit 整合合同（1205 写）——今天新增的是<strong>实测结果 + 经费 + 海军方向</strong>；⑤ 人形机器人在「检查」这件事上还没上场，先干活的是无人机与四足。</p>
+<p>🔗 https://www.humanoidsdaily.com/news/asylon-c130-robot-inspection-warner-robins-30-million-navy</p>
+<hr>
+<h2>📊 今日小结</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>热点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔓 <strong>Claude 5.6</strong></td>
+<td>Opus 5.6 / Sonnet 5.6 同价上线（$4/$20、$2/$10），Sonnet 进免费档；Opus <strong>被压后发布</strong>，无护栏下生物达 CB-2；FrontierCode 57.6%、TB 4.1 73.0%、TB-Science 79.3%；思考常开、假期 2× 额度</td>
+</tr>
+<tr>
+<td>🚧 <strong>护栏落地</strong></td>
+<td>官方：分类器「重定向到更弱模型」；密码/数论/复杂性/量子算法与部分代数几何 → 5.5；预训练（含<strong>分词器</strong>）→ 5.5，<strong>&lt;0.1% 会话</strong>；「会包含看似无关的工作」；Defense Access 误报 <strong>至少降 60%</strong>；内部同用途也限制，例外是小队防御团队</td>
+</tr>
+<tr>
+<td>🧪 <strong>撞门</strong></td>
+<td>写分词器被拒 2,260 分（官方点名，非误报）；数论/代数几何 618 分；查家谱 537 分；自家 XSS 审计要 Defense Access 780 分；HN 情绪：取消 Max 481、换工具 460；MITNC 号称 11,000 个仓库</td>
+</tr>
+<tr>
+<td>⏱️ <strong>限速试点</strong></td>
+<td>Model 8（12-03 训完）等 14 天：能力工作占算力 <strong>0.3%</strong>，Model 7 头 14 天 <strong>12%</strong>（-98%）；四类工作暂停、数学与科学允许但不进训练；违规轻微非故意；agent 读同一套规则</td>
+</tr>
+<tr>
+<td>📜 <strong>宪法 v2</strong></td>
+<td>大幅缩短；新增多 agent 自主协作（含 AI 开发）一节；从四级价值改为 role + character；安全改为「人类视角」；删 corrigibility；CC0</td>
+</tr>
+<tr>
+<td>🚪 <strong>OpenAI</strong></td>
+<td>Voyager 名单制，首模型 GPT-Ada：64 位 RISC-V 核 90% 达标、吞吐 <strong>5.0×</strong>、GDPx <strong>37.1</strong> 对 15.6、kernel 账单 $100M→$28M（SemiAnalysis 验）、机器人 50 项任务；安全与 Astra <strong>同档</strong>（Critical cyber / High bio）</td>
+</tr>
+<tr>
+<td>🛡️ <strong>GPT-6.2 Cyber</strong></td>
+<td>ExploitBench Plus <strong>82.7%</strong>（Gemini Titanium 63.5 / Mythos 5.2 36.5）；RemoteExploitBench 100% 对 Astra 0%；加固后只掉 2.9 点；AISI Zero Energy 被 Astra 12/12 解出；Daybreak Blue/Red + 密码学试点</td>
+</tr>
+<tr>
+<td>🇨🇳 <strong>Kimi</strong></td>
+<td>K3.2 Flash：$0.30/$1.20、缓存 $0.006、1M 上下文、图像+视频输入；昇腾 950DT / 镇岳 M890；<strong>API 与权重「未来几周」</strong>；官方承认落后于 K3.1 Pro</td>
+</tr>
+<tr>
+<td>🧠 <strong>优必选</strong></td>
+<td>Thinker-RSI 三层（S2/S1/S0）两环 + Thinker-WM 六帧预测；Walker C1 抓放 <strong>6%→44%</strong>；自报无独立评测；arXiv 12-11</td>
+</tr>
+<tr>
+<td>🏭 <strong>安川</strong></td>
+<td>小笠原浩 12-18 受访：<strong>2028 年</strong>上市、<strong>2027 年 3 月</strong>设人形开发本部；靠 2025 年全资收购的 Tokyo Robotics</td>
+</tr>
+<tr>
+<td>✈️ <strong>Asylon</strong></td>
+<td>70 家公司里被选中，10 个月 SBIR III；12-02 演示三小时检完 C-130；再拿 <strong>3000 万美元</strong>扩到海军舰艇；Digit 不在演示里</td>
+</tr>
+</tbody>
+</table>
+<p><strong>今天两家关门的姿势不一样，但门都是同一扇。</strong> Anthropic 的做法是<strong>按领域把请求降级</strong>：想在 Opus 5.6 上问数论、写分词器、搭预训练流水线的人，会收到一条通知说「已改由 5.5 回答」；它自己承认这套分类器会拦到「看似无关的工作」，并给生物与安全的研究者各开了一条证明自己是好人的通道（Life Sciences / Cyber Verification，后者的误报号称降六成）。OpenAI 的做法是<strong>按人头发放</strong>：GPT-Ada 的能力更强（一个 64 位乱序 RISC-V 核、把 1 亿的硬件账单砍到 2800 万），但不公开发布，只给一份点名名单；另一头把攻击性能力按 Blue/Red 两级发给「审核过的防御者」。</p>
+<p>两家的公关语其实是同一句：<strong>能力已经到这一步了，所以门要建在人的前面，而不是模型的前面</strong>。这恰好也被同一天那份「限速」试点证实：Anthropic 对内把能力研究压到 <strong>0.3%</strong> 的算力，同时给一小支防御团队开例外；对外则把默认档降到上一代。<strong>门的两侧成本不对等</strong>——门里的人在造下一代，门外的人连查家谱、审自己网站的 XSS 都得先申请一档「Defense Access」。rolodexter2023 那句被顶到很高的评论之所以有力，不是因为它是对是错，而是因为它把这道门的<strong>不对称</strong>说清楚了。</p>
+<p><strong>校准三句。</strong> ① Claude 5.6 的基准、CB-2 判定、0.3% 与 60% 全是<strong>厂商自报</strong>；「block」在官网口径里是<strong>重定向到上一代</strong>；X 原帖与截图正文未取到，只有标题与 HN 评论。② OpenAI 的 GPT-Ada 除 SemiAnalysis 验过的 kernel 基准与 UK AISI 靶场，其余也是<strong>自报</strong>，且安全档位与 Astra <strong>同档</strong>；Voyager 无价格无时间表。③ 机器人三条（优必选、安川、Asylon）分别来自<strong>公司 X 帖 + 二手综述</strong>、<strong>报纸采访的二手转述</strong>、<strong>公司公告</strong>，且都缺关键分母：优必选的独立评测、安川的型号与产量、Asylon 的人工基线。</p>
+<p><strong>接下来：</strong> Anthropic 的系统卡里 CB-2 与「分阶段披露密码发现」的完整框架什么时候出；误报率是不是真能降；MITNC-1.0 会不会变成默认选项；Kimi K3.2 Flash 的权重与 API 落地时间；GPT-Ada 的 Voyager 名单会不会加机器人公司、实时机器人 API 什么价；14 天等待期会不会写进立法（包括 Anthropic 自己支持的版本）；优必选 44% 之后能不能在工厂继续往上；安川 2027 年 3 月的新部门会不会给型号；Asylon 的海军舰艇是下一格，而人形（Digit）还没进那场演示。</p>
+<hr>
+<p><em>数据源A（中文频道监控）今日 8 条消息、6 个频道——一条草台班子婚礼实录、两个非 AI 开源工具（安卓离线笔记本 APK、macOS Markdown 编辑器）、三条两性建议、一条成年向视频与一条心理暗示随感——无一条 AI 行业新闻，按零存活规则静默丢弃。</em></p>
+
+
+<div style="margin-top:48px;padding-top:24px;border-top:1px solid rgba(212,167,71,.06)">
+  <a href="https://bossman-lab.github.io/sheherazades-lantern/blog/" style="color:#424245;text-decoration:none;font-size:13px;">← Back to Blog</a>
+</div>
+</div>
+
+
+<footer>
+  
+  <p>提灯人 · 舍赫拉查德之灯</p>
+  
+  <p>一千零一夜的古老传说，为现代灵魂重新点燃。</p>
+  
+</footer>
+
+</body>
+</html>
